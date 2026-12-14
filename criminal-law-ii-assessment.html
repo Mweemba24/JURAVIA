@@ -1,0 +1,1646 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Criminal Law II Assessment | LAWBRIDGE Zambia</title>
+#leaderboardPanel {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#leaderboard {
+  display: block !important;
+  min-height: 40px;
+}
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#172747;
+  --gold:#d6ad55;
+  --paper:#f5f7fb;
+  --ink:#172033;
+  --muted:#667085;
+  --line:#e3e8f0;
+  --white:#fff;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+header {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:30px 20px;
+}
+.header-inner {
+  max-width:950px;
+  margin:auto;
+}
+.brand {
+  color:var(--gold);
+  font-weight:800;
+  letter-spacing:2px;
+  font-size:14px;
+}
+header h1 {
+  font-size:clamp(28px,5vw,42px);
+  margin:22px 0 8px;
+}
+header p {
+  color:#d6deed;
+  max-width:700px;
+}
+.container {
+  max-width:950px;
+  margin:30px auto;
+  padding:0 18px;
+}
+.panel {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:22px;
+  margin-bottom:22px;
+  box-shadow:0 5px 18px rgba(0,0,0,.04);
+}
+.instructions h2 {
+  color:var(--navy);
+  margin-top:0;
+}
+.instructions li {
+  margin:7px 0;
+}
+.question {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin-bottom:18px;
+}
+.question h3 {
+  color:var(--navy);
+  margin:0 0 12px;
+  font-size:17px;
+}
+.question-number {
+  color:#9a7023;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+.scenario {
+  background:#f5f7fb;
+  border-left:4px solid var(--gold);
+  padding:13px 15px;
+  margin:12px 0;
+  border-radius:5px;
+}
+.option {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  margin:9px 0;
+  cursor:pointer;
+}
+.option:hover {
+  background:#f8f9fc;
+}
+.option input {
+  margin-top:5px;
+  accent-color:var(--navy);
+}
+.option:has(input:checked) {
+  border-color:#9a7023;
+  background:#fffaf0;
+}
+button {
+  border:0;
+  border-radius:9px;
+  padding:13px 20px;
+  font-weight:700;
+  font-size:14px;
+  cursor:pointer;
+}
+.primary {
+  background:var(--navy);
+  color:white;
+}
+.primary:hover {
+  background:#263c63;
+}
+.secondary {
+  background:#edf0f5;
+  color:var(--navy);
+}
+button:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:22px 0;
+}
+#result {
+  display:none;
+}
+.result-score {
+  font-size:38px;
+  font-weight:800;
+  color:var(--navy);
+}
+.result-status {
+  font-weight:800;
+  font-size:18px;
+  margin:5px 0;
+}
+.feedback {
+  margin-top:14px;
+  padding:13px;
+  border-radius:9px;
+  background:#f5f7fb;
+  border-left:4px solid #9a7023;
+}
+.correct-answer {
+  color:#176b3a;
+  font-weight:700;
+}
+.wrong-answer {
+  color:#a12d2d;
+  font-weight:700;
+}
+.explanation {
+  color:#475467;
+  font-size:14px;
+  margin-top:7px;
+}
+footer {
+  text-align:center;
+  color:var(--muted);
+  padding:30px 15px;
+  font-size:13px;
+}
+@media(max-width:600px) {
+  .panel,.question {padding:17px}
+}
+
+/* LAWBRIDGE PROFESSIONAL ASSESSMENT UPGRADE */
+
+.module-performance {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.performance-card {
+  background: #f5f7fb;
+  border: 1px solid #e3e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.performance-card h4 {
+  color: #101b35;
+  margin: 0 0 8px;
+}
+
+.performance-score {
+  font-size: 25px;
+  font-weight: 800;
+  color: #101b35;
+}
+
+.performance-bar {
+  height: 9px;
+  background: #e3e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.performance-fill {
+  height: 100%;
+  background: #b58b3b;
+  border-radius: 20px;
+}
+
+.performance-feedback {
+  font-size: 13px;
+  color: #667085;
+}
+
+.history-entry,
+.leaderboard-entry {
+  background: #f5f7fb;
+  border: 1px solid #e3e8f0;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 10px 0;
+}
+
+.leaderboard-rank {
+  display: inline-block;
+  min-width: 32px;
+  font-weight: 800;
+  color: #9a7023;
+}
+
+.result-summary {
+  padding: 16px;
+  background: #f5f7fb;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+@media(max-width:600px) {
+  .module-performance {
+    grid-template-columns: 1fr;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+
+  .question {
+    padding: 16px;
+  }
+}
+
+@media print {
+  header, footer, .instructions, #studentPanel,
+  #leaderboardPanel, #historyPanel, .actions {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  .panel, .question {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+/* ASSESSMENT PROGRESS */
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0 20px;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: #d6ad55;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* MODULE PERFORMANCE ANALYSIS */
+.module-result {
+  background: #f7f9fc;
+  border: 1px solid #e1e7ef;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 14px 0;
+}
+
+.module-result h4 {
+  color: #101b35;
+  margin: 0 0 8px;
+}
+
+.module-result p {
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.module-result-bar {
+  width: 100%;
+  height: 10px;
+  background: #e1e5eb;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.module-result-bar div {
+  height: 100%;
+  background: #d6ad55;
+  border-radius: 20px;
+}
+
+.status-chip {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e8edf5;
+  color: #263957;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 600px) {
+  .module-result {
+    padding: 12px;
+  }
+
+  #progressPanel,
+  #moduleAnalysis {
+    padding: 14px;
+  }
+
+  .progress-track {
+    height: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">LAWBRIDGE ZAMBIA</div>
+    <h1>Criminal Law II</h1>
+    <p>Final Course Assessment</p>
+    <p>Test your understanding of inchoate offences, participation, offences against the person, morality, property and public order.</p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="panel instructions">
+    <h2>Assessment Instructions</h2>
+    <ul>
+      <li>This assessment contains 30 randomly selected questions from a bank of 50, with six questions selected from each module.</li>
+      <li>Each question carries one mark.</li>
+      <li>Select only one answer for each question.</li>
+      <li>Read each practical scenario carefully before answering.</li>
+      <li>You must answer all questions before submitting.</li>
+      <li>The pass mark is 50%.</li>
+    </ul>
+    <p><strong>Total marks:</strong> 30</p>
+    <p><strong>Time guidance:</strong> 45 minutes.</p>
+  </section>
+
+  
+<section class="panel" id="studentPanel">
+  <h2>Student Details</h2>
+  <p>Enter your name before starting the assessment. Use the same name for future attempts so your results can be grouped together.</p>
+  <label for="studentName"><strong>Student name</strong></label>
+  <input
+    type="text"
+    id="studentName"
+    maxlength="50"
+    placeholder="Enter your full name"
+    autocomplete="name"
+    style="width:100%;padding:13px;margin-top:8px;border:1px solid #e3e8f0;border-radius:9px;font-size:15px;"
+  >
+  <p id="studentMessage" style="color:#a12d2d;font-size:13px;"></p>
+</section>
+<section class="panel" id="progressPanel">
+  <h3>Assessment Progress</h3>
+  <p id="progressText">0 of 30 questions answered</p>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+</section>
+<div id="questionContainer"></div>
+
+<section class="panel" id="leaderboardPanel">
+  <h2>LAWBRIDGE Leaderboard</h2>
+  <p>Top students ranked by their highest assessment percentage on this device.</p>
+  <div id="leaderboard"></div>
+</section>
+
+<section class="panel" id="historyPanel">
+  <h2>My Assessment History</h2>
+  <div id="attemptHistory">
+    <p>No assessment attempts recorded yet.</p>
+  </div>
+</section>
+
+
+  <div class="actions">
+    <button class="primary" id="submitBtn" onclick="submitAssessment()">
+      Submit Assessment
+    </button>
+    <button class="secondary" onclick="resetAssessment()">
+      Reset Answers
+    </button>
+  </div>
+
+  <section class="panel" id="result">
+    <h2>Assessment Results</h2>
+    <div class="result-score" id="score"></div>
+    <div class="result-status" id="status"></div>
+    <p id="resultMessage"></p>
+    <p id="resultDetails"></p>
+    <section class="panel" id="moduleAnalysis" style="display:none;">
+  <h3>Performance by Module</h3>
+  <p>Review your performance in each area of Criminal Law II.</p>
+  <div id="moduleAnalysisContent"></div>
+</section>
+    <div class="result-summary" id="performanceSummary"></div>
+
+<h3>Performance by Module</h3>
+<div id="modulePerformance" class="module-performance"></div>
+    <div id="feedbackContainer"></div>
+
+    <div class="actions">
+      <button class="primary" onclick="resetAssessment()">
+        Retake Assessment
+      </button>
+      <button class="secondary" onclick="window.print()">
+        Print Results
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <strong>LAWBRIDGE ZAMBIA</strong><br>
+  Learn the Law. Understand Justice.<br>
+  © 2026 LAWBRIDGE ZAMBIA
+</footer>
+
+<script>
+"use strict";
+
+
+
+const questionBank = [
+
+/* =====================================================
+   MODULE 1: INCHOATE AND PARTICIPATORY OFFENCES
+===================================================== */
+
+{
+ question:"Under section 389(1) of the Penal Code, which combination is required to establish an attempt?",
+ options:[
+  "Intention alone, without conduct towards the offence.",
+  "An intention to commit an offence, commencement of execution by means adapted to its fulfilment, and an overt act manifesting that intention.",
+  "Mere preparation, regardless of how remote it is from the offence.",
+  "Proof that the intended offence was successfully completed."
+ ],
+ answer:1,
+ explanation:"Section 389(1) defines an attempt by reference to intention, commencement of execution through means adapted to fulfilment, and an overt act manifesting the intention. The intended offence must not have been completed. The prosecution must establish both the required mental element and conduct sufficiently connected with execution of the intended offence."
+},
+
+{
+ question:"A person intends to steal a motor vehicle. After breaking its window, the person begins manipulating the ignition but is interrupted before taking the vehicle. What is the most appropriate legal question?",
+ options:[
+  "Whether the conduct has progressed beyond preparation and amounts to an attempt under section 389.",
+  "Whether the person is automatically guilty of completed theft.",
+  "Whether the person is necessarily an accessory after the fact.",
+  "Whether the intention to steal is irrelevant."
+ ],
+ answer:0,
+ explanation:"The court must examine the accused's intention and conduct together. Under section 389, the question is whether the accused began putting the intention into execution by means adapted to its fulfilment and manifested it through an overt act. Breaking a window and manipulating an ignition may provide evidence of commencement of execution, although the final decision depends on all the circumstances."
+},
+
+{
+ question:"Two people agree to commit a felony in Zambia but are arrested before carrying out the plan. Which provision most directly addresses their potential liability?",
+ options:[
+  "Section 22, dealing exclusively with common intention.",
+  "Section 247, dealing with common assault.",
+  "Section 394, dealing with conspiracy to commit a felony.",
+  "Section 397, dealing with accessories after the fact."
+ ],
+ answer:2,
+ explanation:"Section 394 creates the offence of conspiracy to commit a felony. The prosecution must establish an agreement between at least two persons to pursue the unlawful criminal object and the necessary intention. The intended felony need not actually be completed. This must be distinguished from section 22, which concerns liability for an offence committed in prosecution of a common unlawful purpose."
+},
+
+{
+ question:"Which statement accurately describes section 22 of the Penal Code?",
+ options:[
+  "It makes every person present at a crime automatically liable.",
+  "It imposes liability where persons form a common intention to pursue an unlawful purpose and an offence committed in its prosecution was a probable consequence.",
+  "It applies only where the participants sign a written agreement.",
+  "It is the statutory provision creating conspiracy to commit a felony."
+ ],
+ answer:1,
+ explanation:"Section 22 concerns offences committed by joint offenders in prosecution of a common purpose. The prosecution must establish a common intention to pursue an unlawful purpose together, participation in that purpose, commission of the relevant offence in its prosecution, and that the offence was a probable consequence. Mere presence at the scene is not sufficient."
+},
+
+{
+ question:"In Mutambo and Five Others v The People (1965) ZR 15, what did the Court of Appeal establish concerning common purpose?",
+ options:[
+  "Common purpose can only arise through a written agreement.",
+  "Every participant must have planned the offence weeks in advance.",
+  "Common purpose must be proved through an express agreement in every case.",
+  "Common purpose need not arise from an express agreement or prior planning, but the statutory elements must still be proved."
+ ],
+ answer:3,
+ explanation:"In Mutambo and Five Others v The People (1965) ZR 15, the Court of Appeal explained that common purpose under section 22 need not be formed through an express agreement or premeditation. It also explained that a probable consequence is one which a person of average competence and knowledge might be expected to foresee as likely to follow from the particular course of action. The prosecution must nevertheless prove the accused's participation in the common unlawful purpose."
+},
+
+{
+ question:"A person deliberately provides tools and information to enable another person to commit a burglary. Which provision identifies this type of participation?",
+ options:[
+  "Section 21(1)(b), concerning conduct intended to enable or aid another person to commit an offence.",
+  "Section 199, concerning manslaughter.",
+  "Section 265, concerning theft.",
+  "Section 318, concerning receiving stolen property."
+ ],
+ answer:0,
+ explanation:"Section 21(1)(b) treats a person who does an act for the purpose of enabling or aiding another to commit an offence as a principal offender. Section 21(1)(c) separately addresses aiding or abetting. The prosecution must establish the relevant participation and the required mental element; merely knowing the accused is involved does not automatically establish liability."
+},
+
+{
+ question:"A person encourages another to commit an offence. The other person commits a different offence, and the facts constituting that offence were a probable consequence of carrying out the encouragement. Which provision is particularly relevant?",
+ options:[
+  "Section 247, concerning common assault.",
+  "Section 23, concerning counselling another to commit an offence.",
+  "Section 292, concerning robbery.",
+  "Section 389(3), concerning factual impossibility."
+ ],
+ answer:1,
+ explanation:"Section 23 addresses counselling another to commit an offence where an offence is subsequently committed by the person counselled. The offence actually committed may be different from the one counselled, provided that the facts constituting the offence actually committed were a probable consequence of carrying out the counsel. This is distinct from the broader forms of participation under section 21."
+},
+
+{
+ question:"A person knows that a friend has committed a felony. After its completion, the person hides the friend in order to help the friend escape punishment. Which provision is most directly relevant?",
+ options:[
+  "Section 21, concerning participation in the original offence only.",
+  "Section 22, concerning common intention.",
+  "Section 397, defining an accessory after the fact.",
+  "Section 394, concerning conspiracy."
+ ],
+ answer:2,
+ explanation:"Section 397 defines an accessory after the fact as a person who receives or assists another, knowing that the person is guilty of an offence, in order to enable that person to escape punishment. The assistance must be directed towards helping the offender escape punishment and must occur after the original offence. Section 398 provides for punishment where the original offence is a felony."
+},
+
+{
+ question:"A person deliberately fires at another person intending to kill, but the bullet misses. Which principle is important when considering attempted murder?",
+ options:[
+  "An intention to cause any degree of injury is always sufficient.",
+  "Attempted murder requires proof of the actual intention to kill, not merely an intention to cause grievous harm.",
+  "The offence cannot exist unless the victim is injured.",
+  "The accused can only be charged with theft."
+ ],
+ answer:1,
+ explanation:"In Yanyongo v The People (1974) ZR 149, the Supreme Court held that an actual intention to kill is necessary for attempted murder. An intention merely to cause grievous harm is insufficient. The case distinguishes the mental element for attempted murder from the statutory definition of malice aforethought in a completed murder."
+},
+
+{
+ question:"Under section 389(3), what is the effect of factual impossibility where the accused attempts to commit an offence?",
+ options:[
+  "It automatically provides a defence.",
+  "It converts the attempt into a civil wrong.",
+  "It makes the accused guilty only if the intended victim suffers injury.",
+  "It is immaterial that circumstances unknown to the accused made it impossible in fact to commit the offence."
+ ],
+ answer:3,
+ explanation:"Section 389(3) expressly provides that factual impossibility does not prevent conduct from amounting to an attempt where the impossibility results from circumstances unknown to the offender. For example, an accused who attempts to steal from a pocket believing it contains money may still be guilty of an attempt even if the pocket is empty, provided the other elements of attempt are established."
+},
+
+/* =====================================================
+   MODULE 2: OFFENCES AGAINST THE PERSON
+===================================================== */
+
+{
+ question:"A person unlawfully strikes another without causing actual bodily harm. Which provision most directly addresses the conduct?",
+ options:[
+  "Section 199, concerning manslaughter.",
+  "Section 247, concerning common assault.",
+  "Section 265, concerning theft.",
+  "Section 301, concerning housebreaking."
+ ],
+ answer:1,
+ explanation:"Section 247 of the Penal Code creates the offence of common assault. It applies to an unlawful assault where no circumstance exists that attracts a greater punishment under another provision of the Code. The prosecution must establish the unlawful assault and the required criminal responsibility."
+},
+
+{
+ question:"An accused unlawfully assaults another person and causes actual bodily harm. Which statutory provision is most directly relevant?",
+ options:[
+  "Section 248, concerning assault occasioning actual bodily harm.",
+  "Section 394, concerning conspiracy to commit a felony.",
+  "Section 308, defining false pretences.",
+  "Section 397, defining accessories after the fact."
+ ],
+ answer:0,
+ explanation:"Section 248 creates the offence of assault occasioning actual bodily harm. The prosecution must prove an unlawful assault and that the assault occasioned actual bodily harm. The injury must be assessed on the evidence; it is not necessary to treat every physical contact as actual bodily harm."
+},
+
+{
+ question:"A person unlawfully causes another person serious injury falling within the legal meaning of grievous harm. Which provision should be examined?",
+ options:[
+  "Section 247, common assault only.",
+  "Section 292, robbery.",
+  "Section 229, grievous harm.",
+  "Section 394, conspiracy."
+ ],
+ answer:2,
+ explanation:"Section 229 provides that a person who unlawfully does grievous harm to another commits a felony. The prosecution must prove the unlawful infliction of harm and that the harm meets the applicable legal meaning of grievous harm. The seriousness and nature of the injury must be established through the evidence, including relevant medical evidence where appropriate."
+},
+
+{
+ question:"A person unlawfully wounds another person but the evidence does not establish the separate offence of grievous harm. Which provision may be relevant?",
+ options:[
+  "Section 232, concerning unlawful wounding or poisoning.",
+  "Section 200, concerning murder.",
+  "Section 309, concerning obtaining goods by false pretences.",
+  "Section 318, concerning receiving stolen property."
+ ],
+ answer:0,
+ explanation:"Section 232 addresses unlawful wounding and certain unlawful administration of poison or other noxious things. The prosecution must prove the conduct specified by the provision. A wound and grievous harm are not interchangeable legal descriptions; the appropriate charge depends on the injury and statutory elements."
+},
+
+{
+ question:"A person unlawfully causes the death of another person, and the prosecution establishes the required malice aforethought. Which offence is defined by section 200?",
+ options:[
+  "Common assault.",
+  "Manslaughter.",
+  "Unlawful wounding.",
+  "Murder."
+ ],
+ answer:3,
+ explanation:"Section 200 defines murder as causing the death of another person by an unlawful act or omission with malice aforethought. The prosecution must establish the unlawful act or omission, causation of death and malice aforethought. Section 204 identifies circumstances in which malice aforethought is deemed to be established."
+},
+
+{
+ question:"A person unlawfully causes another person's death through an act or omission, but the evidence does not establish malice aforethought. Which offence may be established under section 199?",
+ options:[
+  "Manslaughter.",
+  "Aggravated robbery.",
+  "Conspiracy.",
+  "Common assault."
+ ],
+ answer:0,
+ explanation:"Section 199 defines manslaughter as unlawfully causing another person's death by an act or omission. It also recognises an unlawful omission amounting to culpable negligence in discharging a duty tending to preserve life or health. The prosecution must still establish causation and the elements of the offence."
+},
+
+{
+ question:"Which of the following is expressly recognised as a circumstance establishing malice aforethought under section 204?",
+ options:[
+  "The accused was present near the scene.",
+  "The accused had a disagreement with the deceased several months earlier.",
+  "An intention to cause death or grievous harm to a person.",
+  "The accused failed to report the incident."
+ ],
+ answer:2,
+ explanation:"Section 204 identifies several circumstances establishing malice aforethought. These include an intention to cause death or grievous harm, knowledge that the act or omission will probably cause death or grievous harm, an intent to commit a felony, and an intention to facilitate the escape from custody of a person who has committed or attempted a felony. The prosecution must prove the relevant circumstance from the evidence."
+},
+
+{
+ question:"An accused unlawfully kills another person in the heat of passion following sudden provocation, before there is time for the passion to cool. What statutory provision should be considered?",
+ options:[
+  "Section 205, concerning killing on provocation.",
+  "Section 265, concerning theft.",
+  "Section 301, concerning housebreaking.",
+  "Section 394, concerning conspiracy."
+ ],
+ answer:0,
+ explanation:"Section 205 provides for circumstances in which an unlawful killing that would otherwise amount to murder may amount to manslaughter because it occurred in the heat of passion caused by sudden provocation before there was time for the passion to cool. The court must also be satisfied that the act causing death bears a reasonable relationship to the provocation. Section 206 defines provocation."
+},
+
+{
+ question:"An accused claims that the force used against another person was necessary to protect the accused from an unlawful attack. Which provision is relevant to the general defence of person or property?",
+ options:[
+  "Section 16, concerning duress or coercion.",
+  "Section 17, concerning defence of person or property.",
+  "Section 265, concerning theft.",
+  "Section 308, concerning false pretences."
+ ],
+ answer:1,
+ explanation:"Section 17 of the Penal Code addresses the defence of person or property. The court must examine the circumstances, including the nature of the threat, the necessity of the response and the applicable limits on the use of force. A claim of self-defence does not automatically justify every level of force."
+},
+
+{
+ question:"Why is causation essential in a prosecution for murder or manslaughter?",
+ options:[
+  "Because death alone automatically proves criminal liability.",
+  "Because it establishes the accused's financial position.",
+  "Because it replaces proof of an unlawful act or omission.",
+  "Because the prosecution must connect the accused's unlawful act or omission with the death."
+ ],
+ answer:3,
+ explanation:"For murder and manslaughter, the prosecution must establish that the accused's unlawful act or omission caused the death. Causation must be considered alongside the other elements, including malice aforethought for murder. The fact that a person has died does not by itself establish that a particular accused committed a homicide offence."
+},
+
+/* =====================================================
+   MODULE 3: OFFENCES AGAINST MORALITY
+===================================================== */
+
+{
+ question:"Under section 132 of the Penal Code, which circumstance may establish the offence of rape?",
+ options:[
+  "A consensual act between adults in every circumstance.",
+  "Unlawful carnal knowledge without consent, or consent obtained through one of the means specified by the section.",
+  "Any disagreement between two people.",
+  "A relationship that has ended."
+ ],
+ answer:1,
+ explanation:"Section 132 defines rape by reference to unlawful carnal knowledge without consent, or consent obtained through specified circumstances including force, threats, intimidation, fear of bodily harm, false representations as to the nature of the act, or impersonation of a husband in the circumstances stated by the section. The prosecution must prove the statutory elements and the relevant facts."
+},
+
+{
+ question:"A complainant alleges that consent to sexual intercourse was obtained through threats and intimidation. Which statutory provision is most directly relevant?",
+ options:[
+  "Section 132, defining rape.",
+  "Section 265, defining theft.",
+  "Section 292, defining robbery.",
+  "Section 318, concerning receiving stolen property."
+ ],
+ answer:0,
+ explanation:"Section 132 expressly includes consent obtained through force, threats or intimidation among the circumstances relevant to the definition of rape. The court must assess the evidence against the precise statutory requirements. A prior relationship between the parties does not by itself establish consent to the particular act."
+},
+
+{
+ question:"Which provision specifically creates the offence of attempted rape?",
+ options:[
+  "Section 138.",
+  "Section 247.",
+  "Section 134.",
+  "Section 394."
+ ],
+ answer:2,
+ explanation:"Section 134 creates the felony of attempted rape. The prosecution must establish the intention to commit rape and conduct amounting to an attempt under the applicable law. The general definition of attempt in section 389 is relevant when analysing whether the accused's conduct progressed beyond mere preparation."
+},
+
+{
+ question:"A person unlawfully and indecently assaults a woman or girl. Which provision should be examined?",
+ options:[
+  "Section 137(1), concerning indecent assault.",
+  "Section 199, concerning manslaughter.",
+  "Section 265, concerning theft.",
+  "Section 301, concerning housebreaking."
+ ],
+ answer:0,
+ explanation:"Section 137(1) addresses the unlawful and indecent assault of a woman or girl. The prosecution must prove the conduct falls within the statutory offence. The precise nature of the alleged act, the surrounding circumstances and admissible evidence must be considered."
+},
+
+{
+ question:"A person unlawfully has carnal knowledge of a girl who is below sixteen years of age. Which provision is most directly relevant?",
+ options:[
+  "Section 247, common assault.",
+  "Section 138(1), defilement of girls under sixteen.",
+  "Section 292, robbery.",
+  "Section 394, conspiracy."
+ ],
+ answer:1,
+ explanation:"Section 138(1) addresses unlawful carnal knowledge of a girl under sixteen years of age. The prosecution must establish the complainant's age and the prohibited conduct. The age threshold is a statutory element and must not be replaced by assumptions about physical appearance, maturity or the existence of a relationship."
+},
+
+{
+ question:"An accused argues that the accused believed a complainant was above the statutory age for defilement. Which provision must a student examine before assessing that argument?",
+ options:[
+  "Section 154, concerning knowledge of the age of a female.",
+  "Section 247, concerning common assault.",
+  "Section 292, concerning robbery.",
+  "Section 308, defining false pretences."
+ ],
+ answer:0,
+ explanation:"Section 154 is specifically concerned with knowledge of the age of a female in relation to the relevant offences. A student must examine this provision together with the specific offence charged rather than assuming that a mistaken belief about age is automatically a defence."
+},
+
+{
+ question:"A complainant reports an alleged sexual offence some time after the incident. What is the correct approach to the delay?",
+ options:[
+  "The delay automatically proves that the allegation is false.",
+  "The delay automatically proves that the accused is guilty.",
+  "The delay must be considered with all the admissible evidence; it does not by itself determine guilt or innocence.",
+  "The court must refuse to hear the case."
+ ],
+ answer:2,
+ explanation:"A delay in reporting is a circumstance that may be considered when evaluating the evidence, but it does not automatically establish that an allegation is false or true. The court must assess the whole body of admissible evidence and determine whether the prosecution has proved each element beyond reasonable doubt."
+},
+
+{
+ question:"In a prosecution for a sexual offence, which statement correctly describes the ordinary burden of proof?",
+ options:[
+  "The accused must prove innocence in every case.",
+  "The prosecution bears the burden of proving guilt beyond reasonable doubt, subject to applicable statutory rules.",
+  "The court may convict solely on public opinion.",
+  "The complainant's evidence must automatically be rejected if disputed."
+ ],
+ answer:1,
+ explanation:"The presumption of innocence is a fundamental principle of criminal justice. The prosecution ordinarily bears the burden of proving the charge beyond reasonable doubt. The court must assess the evidence according to the applicable rules of evidence and the elements of the offence."
+},
+
+{
+ question:"Why must a prosecutor identify the precise sexual offence alleged rather than simply charging a person with a general offence against morality?",
+ options:[
+  "Because different offences have different statutory elements that must be proved.",
+  "Because all offences against morality have identical elements.",
+  "Because the accused is not entitled to know the allegation.",
+  "Because identifying the offence removes the need for evidence."
+ ],
+ answer:0,
+ explanation:"The Penal Code creates distinct offences, including rape, attempted rape, indecent assault and defilement. Each offence has its own statutory requirements. Accurate identification of the offence is important for fair notice to the accused and for ensuring that the prosecution proves the correct elements."
+},
+
+{
+ question:"A court is deciding whether a sexual offence has been proved. Which approach is legally appropriate?",
+ options:[
+  "Rely on stereotypes about how a complainant should behave.",
+  "Assume that a prior relationship proves consent.",
+  "Decide the case using rumours and public opinion.",
+  "Evaluate the admissible evidence, credibility and surrounding circumstances against the elements of the charged offence."
+ ],
+ answer:3,
+ explanation:"A criminal court must decide the case according to the law and admissible evidence. Stereotypes about reporting behaviour, prior relationships or the expected conduct of complainants cannot replace proper legal analysis. The prosecution must prove the elements of the specific offence beyond reasonable doubt."
+},
+
+/* =====================================================
+   MODULE 4: OFFENCES AGAINST PROPERTY
+===================================================== */
+
+{
+ question:"Under section 265(1) of the Penal Code, which conduct may amount to theft?",
+ options:[
+  "Only borrowing property with the owner's permission.",
+  "Fraudulently and without claim of right taking property capable of being stolen, or fraudulently converting it to another person's use.",
+  "Only damaging property belonging to another person.",
+  "Only entering a building at night."
+ ],
+ answer:1,
+ explanation:"Section 265(1) defines theft through fraudulent taking or fraudulent conversion of something capable of being stolen, without claim of right. The provision is broader than a simple physical taking. It also covers fraudulent conversion of property already in the accused's possession."
+},
+
+{
+ question:"A person takes another person's money intending to use it freely, although the person intends to repay the same amount later. Which principle under section 265 is relevant?",
+ options:[
+  "The intention to repay always prevents theft.",
+  "The conduct can only amount to negligence.",
+  "In relation to money, an intention to use it at the taker's will may amount to fraudulent intent even if repayment is intended.",
+  "Money cannot be the subject of theft."
+ ],
+ answer:2,
+ explanation:"Section 265(2)(e) expressly recognises that, in the case of money, a person may act fraudulently by intending to use the money at their own will even if they intend to repay the amount later. Therefore, an intention to repay does not automatically prevent criminal liability for theft."
+},
+
+{
+ question:"An employee who is entrusted with money by an employer dishonestly converts that money to personal use. Which specific provision should be considered?",
+ options:[
+  "Section 278, concerning stealing by clerks and servants.",
+  "Section 247, concerning common assault.",
+  "Section 134, concerning attempted rape.",
+  "Section 394, concerning conspiracy to commit a felony."
+ ],
+ answer:0,
+ explanation:"Section 278 addresses stealing by clerks and servants. The prosecution must establish the relevant employment relationship and the dishonest taking or conversion falling within the statutory provision. The fact that an employee initially received property lawfully does not prevent a later fraudulent conversion from amounting to theft."
+},
+
+{
+ question:"A person knowingly makes a false representation of an existing fact to induce another person to hand over goods, intending to defraud that person. Which provisions are most directly relevant?",
+ options:[
+  "Sections 199 and 200.",
+  "Sections 308 and 309.",
+  "Sections 247 and 248.",
+  "Sections 397 and 398."
+ ],
+ answer:1,
+ explanation:"Section 308 defines a false pretence, including a false representation of a matter of fact or law, past or present, which the maker knows to be false or does not believe to be true. Section 309 addresses obtaining goods by false pretences with intent to defraud. The prosecution must establish the false representation, the required knowledge or belief, the intention to defraud and the obtaining of the property."
+},
+
+{
+ question:"A person uses actual violence immediately before stealing another person's property in order to overcome resistance and obtain the property. Which offence may arise?",
+ options:[
+  "Common assault only in every circumstance.",
+  "Obtaining by false pretences.",
+  "Robbery under section 292.",
+  "Accessory after the fact."
+ ],
+ answer:2,
+ explanation:"Section 292 defines robbery as stealing accompanied, at or immediately before or immediately after the stealing, by actual violence or a threat to use actual violence against a person or property for the purposes specified in the section. The prosecution must prove both the theft and the additional violence or threat element."
+},
+
+{
+ question:"A group of people, acting together, steals property while using actual violence to overcome resistance. Which additional provision should be examined when considering aggravated robbery?",
+ options:[
+  "Section 294, concerning aggravated robbery.",
+  "Section 265, concerning the definition of theft only.",
+  "Section 199, concerning manslaughter.",
+  "Section 308, defining false pretences."
+ ],
+ answer:0,
+ explanation:"Section 294 concerns aggravated robbery. It applies where the offender is armed with an offensive weapon or instrument, or is together with one or more persons, and steals while using or threatening actual violence in the circumstances specified by the section. The prosecution must prove the additional statutory circumstances; not every robbery automatically becomes aggravated robbery."
+},
+
+{
+ question:"A person breaks and enters a dwelling house at night with the intention of committing a felony inside. Which offence is most directly raised?",
+ options:[
+  "Common assault.",
+  "Burglary under section 301.",
+  "Obtaining by false pretences.",
+  "Conspiracy to commit a misdemeanour."
+ ],
+ answer:1,
+ explanation:"Section 301 addresses housebreaking and burglary. Breaking and entering a dwelling house with intent to commit a felony inside constitutes housebreaking; where the offence is committed at night, it is termed burglary. The prosecution must establish the breaking and entering, the nature of the premises, the intention to commit a felony and the relevant time of commission."
+},
+
+{
+ question:"A person enters a shop during the day without breaking anything, intending to commit a felony inside. Which provision should be considered?",
+ options:[
+  "Section 302, concerning entering a dwelling house or other building with intent to commit a felony.",
+  "Section 292, concerning robbery.",
+  "Section 248, concerning assault occasioning actual bodily harm.",
+  "Section 397, concerning accessories after the fact."
+ ],
+ answer:0,
+ explanation:"Section 302 addresses entering or being in a dwelling house or another building with intent to commit a felony inside. It is important to distinguish this offence from section 301, which specifically concerns breaking and entering a dwelling house and the related offence of burglary. The absence of a physical breaking does not automatically exclude liability under section 302."
+},
+
+{
+ question:"A person receives or retains property knowing, or having reason to believe, that it was feloniously stolen. Which statutory provision is relevant?",
+ options:[
+  "Section 265 only.",
+  "Section 318(1), concerning receiving or retaining feloniously stolen property.",
+  "Section 247, concerning common assault.",
+  "Section 394, concerning conspiracy."
+ ],
+ answer:1,
+ explanation:"Section 318(1) criminalises receiving or retaining property knowing or having reason to believe that it was feloniously stolen, taken, extorted, obtained or disposed of. The prosecution must prove the relevant knowledge or reason to believe and the prohibited receipt or retention. This offence is distinct from participation in the original theft."
+},
+
+{
+ question:"In Wilson Makasa Kapasa v The People (1980) ZR 114, what important distinction did the Supreme Court make concerning theft and obtaining by false pretences?",
+ options:[
+  "Every false representation automatically amounts to robbery.",
+  "Theft and obtaining by false pretences are identical offences.",
+  "Where the complainants did not intend to part with ownership of the money, the conduct could amount to theft rather than obtaining by false pretences.",
+  "A person cannot be convicted of theft if the property is money."
+ ],
+ answer:2,
+ 
+ explanation:"In Wilson Makasa Kapasa v The People (1980) ZR 114, the Supreme Court considered the distinction between obtaining by false pretences and theft. The complainants had handed over money without intending to part with ownership. The Court held that the conduct amounted to theft under section 265 and considered section 188(2) of the Criminal Procedure Code, which permits an alternative conviction for stealing where the relevant requirements are satisfied."
+},
+
+/* =====================================================
+   MODULE 5: OFFENCES AGAINST PUBLIC ORDER
+===================================================== */
+
+
+{
+ question:"Under section 43 of the Penal Code, which conduct may amount to treason?",
+ options:[
+  "Peacefully criticising a government policy.",
+  "Preparing or endeavouring to overthrow the Government by unlawful means.",
+  "Disagreeing with a public officer.",
+  "Failing to attend a public meeting."
+ ],
+ answer:1,
+ explanation:"Section 43 addresses treason. It includes preparing or endeavouring to overthrow the Government as established by law through unlawful means, as well as other specified conduct involving force, invasion and assistance to an enemy during war. The prosecution must establish the particular statutory conduct and the required mental element."
+},
+
+{
+ question:"Under section 43(2), what does the expression 'by force' mean in relation to certain acts of treason?",
+ options:[
+  "Any disagreement with government policy.",
+  "Any peaceful public demonstration.",
+  "Force likely to imperil State safety or cause death, grievous harm or serious property damage, or a calculated show of such force.",
+  "Any statement made against a government official."
+ ],
+ answer:2,
+ explanation:"Section 43(2) explains the meaning of force for specified purposes under section 43(1). It includes force likely to imperil the safety of the State or cause death, grievous harm or serious property damage, and a show of force calculated to create reasonable apprehension that such force will be used."
+},
+
+{
+ question:"A person knows that another person intends to commit treason but deliberately fails to report the information to any of the persons or authorities identified by law and makes no reasonable effort to prevent the offence. Which offence may arise?",
+ options:[
+  "Common assault.",
+  "Misprision of treason under section 44.",
+  "Theft under section 265.",
+  "Unlawful wounding."
+ ],
+ answer:1,
+ explanation:"Section 44 deals with concealment of treason, commonly called misprision of treason. It covers becoming an accessory after the fact to treason and, in the circumstances specified by the section, failing to report knowledge of an intended treason or use reasonable endeavours to prevent its commission."
+},
+
+{
+ question:"Which statement best distinguishes treason-felony under section 45 from treason under section 43?",
+ options:[
+  "Treason-felony concerns specified preparations or attempts to procure alterations of law or government policy, or to usurp executive power, by unlawful means.",
+  "Treason-felony is simply an ordinary disagreement with government policy.",
+  "Treason-felony is an offence involving only the theft of government property.",
+  "Treason-felony applies only to persons who participate in a riot."
+ ],
+ answer:0,
+ explanation:"Section 45 creates treason-felony. It concerns preparing or endeavouring to procure by unlawful means alterations of the law or policies of Government, or carrying out an enterprise which usurps executive power in a public and general matter. It is distinct from the specified conduct constituting treason under section 43."
+},
+
+{
+ question:"A person, without lawful authority, organises and assists preparations for a warlike undertaking involving a tribal group. Which offence should be considered?",
+ options:[
+  "Obtaining property by false pretences.",
+  "Common assault.",
+  "Promoting tribal war under section 46.",
+  "Receiving stolen property."
+ ],
+ answer:2,
+ explanation:"Section 46 addresses promoting tribal war. It covers carrying on, preparing for, aiding or advising the carrying on of, or preparation for, a war or warlike undertaking involving a chief or tribal group without lawful authority. The prosecution must establish the conduct and circumstances specified by the provision."
+},
+
+{
+ question:"What is the legal status of section 47 of the Penal Code, which previously appeared between promoting tribal war and inciting to mutiny?",
+ options:[
+  "It creates the offence of treason.",
+  "It was repealed by Act No. 35 of 1973.",
+  "It creates the offence of robbery.",
+  "It is the principal provision on unlawful assembly."
+ ],
+ answer:1,
+ explanation:"Section 47 was repealed by Act No. 35 of 1973. A student must distinguish repealed provisions from offences that remain in the Penal Code. The existence of a section number in an older text does not mean that it remains operative law."
+},
+
+{
+ question:"A person deliberately attempts to persuade a member of the Zambia Police Service to abandon the member's duty and allegiance to the President, or encourages the member to commit mutiny. Which provision is relevant?",
+ options:[
+  "Section 48, concerning inciting to mutiny.",
+  "Section 74, defining unlawful assembly.",
+  "Section 265, defining theft.",
+  "Section 292, defining robbery."
+ ],
+ answer:0,
+ explanation:"Section 48 addresses inciting to mutiny. It covers advised attempts to seduce persons serving in the Defence Force or members of the Zambia Police Force from their duty and allegiance to the President, or to incite them to commit mutiny or related acts specified in the section."
+},
+
+{
+ question:"A person assists or encourages a member of the Defence Force to commit an act of mutiny. Which provision specifically addresses aiding soldiers or police in acts of mutiny?",
+ options:[
+  "Section 43.",
+  "Section 49.",
+  "Section 76.",
+  "Section 301."
+ ],
+ answer:1,
+ explanation:"Section 49 addresses aiding soldiers or police in acts of mutiny. It covers aiding, abetting or being an accessory to specified acts of mutiny, and certain incitement to sedition or disobedience to a lawful order by a superior officer. The precise statutory circumstances must be proved."
+},
+
+{
+ question:"Three or more persons assemble with the intention of committing an offence. Under section 74, how may their assembly be classified?",
+ options:[
+  "It is automatically a lawful assembly in every circumstance.",
+  "It is an unlawful assembly.",
+  "It is automatically a completed riot.",
+  "It is necessarily a civil dispute."
+ ],
+ answer:1,
+ explanation:"Section 74(1) defines an unlawful assembly. One basis is an assembly of three or more persons with intent to commit an offence. The section also addresses persons assembled for a common purpose whose conduct causes reasonable fear of a breach of the peace or needlessly provokes others to commit one. A riot is separately defined under section 74(2)."
+},
+
+{
+ question:"An unlawful assembly begins executing its common purpose through a breach of the peace, causing terror to the public. What is the legal classification under section 74(2)?",
+ options:[
+  "A conspiracy only.",
+  "A private gathering.",
+  "A riot.",
+  "An ordinary contractual disagreement."
+ ],
+ answer:2,
+ explanation:"Section 74(2) provides that when an unlawful assembly begins to execute a common purpose by a breach of the peace and to the terror of the public, the assembly is called a riot. Sections 75 and 76 separately provide for punishment of participation in an unlawful assembly and participation in a riot."
+}
+];
+/* Randomly select 30 different questions from the 50-question bank. */
+
+/* =====================================================
+   LAWBRIDGE ZAMBIA
+   CRIMINAL LAW II FINAL ASSESSMENT
+   FIVE MODULES | 50-QUESTION BANK | 30 QUESTIONS
+===================================================== */
+
+const moduleNames = [
+  "Module 1: Inchoate and Participatory Offences",
+  "Module 2: Offences Against the Person",
+  "Module 3: Offences Against Morality",
+  "Module 4: Offences Against Property",
+  "Module 5: Offences Against Public Order"
+];
+
+/* Assign every question to its correct module. */
+questionBank.forEach((question, index) => {
+  const moduleIndex = Math.floor(index / 10);
+  question.module = moduleNames[moduleIndex];
+});
+
+/* Each examination contains six questions from each module. */
+function createAssessment() {
+  const selected = [];
+
+  for (let i = 0; i < 5; i++) {
+    const moduleQuestions = questionBank.slice(i * 10, (i + 1) * 10);
+    selected.push(...shuffleQuestions(moduleQuestions).slice(0, 6));
+  }
+
+  return shuffleQuestions(selected);
+}
+
+let questions = createAssessment();
+
+const questionContainer = document.getElementById("questionContainer");
+const studentNameInput = document.getElementById("studentName");
+const studentMessage = document.getElementById("studentMessage");
+
+const ATTEMPT_STORAGE_KEY = "lawbridge_criminal_law_ii_attempts";
+
+let assessmentSubmitted = false;
+
+function getAssessmentAttempts() {
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem(ATTEMPT_STORAGE_KEY) || "[]"
+    );
+
+    return Array.isArray(saved) ? saved : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function saveAssessmentAttempt(name, score, percentage, moduleResults) {
+  const attempts = getAssessmentAttempts();
+
+  attempts.push({
+    name,
+    score,
+    total: questions.length,
+    percentage,
+    moduleResults,
+    date: new Date().toISOString()
+  });
+
+  try {
+    localStorage.setItem(
+      ATTEMPT_STORAGE_KEY,
+      JSON.stringify(attempts)
+    );
+  } catch (error) {
+    alert("Your result could not be saved on this device. Please check browser storage.");
+  }
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[character]);
+}
+
+function shuffleQuestions(list) {
+  const shuffled = [...list];
+
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  return shuffled;
+}
+
+/* =====================================================
+   LEADERBOARD
+===================================================== */
+
+function renderLeaderboard() {
+  const attempts = getAssessmentAttempts();
+  const leaderboard = document.getElementById("leaderboard");
+
+  const bestResults = {};
+
+  attempts.forEach(attempt => {
+    const key = attempt.name.trim().toLowerCase();
+
+    if (
+      !bestResults[key] ||
+      attempt.percentage > bestResults[key].percentage ||
+      (
+        attempt.percentage === bestResults[key].percentage &&
+        new Date(attempt.date) < new Date(bestResults[key].date)
+      )
+    ) {
+      bestResults[key] = attempt;
+    }
+  });
+
+  const rankings = Object.values(bestResults).sort((a, b) => {
+    if (b.percentage !== a.percentage) {
+      return b.percentage - a.percentage;
+    }
+
+    return new Date(a.date) - new Date(b.date);
+  });
+
+  if (rankings.length === 0) {
+    leaderboard.innerHTML =
+      "<p>No students have completed the assessment yet.</p>";
+    return;
+  }
+
+  leaderboard.innerHTML = rankings.slice(0, 10).map((student, index) => `
+    <div class="leaderboard-entry">
+      <span class="leaderboard-rank">#${index + 1}</span>
+      <strong>${escapeHTML(student.name)}</strong>
+      <span style="float:right;font-weight:bold;">
+        ${student.percentage}%
+      </span>
+      <p>${student.score} out of ${student.total || 30} marks</p>
+    </div>
+  `).join("");
+}
+
+/* =====================================================
+   STUDENT ATTEMPT HISTORY
+===================================================== */
+
+function renderAttemptHistory() {
+  const attempts = getAssessmentAttempts();
+  const history = document.getElementById("attemptHistory");
+  const name = studentNameInput.value.trim().toLowerCase();
+
+  if (!name) {
+    history.innerHTML =
+      "<p>Enter your name to view your assessment history.</p>";
+    return;
+  }
+
+  const myAttempts = attempts
+    .filter(attempt => attempt.name.trim().toLowerCase() === name)
+    .sort((a, b) => new Date(b.date) - new Date(a.date));
+
+  if (myAttempts.length === 0) {
+    history.innerHTML =
+      "<p>No assessment attempts recorded under this name yet.</p>";
+    return;
+  }
+
+  history.innerHTML = myAttempts.map((attempt, index) => `
+    <div class="history-entry">
+      <strong>Attempt ${myAttempts.length - index}</strong>
+      <p>
+        Score: ${attempt.score} out of ${attempt.total || 30}
+        (${attempt.percentage}%)
+      </p>
+      <p>Date: ${new Date(attempt.date).toLocaleString()}</p>
+      <p>Status: ${attempt.percentage >= 50 ? "PASS" : "NOT YET PASSED"}</p>
+    </div>
+  `).join("");
+}
+
+/* =====================================================
+   PROGRESS TRACKING
+===================================================== */
+
+function updateAssessmentProgress() {
+  const answered = document.querySelectorAll(
+    '#questionContainer input[type="radio"]:checked'
+  ).length;
+
+  const total = questions.length;
+  const percentage = total === 0 ? 0 : (answered / total) * 100;
+
+  document.getElementById("progressText").textContent =
+    `${answered} of ${total} questions answered`;
+
+  document.getElementById("progressFill").style.width =
+    `${percentage}%`;
+}
+
+/* =====================================================
+   DISPLAY QUESTIONS
+===================================================== */
+
+function renderQuestions() {
+  questionContainer.innerHTML = "";
+
+  questions.forEach((q, index) => {
+    const card = document.createElement("section");
+    card.className = "question";
+
+    let optionsHTML = "";
+
+    q.options.forEach((option, optionIndex) => {
+      optionsHTML += `
+        <label class="option">
+          <input
+            type="radio"
+            name="question${index}"
+            value="${optionIndex}"
+          >
+          <span>${String.fromCharCode(65 + optionIndex)}. ${option}</span>
+        </label>
+      `;
+    });
+
+    card.innerHTML = `
+      <div class="question-number">
+        ${escapeHTML(q.module)}
+      </div>
+
+      <h3>Question ${index + 1} of ${questions.length}</h3>
+
+      <p>${q.question}</p>
+
+      ${optionsHTML}
+    `;
+
+    questionContainer.appendChild(card);
+
+    card.querySelectorAll('input[type="radio"]').forEach(input => {
+      input.addEventListener("change", updateAssessmentProgress);
+    });
+  });
+
+  updateAssessmentProgress();
+}
+
+/* =====================================================
+   MODULE PERFORMANCE
+===================================================== */
+
+function getModuleResults(answers) {
+  const results = moduleNames.map(name => ({
+    name,
+    correct: 0,
+    total: 0,
+    percentage: 0
+  }));
+
+  questions.forEach((q, index) => {
+    const module = results.find(item => item.name === q.module);
+
+    if (!module) return;
+
+    module.total++;
+
+    if (answers[index] === q.answer) {
+      module.correct++;
+    }
+  });
+
+  results.forEach(module => {
+    module.percentage = module.total
+      ? Math.round((module.correct / module.total) * 100)
+      : 0;
+  });
+
+  return results;
+}
+
+function displayModulePerformance(results) {
+  const container = document.getElementById("modulePerformance");
+
+  container.innerHTML = results.map(module => {
+    let feedback;
+
+    if (module.percentage >= 80) {
+      feedback = "Strong understanding. Maintain this standard.";
+    } else if (module.percentage >= 50) {
+      feedback = "Satisfactory. Further revision is recommended.";
+    } else {
+      feedback = "Needs improvement. Revisit this module.";
+    }
+
+    return `
+      <div class="performance-card">
+        <h4>${escapeHTML(module.name)}</h4>
+
+        <div class="performance-score">
+          ${module.percentage}%
+        </div>
+
+        <p>${module.correct} correct out of ${module.total}</p>
+
+        <div class="performance-bar">
+          <div class="performance-fill"
+            style="width:${module.percentage}%"></div>
+        </div>
+
+        <div class="performance-feedback">
+          ${feedback}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+/* =====================================================
+   SUBMIT AND MARK ASSESSMENT
+===================================================== */
+
+function submitAssessment() {
+  if (assessmentSubmitted) {
+    studentMessage.textContent =
+      "This attempt has already been submitted. Use Retake Assessment to begin another attempt.";
+    return;
+  }
+
+  const studentName = studentNameInput.value.trim();
+
+  if (!studentName) {
+    studentMessage.textContent =
+      "Please enter your name before submitting the assessment.";
+
+    studentNameInput.focus();
+    return;
+  }
+
+  const answers = [];
+  let score = 0;
+
+  for (let i = 0; i < questions.length; i++) {
+    const selected = document.querySelector(
+      `input[name="question${i}"]:checked`
+    );
+
+    if (!selected) {
+      alert(
+        "Please answer all questions before submitting. Question " +
+        (i + 1) + " is unanswered."
+      );
+
+      return;
+    }
+
+    const answer = Number(selected.value);
+    answers.push(answer);
+
+    if (answer === questions[i].answer) {
+      score++;
+    }
+  }
+
+  assessmentSubmitted = true;
+  studentMessage.textContent = "";
+
+  const percentage = Math.round((score / questions.length) * 100);
+  const passed = percentage >= 50;
+
+  const moduleResults = getModuleResults(answers);
+
+  saveAssessmentAttempt(
+    studentName,
+    score,
+    percentage,
+    moduleResults
+  );
+
+  renderLeaderboard();
+  renderAttemptHistory();
+
+  document.getElementById("score").textContent =
+    `${score} / ${questions.length} (${percentage}%)`;
+
+  document.getElementById("status").textContent =
+    passed ? "PASS" : "NOT YET PASSED";
+
+  document.getElementById("status").style.color =
+    passed ? "#176b3a" : "#a12d2d";
+
+  document.getElementById("resultMessage").textContent =
+    passed
+      ? "Congratulations. You have achieved the required pass mark."
+      : "You have not yet achieved the pass mark. Review the explanations and try again.";
+
+  document.getElementById("resultDetails").textContent =
+    `Correct answers: ${score}. Incorrect answers: ${questions.length - score}. Pass mark: 50%.`;
+
+  const strongest = [...moduleResults].sort(
+    (a, b) => b.percentage - a.percentage
+  )[0];
+
+  const weakest = [...moduleResults].sort(
+    (a, b) => a.percentage - b.percentage
+  )[0];
+
+  document.getElementById("performanceSummary").innerHTML = `
+    <h3>Your Performance Summary</h3>
+
+    <p>
+      <strong>Strongest area:</strong>
+      ${escapeHTML(strongest.name)}
+      (${strongest.percentage}%)
+    </p>
+
+    <p>
+      <strong>Area requiring most attention:</strong>
+      ${escapeHTML(weakest.name)}
+      (${weakest.percentage}%)
+    </p>
+
+    <p>
+      Use the module breakdown below to guide your revision.
+    </p>
+  `;
+
+  displayModulePerformance(moduleResults);
+
+  const feedback = document.getElementById("feedbackContainer");
+
+  feedback.innerHTML =
+    "<h3>Answer Review and Legal Explanations</h3>";
+
+  questions.forEach((q, index) => {
+    const correct = answers[index] === q.answer;
+    const review = document.createElement("div");
+
+    review.className = "feedback";
+
+    review.innerHTML = `
+      <strong>
+        Question ${index + 1} — ${escapeHTML(q.module)}
+      </strong>
+
+      <p class="${correct ? "correct-answer" : "wrong-answer"}">
+        ${correct ? "Correct answer" : "Incorrect answer"}
+      </p>
+
+      <p>
+        <strong>Your answer:</strong>
+        ${String.fromCharCode(65 + answers[index])}.
+        ${escapeHTML(q.options[answers[index]])}
+      </p>
+
+      <p>
+        <strong>Correct option:</strong>
+        ${String.fromCharCode(65 + q.answer)}.
+        ${escapeHTML(q.options[q.answer])}
+      </p>
+
+      <p class="explanation">
+        ${escapeHTML(q.explanation)}
+      </p>
+    `;
+
+    feedback.appendChild(review);
+  });
+
+  document.getElementById("result").style.display = "block";
+
+  document.getElementById("submitBtn").disabled = true;
+
+  document.querySelectorAll(
+    '#questionContainer input[type="radio"]'
+  ).forEach(input => {
+    input.disabled = true;
+  });
+
+  document.getElementById("result").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+/* =====================================================
+   RETAKE ASSESSMENT
+===================================================== */
+
+function resetAssessment() {
+  questions = createAssessment();
+
+  assessmentSubmitted = false;
+
+  renderQuestions();
+
+  document.getElementById("result").style.display = "none";
+  document.getElementById("submitBtn").disabled = false;
+
+  studentMessage.textContent = "";
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+/* =====================================================
+   INITIALISE ASSESSMENT
+===================================================== */
+
+studentNameInput.addEventListener("input", () => {
+  studentMessage.textContent = "";
+  renderAttemptHistory();
+});
+
+renderLeaderboard();
+renderAttemptHistory();
+renderQuestions();
+
+</script>
+
+</body>
+</html>

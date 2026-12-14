@@ -1,0 +1,3317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Criminal Law II — Module 5 | LAWBRIDGE Zambia</title>
+
+<style>
+:root{
+  --navy:#101b35;
+  --navy2:#1b2c4d;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --ink:#202b3c;
+  --muted:#687386;
+  --line:#e2e7ef;
+  --white:#fff;
+  --green:#168052;
+  --red:#b42318;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.72;
+}
+header{
+  background:linear-gradient(125deg,var(--navy),var(--navy2));
+  color:#fff;
+  padding:25px max(20px,calc((100% - 1160px)/2));
+  border-bottom:4px solid var(--gold);
+}
+.brand{
+  color:var(--gold);
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.tag{
+  color:#cbd5e1;
+  font-size:12px;
+  letter-spacing:1px;
+  margin-top:5px;
+}
+header h1{
+  font-size:clamp(25px,4vw,35px);
+  line-height:1.2;
+  margin:15px 0 9px;
+}
+header p{
+  color:#e1e8f2;
+  max-width:800px;
+  margin:0;
+}
+.wrap{
+  max-width:1160px;
+  margin:25px auto;
+  padding:0 18px;
+  display:grid;
+  grid-template-columns:295px minmax(0,1fr);
+  gap:22px;
+  align-items:start;
+}
+aside,.panel{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:13px;
+  box-shadow:0 5px 22px #14233b0b;
+}
+aside{
+  padding:18px;
+  position:sticky;
+  top:15px;
+  max-height:calc(100vh - 30px);
+  overflow-y:auto;
+}
+aside h2{
+  color:var(--navy);
+  font-size:17px;
+  margin:0 0 12px;
+}
+.progress{
+  background:#e9edf3;
+  height:8px;
+  border-radius:20px;
+  overflow:hidden;
+  margin:9px 0 5px;
+}
+.progress span{
+  display:block;
+  height:100%;
+  width:0;
+  background:var(--gold);
+  transition:.25s;
+}
+#progressText{
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:13px;
+}
+.topic{
+  width:100%;
+  border:0;
+  border-radius:8px;
+  padding:11px 12px;
+  margin:4px 0;
+  text-align:left;
+  color:#29374b;
+  background:#f5f7fa;
+  cursor:pointer;
+  font-size:13px;
+  line-height:1.45;
+}
+.topic:hover,.topic.active{
+  background:var(--navy);
+  color:white;
+}
+.topic.done:after{
+  content:" ✓";
+  color:#54d49b;
+  font-weight:bold;
+}
+.side-links{
+  border-top:1px solid var(--line);
+  margin-top:15px;
+  padding-top:13px;
+  font-size:13px;
+}
+.side-links a{
+  display:block;
+  margin:8px 0;
+  color:#315d91;
+  text-decoration:none;
+}
+.side-links a:hover{text-decoration:underline}
+.panel{
+  padding:clamp(20px,4vw,38px);
+  min-width:0;
+}
+.eyebrow{
+  color:#987126;
+  font-weight:bold;
+  font-size:12px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+#title{
+  color:var(--navy);
+  font-size:clamp(23px,3vw,29px);
+  line-height:1.3;
+  margin:9px 0 20px;
+}
+#content h3{
+  color:var(--navy);
+  font-size:18px;
+  margin:25px 0 8px;
+}
+#content h4{
+  color:#263b5b;
+  font-size:15px;
+  margin:18px 0 5px;
+}
+#content p{margin:10px 0}
+#content ul,#content ol{padding-left:23px}
+#content li{margin:7px 0}
+.callout,.note,.warning,.example{
+  padding:15px 17px;
+  border-radius:8px;
+  margin:17px 0;
+}
+.callout{
+  background:#fff8e8;
+  border-left:4px solid var(--gold);
+}
+.note{
+  background:#eef4fb;
+  border-left:4px solid #6586b5;
+}
+.warning{
+  background:#fff0ef;
+  border-left:4px solid #c45c52;
+}
+.example{
+  background:#f2f8f4;
+  border-left:4px solid #38966b;
+}
+.definition{
+  background:#f6f7fa;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:13px 15px;
+  margin:14px 0;
+}
+.definition strong{color:var(--navy)}
+.casebox{
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:14px 16px;
+  margin:14px 0;
+}
+.casebox strong{color:var(--navy)}
+.statute{
+  display:inline-block;
+  background:#edf1f7;
+  color:#263b5b;
+  border-radius:5px;
+  padding:3px 7px;
+  font-size:12px;
+  font-weight:bold;
+  margin:2px;
+}
+.nav{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  border-top:1px solid var(--line);
+  padding-top:19px;
+  margin-top:30px;
+}
+.action{
+  border:0;
+  border-radius:8px;
+  background:var(--navy);
+  color:#fff;
+  font-weight:bold;
+  padding:11px 16px;
+  cursor:pointer;
+}
+.action.secondary{
+  background:#e9edf4;
+  color:var(--navy);
+}
+.action.gold{
+  background:var(--gold);
+  color:#17243a;
+}
+.action:disabled{
+  opacity:.4;
+  cursor:not-allowed;
+}
+.question{
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:16px;
+  margin:15px 0;
+}
+.question strong{
+  color:var(--navy);
+  display:block;
+  margin-bottom:10px;
+}
+.question label{
+  display:block;
+  padding:7px 9px;
+  border-radius:6px;
+  cursor:pointer;
+  margin:4px 0;
+}
+.question label:hover{background:#f2f5f9}
+.question input{margin-right:9px}
+.feedback{font-weight:bold;margin-top:10px}
+.explanation{
+  background:#eef4fb;
+  border-radius:7px;
+  padding:10px 12px;
+  margin-top:9px;
+  font-size:13px;
+  font-weight:normal;
+}
+.resource{
+  border:1px solid var(--line);
+  padding:13px 15px;
+  border-radius:9px;
+  margin:11px 0;
+}
+.resource a{font-weight:bold;color:#315d91}
+.small{font-size:12px;color:var(--muted)}
+footer{
+  max-width:1160px;
+  margin:0 auto 30px;
+  padding:0 18px;
+  color:var(--muted);
+  font-size:12px;
+}
+@media(max-width:820px){
+  .wrap{grid-template-columns:1fr}
+  aside{position:static;max-height:none}
+  .nav{flex-wrap:wrap}
+  .action{flex:1}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE ZAMBIA</div>
+  <div class="tag">LEGAL LEARNING • CRIMINAL LAW II</div>
+  <h1>Module 5: Offences Against Public Order</h1>
+  <p>
+    A detailed study of offences against the State and public tranquillity
+    under Zambian criminal law, including treason, treason-felony,
+    sedition, mutiny, unlawful assembly and riots.
+  </p>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <h2>Module contents</h2>
+  <div class="progress"><span id="bar"></span></div>
+  <div id="progressText">0 of 10 topics completed</div>
+  <div id="topics"></div>
+
+  <div class="side-links">
+    <a href="criminal-law-ii-module-4.html">← Module 4: Offences Against Property</a>
+    <a href="criminal-law-ii-home.html">← Criminal Law II Homepage</a>
+  </div>
+
+  <p class="small">
+    Your lesson progress is saved automatically on this device.
+  </p>
+</aside>
+
+<main class="panel">
+  <div class="eyebrow" id="eyebrow">Topic 1 of 10</div>
+  <h2 id="title"></h2>
+  <div id="content"></div>
+
+  <div class="nav">
+    <button class="action secondary" id="prev">← Previous</button>
+    <button class="action gold" id="mark">Mark as completed</button>
+    <button class="action" id="next">Next →</button>
+  </div>
+</main>
+
+</div>
+
+<footer>
+  <p>
+    <strong>LAWBRIDGE ZAMBIA — Criminal Law II.</strong>
+    This learning material is intended for academic study and revision.
+    It is not a substitute for the official legislation, full court
+    judgments or professional legal advice.
+  </p>
+  <p>
+    Principal legislation: Penal Code Act, Chapter 87, particularly
+    sections 43–70 and 74–93. Relevant constitutional provisions include
+    Articles 11, 20 and 21 of the Constitution of Zambia.
+  </p>
+  <p>
+    Legislation and online legal materials should be checked for
+    subsequent amendments before being relied upon in legal practice.
+  </p>
+</footer>
+
+<script>
+
+const lessons = [
+
+/* TOPIC 1 */
+
+{
+title:"Introduction to offences against public order",
+body:`
+
+<h3>1.1 Meaning of offences against public order</h3>
+
+<p>
+Offences against public order are criminal offences concerned with
+conduct that threatens the security of the State, the peaceful
+organisation of society or the safety of members of the public.
+They protect the public from serious disorder and protect the
+constitutional and legal institutions through which the State
+is governed.
+</p>
+
+<p>
+Public order is important because society depends on people being
+able to live, work, assemble and conduct their activities peacefully.
+Where individuals or groups use unlawful violence, organise armed
+rebellion, encourage mutiny or create serious public disorder,
+the stability and safety of society may be threatened.
+</p>
+
+<p>
+The criminal law therefore creates offences intended to prevent
+and punish particular forms of conduct that threaten these interests.
+However, the existence of these offences does not mean that every
+disagreement, protest or criticism of government is criminal.
+The prosecution must prove the particular offence charged.
+</p>
+
+<h3>1.2 Meaning of public tranquillity</h3>
+
+<p>
+Public tranquillity refers to a state of peace and order in the
+community. It involves the ability of people to go about their
+lawful activities without being exposed to serious violence,
+intimidation or disorder.
+</p>
+
+<p>
+For example, people should be able to attend school, operate
+businesses, travel, attend public meetings and use public roads
+without being subjected to unlawful violence.
+</p>
+
+<p>
+The law protects public tranquillity by criminalising certain
+conduct such as unlawful assembly, riot, affray and threatening
+violence.
+</p>
+
+<h3>1.3 Meaning of State security</h3>
+
+<p>
+State security concerns the protection of Zambia as a sovereign
+State and the lawful institutions responsible for governing it.
+It includes protection against attempts to overthrow the
+Government by unlawful means, armed invasion, mutiny and other
+serious threats identified by legislation.
+</p>
+
+<p>
+This explains why the Penal Code treats treason as an extremely
+serious offence. Treason is not simply a disagreement with the
+Government. It involves conduct falling within the specific
+statutory definition.
+</p>
+
+<h3>1.4 Main categories under the Penal Code</h3>
+
+<p>
+The Penal Code Act, Chapter 87, places offences against public
+order under Part II, Division I.
+</p>
+
+<p>The main areas include:</p>
+
+<ul>
+<li><strong>Treason and related offences:</strong> Sections 43–52.</li>
+<li><strong>Prohibited publications and seditious practices:</strong> Sections 53–62.</li>
+<li><strong>Other offences against public order:</strong> Sections 63–70.</li>
+<li><strong>Unlawful assemblies and riots:</strong> Sections 74–83.</li>
+<li><strong>Other offences against public tranquillity:</strong> Sections 84–93.</li>
+</ul>
+
+<h3>1.5 The purpose of criminalising these offences</h3>
+
+<p>
+The law seeks to protect several important interests.
+</p>
+
+<ol>
+<li><strong>Protection of the State:</strong> Preventing attempts
+to overthrow lawful government by unlawful means or assist an
+armed attack against Zambia.</li>
+
+<li><strong>Protection of public safety:</strong> Preventing
+violence, serious disorder and conduct that exposes members
+of the public to danger.</li>
+
+<li><strong>Protection of lawful authority:</strong> Preventing
+conduct such as mutiny and certain forms of interference with
+lawful command.</li>
+
+<li><strong>Protection of communities:</strong> Preventing
+conduct that encourages tribal warfare or hostility that
+may lead to violence.</li>
+
+<li><strong>Protection of peaceful public life:</strong>
+Ensuring that members of society can exercise their lawful
+rights without being subjected to serious disorder.</li>
+</ol>
+
+<h3>1.6 Constitutional rights and public order</h3>
+
+<p>
+The Constitution of Zambia protects fundamental rights that
+are directly relevant to offences against public order.
+</p>
+
+<ul>
+<li><strong>Article 20:</strong> Protects freedom of expression,
+including the right to hold opinions and communicate ideas.</li>
+<li><strong>Article 21:</strong> Protects freedom of assembly
+and association.</li>
+<li><strong>Article 11:</strong> Recognises fundamental rights
+and freedoms subject to the Constitution.</li>
+</ul>
+
+<p>
+These rights are not unlimited. Articles 20 and 21 contain
+provisions permitting certain restrictions, including restrictions
+reasonably required in the interests of public safety and public
+order, subject to the constitutional test.
+</p>
+
+<div class="callout">
+<strong>Important legal principle:</strong>
+A peaceful gathering, political discussion, criticism of public
+officials or demand for constitutional reform does not automatically
+amount to a criminal offence. The State must identify the particular
+law allegedly violated and prove its elements.
+</div>
+
+<h3>1.7 Understanding the elements of a public order offence</h3>
+
+<p>
+As with other criminal offences, public order offences must be
+analysed by identifying the conduct prohibited by law and the
+mental element required by the relevant provision.
+</p>
+
+<p>
+The <strong>actus reus</strong> refers to the prohibited act,
+omission or conduct. The <strong>mens rea</strong> refers to
+the required mental element, such as intention, knowledge or
+another specified state of mind.
+</p>
+
+<p>
+The exact requirements differ from one offence to another.
+For example, treason, concealment of treason and unlawful
+assembly do not have identical elements.
+</p>
+
+<div class="example">
+<strong>Illustration:</strong>
+A group of students peacefully gathers to discuss a proposed
+change to university policy. The mere fact that several students
+have assembled does not establish an unlawful assembly.
+The statutory requirements of section 74 must be examined.
+</div>
+
+<h3>1.8 How to approach examination questions</h3>
+
+<p>
+When answering a question on offences against public order,
+a student should:
+</p>
+
+<ol>
+<li>Identify the offence raised by the facts.</li>
+<li>State the relevant statutory provision.</li>
+<li>Explain the meaning of the offence.</li>
+<li>Identify each element that the prosecution must prove.</li>
+<li>Explain the required intention or knowledge, where applicable.</li>
+<li>Apply the elements to the facts of the question.</li>
+<li>Consider relevant constitutional protections and other legal issues.</li>
+<li>Reach a reasoned conclusion.</li>
+</ol>
+
+<div class="note">
+<strong>Topic summary:</strong>
+Offences against public order protect the State, public safety
+and peaceful community life. The Penal Code contains several
+different offences, and each must be analysed according to
+its own statutory elements.
+</div>
+`
+},
+
+/* TOPIC 2 */
+
+{
+title:"Treason: meaning, elements and punishment",
+body:`
+
+<h3>2.1 Meaning of treason</h3>
+
+<p>
+Treason is one of the most serious offences against the State.
+It involves conduct directed at undermining the sovereignty,
+security or lawful constitutional government of Zambia in the
+circumstances described by the Penal Code.
+</p>
+
+<p>
+The offence is intended to protect the State against serious
+acts such as attempts to overthrow the Government by unlawful
+means, the use of force to alter government policy, unlawful
+secession and assistance to an armed invasion.
+</p>
+
+<p>
+Treason must be distinguished from ordinary political disagreement.
+A person does not commit treason merely by opposing the Government,
+criticising public policy, supporting an opposition political party
+or advocating lawful constitutional reform.
+</p>
+
+<h3>2.2 Statutory provision</h3>
+
+<p>
+The offence of treason is created by section 43 of the Penal
+Code Act, Chapter 87.
+</p>
+
+<p>
+Section 43(1) identifies several forms of conduct that amount
+to treason.
+</p>
+
+<h3>2.3 Conduct amounting to treason</h3>
+
+<p>
+A person commits treason where that person prepares or endeavours
+to carry out any of the following purposes:
+</p>
+
+<ol>
+<li><strong>Overthrowing the Government by unlawful means:</strong>
+Preparing or attempting to overthrow the Government as established
+by law through unlawful means.</li>
+
+<li><strong>Forcibly altering the law or government policies:</strong>
+Preparing or endeavouring to procure by force an alteration of
+the law or policies of the Government.</li>
+
+<li><strong>Creating an independent State or secession:</strong>
+Preparing or endeavouring to establish an independent State
+within Zambia or procure the secession of any part of Zambia
+from the Republic by force.</li>
+
+<li><strong>Usurping executive power:</strong> Preparing or
+endeavouring to carry out by force an enterprise that takes
+over executive power of the State in a matter of public and
+general nature.</li>
+
+<li><strong>Assisting an armed invasion:</strong> Inciting or
+assisting another person to invade Zambia with armed force
+or unlawfully submitting any part of Zambia to an armed attack,
+including assisting preparations for such an invasion or attack.</li>
+
+<li><strong>Assisting an enemy during wartime:</strong> During
+a time of war, intentionally doing an act likely to assist
+the enemy.</li>
+</ol>
+
+<h3>2.4 Meaning of force under section 43</h3>
+
+<p>
+Section 43(2) explains the meaning of force for purposes of
+the specified parts of section 43(1).
+</p>
+
+<p>
+Force includes the use of force in a manner that is likely
+to endanger the safety of the State, cause death or grievous
+harm, or cause serious damage to property.
+</p>
+
+<p>
+It also includes a show of force calculated to create a
+reasonable apprehension that force of that serious nature
+will be used.
+</p>
+
+<p>
+This is important because the provision does not limit the
+meaning of force to a situation in which actual physical
+injury has already occurred.
+</p>
+
+<h3>2.5 Essential elements of treason</h3>
+
+<p>
+The prosecution must establish the particular form of conduct
+relied upon under section 43.
+</p>
+
+<h4>Element 1: Conduct falling within section 43</h4>
+
+<p>
+The accused must have prepared or endeavoured to carry out
+one of the purposes listed in section 43, or engaged in one
+of the other forms of conduct expressly covered by the section.
+</p>
+
+<p>
+The prosecution must identify the specific paragraph relied
+upon. It is not enough to make a general allegation that the
+accused acted against the Government.
+</p>
+
+<h4>Element 2: The required unlawful purpose or intention</h4>
+
+<p>
+The prosecution must establish the intention associated with
+the particular form of treason alleged. For example, the
+wartime provision expressly requires an intention to give
+assistance to the enemy.
+</p>
+
+<h4>Element 3: The relevant circumstances</h4>
+
+<p>
+Where the charge relies on conduct involving force, the meaning
+of force under section 43(2) must be considered. Where the
+charge concerns assistance to an enemy, the wartime requirement
+must be established.
+</p>
+
+<h3>2.6 Actus reus and mens rea</h3>
+
+<p>
+The actus reus depends on the particular paragraph of section 43.
+It may involve preparing or endeavouring to overthrow the
+Government, seeking to procure a specified alteration by force,
+assisting an invasion or performing an act likely to assist
+an enemy during wartime.
+</p>
+
+<p>
+The mens rea also depends on the relevant paragraph. The
+prosecution must prove the required purpose or intention.
+Under paragraph (f), the intention to assist the enemy is
+expressly required.
+</p>
+
+<p>
+A court must therefore examine the actual conduct and the
+mental element required by the paragraph under which the
+accused is charged.
+</p>
+
+<h3>2.7 Punishment for treason</h3>
+
+<p>
+Section 43 provides for life imprisonment.
+</p>
+
+<p>
+The punishment was amended by section 8 of the Penal Code
+(Amendment) Act No. 23 of 2022, replacing the former death
+penalty with life imprisonment.
+</p>
+
+<h3>2.8 Example and application</h3>
+
+<div class="example">
+<strong>Scenario:</strong>
+A group of individuals agrees to use unlawful force to
+overthrow the lawfully established Government. Evidence
+shows that they have begun preparing to carry out that
+unlawful objective.
+</div>
+
+<p>
+The facts raise the possibility of treason under section 43(1)(a).
+The prosecution would have to prove that the accused prepared
+or endeavoured to overthrow the Government by unlawful means.
+The court would also examine the evidence showing the accused
+person's participation and intention.
+</p>
+
+<p>
+The fact that the individuals disagree with government policy
+would not itself establish treason. The relevant issue is
+whether their conduct falls within the statutory offence.
+</p>
+
+<h3>2.9 Distinguishing treason from lawful political activity</h3>
+
+<p>
+The following conduct should not automatically be treated
+as treason:
+</p>
+
+<ul>
+<li>Criticising the President or Government.</li>
+<li>Supporting an opposition political party.</li>
+<li>Demanding the resignation of a public official through
+lawful political means.</li>
+<li>Advocating constitutional reform through lawful procedures.</li>
+<li>Participating in a peaceful demonstration.</li>
+</ul>
+
+<p>
+The distinction is that treason requires conduct falling
+within section 43. Lawful political expression and participation
+are protected by constitutional rights, subject to the
+Constitution's limitations.
+</p>
+
+<div class="callout">
+<strong>Examination point:</strong>
+Do not define treason simply as disloyalty to the Government.
+Explain the specific conduct under section 43, the required
+intention and the meaning of force where relevant.
+</div>
+
+<h3>2.10 Topic summary</h3>
+
+<ul>
+<li>Treason is created by section 43 of the Penal Code.</li>
+<li>The offence covers several serious forms of conduct
+against the State.</li>
+<li>Section 43(2) explains the meaning of force for specified
+parts of the offence.</li>
+<li>The prosecution must prove the particular statutory
+requirements relied upon.</li>
+<li>The punishment is life imprisonment.</li>
+</ul>
+`
+},
+
+/* TOPIC 3 */
+
+{
+title:"Concealment of treason and treason-felony",
+body:`
+
+<h3>3.1 Introduction</h3>
+
+<p>
+The Penal Code does not only criminalise the direct commission
+of treason. It also creates offences relating to a person's
+conduct after treason or knowledge that another person intends
+to commit treason.
+</p>
+
+<p>
+It also creates a separate offence known as treason-felony.
+Although these offences are connected to the protection of
+the State, they have different legal requirements and should
+not be confused with one another.
+</p>
+
+<h3>3.2 Concealment of treason</h3>
+
+<p>
+Section 44 of the Penal Code creates the offence of concealment
+of treason, commonly known as misprision of treason.
+</p>
+
+<p>
+The provision identifies two main ways in which a person
+may commit the offence.
+</p>
+
+<h4>First situation: Becoming an accessory after the fact</h4>
+
+<p>
+A person commits this form of the offence where that person
+becomes an accessory after the fact to treason.
+</p>
+
+<p>
+An accessory after the fact is a person who, knowing that
+another person has committed an offence, assists that person
+after the offence in a manner recognised by criminal law
+as assistance after the fact.
+</p>
+
+<p>
+The relevant question is not whether the person originally
+participated in the treason. It is whether the person later
+engaged in conduct that makes them an accessory after the fact.
+</p>
+
+<h4>Second situation: Failure to report known intended treason</h4>
+
+<p>
+Section 44 also applies where a person knows that another
+person intends to commit treason but fails to give information
+with all reasonable despatch to one of the persons identified
+in the section, or fails to use other reasonable endeavours
+to prevent the commission of the offence.
+</p>
+
+<p>
+The persons identified in section 44 include:
+</p>
+
+<ul>
+<li>The President.</li>
+<li>The Vice-President.</li>
+<li>A Minister.</li>
+<li>A Deputy Minister.</li>
+<li>An Administrative Officer.</li>
+<li>A police officer.</li>
+</ul>
+
+<h3>3.3 Essential elements of concealment of treason</h3>
+
+<p>
+For the failure-to-report form of the offence, the prosecution
+must establish:
+</p>
+
+<ol>
+<li>The accused knew that another person intended to commit treason.</li>
+<li>The accused failed to provide the required information
+with all reasonable despatch to one of the specified persons.</li>
+<li>The accused failed to use other reasonable endeavours
+to prevent the commission of the offence.</li>
+</ol>
+
+<p>
+Knowledge is important. A person who has no knowledge of
+another person's intention to commit treason cannot simply
+be treated as guilty of failing to report that intention.
+</p>
+
+<p>
+The court must also consider the circumstances in determining
+whether the accused failed to take the steps required by
+the section.
+</p>
+
+<h3>3.4 Mens rea and actus reus</h3>
+
+<p>
+The actus reus may consist of becoming an accessory after
+the fact or failing to report known intended treason and
+failing to use reasonable endeavours to prevent it.
+</p>
+
+<p>
+For the reporting limb, the relevant mental element includes
+knowledge that another person intends to commit treason.
+The provision therefore requires more than mere suspicion
+or an unsupported belief.
+</p>
+
+<h3>3.5 Punishment</h3>
+
+<p>
+Section 44 provides for imprisonment for life.
+</p>
+
+<h3>3.6 Meaning of treason-felony</h3>
+
+<p>
+Treason-felony is a separate offence created by section 45
+of the Penal Code.
+</p>
+
+<p>
+It concerns preparing or endeavouring to procure certain
+alterations of the law or government policies by unlawful
+means, or preparing or endeavouring to carry out an enterprise
+that usurps the executive power of the State by unlawful means.
+</p>
+
+<h3>3.7 Essential elements of treason-felony</h3>
+
+<p>
+The prosecution must establish the applicable statutory
+conduct under section 45.
+</p>
+
+<h4>Element 1: Preparation or endeavour</h4>
+
+<p>
+The accused must prepare or endeavour to bring about one
+of the prohibited objectives.
+</p>
+
+<p>
+The provision does not simply punish a person's private
+disagreement with the law. It concerns the specified
+preparation or endeavour to achieve the prohibited objective
+by unlawful means.
+</p>
+
+<h4>Element 2: The prohibited objective</h4>
+
+<p>
+The objective must involve either:
+</p>
+
+<ul>
+<li>Procuring alterations of the law or policies of the
+Government by unlawful means; or</li>
+<li>Carrying out an enterprise that usurps the executive
+power of the State in a matter of public and general nature
+by unlawful means.</li>
+</ul>
+
+<h4>Element 3: Unlawful means</h4>
+
+<p>
+The prosecution must establish that the proposed alteration
+or enterprise is to be achieved by unlawful means.
+</p>
+
+<h3>3.8 Punishment for treason-felony</h3>
+
+<p>
+Section 45 provides for imprisonment for twenty years.
+</p>
+
+<h3>3.9 Distinguishing the offences</h3>
+
+<div class="definition">
+<strong>Treason — Section 43</strong>
+<p>
+Concerns the serious forms of conduct against the State
+specified in section 43, including certain attempts to
+overthrow the Government by unlawful means and conduct
+involving force.
+</p>
+</div>
+
+<div class="definition">
+<strong>Concealment of treason — Section 44</strong>
+<p>
+Concerns becoming an accessory after the fact to treason
+or knowingly failing to report another person's intention
+to commit treason and failing to use reasonable endeavours
+to prevent it.
+</p>
+</div>
+
+<div class="definition">
+<strong>Treason-felony — Section 45</strong>
+<p>
+Concerns specified preparations or endeavours to alter
+the law or government policies, or usurp executive power,
+by unlawful means.
+</p>
+</div>
+
+<h3>3.10 Practical application</h3>
+
+<div class="example">
+<strong>Scenario A:</strong>
+A person receives reliable information that another person
+intends to commit treason. The person knows about the plan
+but deliberately fails to provide the information to any
+of the persons identified in section 44 and makes no
+reasonable effort to prevent the offence.
+</div>
+
+<p>
+The facts may raise the offence of concealment of treason.
+The prosecution must prove the knowledge and the failure
+to take the steps required by section 44.
+</p>
+
+<div class="example">
+<strong>Scenario B:</strong>
+A person prepares an unlawful plan to take over the executive
+power of the State in a matter of public and general nature.
+The proposed enterprise is not intended to be carried out
+through lawful constitutional procedures.
+</div>
+
+<p>
+The facts may raise treason-felony under section 45.
+The court would examine the preparation or endeavour,
+the objective and the unlawful means involved.
+</p>
+
+<div class="callout">
+<strong>Examination point:</strong>
+The difference between sections 43, 44 and 45 lies in
+the conduct and purpose required by each provision.
+Always identify the correct section before applying the facts.
+</div>
+
+<h3>3.11 Topic summary</h3>
+
+<ul>
+<li>Section 44 creates concealment of treason.</li>
+<li>Knowledge of intended treason is important under the
+failure-to-report limb.</li>
+<li>Section 45 creates treason-felony.</li>
+<li>Concealment of treason carries life imprisonment.</li>
+<li>Treason-felony carries imprisonment for twenty years.</li>
+</ul>
+`
+},
+
+/* TOPIC 4 */
+
+{
+title:"Promoting tribal war",
+body:`
+
+<h3>4.1 Introduction</h3>
+
+<p>
+Zambia is a country with different ethnic, cultural and
+traditional communities. Peaceful relations between these
+communities are important for national unity and social stability.
+</p>
+
+<p>
+The criminal law therefore seeks to prevent serious conduct
+that promotes or assists warlike conflict involving chiefs
+or tribal groups.
+</p>
+
+<p>
+The offence of promoting tribal war is created by section 46
+of the Penal Code Act.
+</p>
+
+<h3>4.2 Meaning of promoting tribal war</h3>
+
+<p>
+Promoting tribal war involves carrying on, preparing for,
+assisting or advising the carrying on or preparation of a
+war or warlike undertaking involving a chief or tribal group,
+without lawful authority.
+</p>
+
+<p>
+The provision is wider than personally taking part in fighting.
+It also covers specified preparatory and supportive conduct.
+</p>
+
+<h3>4.3 Statutory provision</h3>
+
+<p>
+Section 46 provides that a person who, without lawful authority:
+</p>
+
+<ul>
+<li>Carries on a war or warlike undertaking;</li>
+<li>Makes preparations for carrying on such a war or undertaking;</li>
+<li>Aids in carrying on or preparing for such an undertaking; or</li>
+<li>Advises the carrying on or preparation of such an undertaking;</li>
+</ul>
+
+<p>
+involving a chief or tribal group in the manner described
+by the section commits the offence.
+</p>
+
+<h3>4.4 Essential elements of the offence</h3>
+
+<h4>Element 1: A war or warlike undertaking</h4>
+
+<p>
+The prosecution must establish that the conduct relates
+to a war or warlike undertaking. The statutory language
+is concerned with serious organised conflict and not
+ordinary disagreements between individuals.
+</p>
+
+<p>
+The court must consider the nature of the undertaking,
+the conduct involved and the evidence of the alleged plan.
+</p>
+
+<h4>Element 2: Involvement of a chief or tribal group</h4>
+
+<p>
+The undertaking must involve a chief or tribal group in
+one of the ways specified by section 46.
+</p>
+
+<p>
+The section refers to an undertaking with, for, by or
+against a chief, or with, for, by or against a tribal group.
+</p>
+
+<h4>Element 3: Participation in one of the prohibited forms of conduct</h4>
+
+<p>
+The accused must have carried on the undertaking, prepared
+for it, assisted it or advised its carrying on or preparation.
+</p>
+
+<p>
+This means that liability is not limited to the person
+who physically participates in the conflict.
+</p>
+
+<h4>Element 4: Absence of lawful authority</h4>
+
+<p>
+Section 46 expressly requires that the conduct be without
+lawful authority.
+</p>
+
+<p>
+The prosecution must therefore establish the circumstances
+that make the conduct fall within the statutory prohibition.
+</p>
+
+<h3>4.5 Actus reus and mens rea</h3>
+
+<p>
+The actus reus may consist of carrying on a warlike undertaking,
+making preparations, providing assistance or advising the
+undertaking.
+</p>
+
+<p>
+The section does not expressly set out a separate formula
+of intention in the same way as some other offences.
+However, the prosecution must still establish the accused's
+responsibility for the prohibited conduct and the relevant
+circumstances.
+</p>
+
+<h3>4.6 Punishment</h3>
+
+<p>
+Section 46 classifies the offence as a felony and provides
+for imprisonment for life.
+</p>
+
+<h3>4.7 Distinguishing tribal conflict from ordinary disagreement</h3>
+
+<p>
+Not every disagreement between members of different
+communities amounts to promoting tribal war.
+</p>
+
+<p>
+The following activities should not automatically be
+treated as this offence:
+</p>
+
+<ul>
+<li>Peaceful cultural celebrations.</li>
+<li>Traditional ceremonies.</li>
+<li>Lawful discussions about traditional leadership.</li>
+<li>Academic research into ethnic or cultural issues.</li>
+<li>Peaceful disagreement between communities.</li>
+<li>Lawful efforts to resolve traditional disputes.</li>
+</ul>
+
+<p>
+The offence requires conduct falling within the specific
+language of section 46.
+</p>
+
+<h3>4.8 Practical example</h3>
+
+<div class="example">
+<strong>Scenario:</strong>
+A person organises and provides assistance for a warlike
+undertaking involving a tribal group. The person acts
+without lawful authority and participates in preparations
+for the undertaking.
+</div>
+
+<p>
+The conduct may fall within section 46. The prosecution
+must prove the warlike nature of the undertaking, its
+connection to a chief or tribal group, the accused's
+participation and the absence of lawful authority.
+</p>
+
+<h3>4.9 Application in a problem question</h3>
+
+<p>
+Where a question involves conflict between communities,
+a student should not immediately conclude that section 46
+has been violated.
+</p>
+
+<p>
+The student should ask:
+</p>
+
+<ol>
+<li>Was there a war or warlike undertaking?</li>
+<li>Did it involve a chief or tribal group?</li>
+<li>What did the accused actually do?</li>
+<li>Did the accused carry on, prepare for, assist or advise
+the undertaking?</li>
+<li>Was the conduct without lawful authority?</li>
+</ol>
+
+<p>
+Only after considering these questions can a proper legal
+conclusion be reached.
+</p>
+
+<div class="callout">
+<strong>Examination point:</strong>
+The important feature of section 46 is that it criminalises
+not only carrying on a warlike undertaking but also certain
+preparations, assistance and advice relating to it.
+</div>
+
+<h3>4.10 Topic summary</h3>
+
+<ul>
+<li>Promoting tribal war is created by section 46.</li>
+<li>The offence involves a war or warlike undertaking
+connected to a chief or tribal group.</li>
+<li>Preparations, assistance and advice may also be criminal.</li>
+<li>The conduct must be without lawful authority.</li>
+<li>The punishment is life imprisonment.</li>
+</ul>
+`
+},
+
+/* TOPIC 5 */
+
+{
+title:"Inciting to mutiny and related offences",
+body:`
+
+<h3>5.1 Introduction</h3>
+
+<p>
+The Defence Force and Zambia Police Force perform important
+functions in protecting the State and maintaining law and order.
+Their members operate under a system of lawful command,
+discipline and responsibility.
+</p>
+
+<p>
+The criminal law protects this system by creating offences
+relating to mutiny, disobedience to lawful orders and desertion.
+</p>
+
+<p>
+The Penal Code creates several related offences under
+sections 48, 49 and 50.
+</p>
+
+<h3>5.2 Meaning of mutiny</h3>
+
+<p>
+Mutiny generally refers to collective or organised disobedience
+or rebellion by members of a disciplined force against
+lawful authority.
+</p>
+
+<p>
+It involves serious conduct that undermines the discipline
+and command structure of the relevant force.
+</p>
+
+<p>
+Mutiny must be distinguished from an ordinary complaint
+or disagreement by a member of the Defence Force or police.
+The conduct must fall within the relevant legal provision.
+</p>
+
+<h3>5.3 Inciting to mutiny: section 48</h3>
+
+<p>
+Section 48 creates the offence of inciting to mutiny.
+It applies to a person who advisedly attempts to achieve
+one of the purposes specified in the section.
+</p>
+
+<p>These purposes include:</p>
+
+<ol>
+<li>Seducing a person serving in the Defence Force or a
+member of the Zambia Police Force from that person's duty
+and allegiance to the President.</li>
+
+<li>Inciting such a person to commit an act of mutiny or
+a traitorous or mutinous act.</li>
+
+<li>Inciting such persons to make or endeavour to make
+a mutinous assembly.</li>
+</ol>
+
+<h3>5.4 Meaning of advisedly attempts</h3>
+
+<p>
+The wording of section 48 is important. The provision does
+not merely refer to a person accidentally making a statement.
+It refers to a person who advisedly attempts to achieve
+one of the prohibited purposes.
+</p>
+
+<p>
+The prosecution must establish the deliberate character
+of the attempt and the purpose to which it was directed.
+</p>
+
+<h3>5.5 Essential elements of inciting to mutiny</h3>
+
+<h4>Element 1: An attempt to influence relevant members</h4>
+
+<p>
+The accused must attempt to achieve one of the purposes
+identified by section 48.
+</p>
+
+<h4>Element 2: The relevant person or group</h4>
+
+<p>
+The conduct must be directed at a person serving in the
+Defence Force or a member of the Zambia Police Force.
+</p>
+
+<h4>Element 3: A prohibited purpose</h4>
+
+<p>
+The attempt must be directed towards seducing the relevant
+person from duty and allegiance, inciting mutiny or
+encouraging a mutinous assembly.
+</p>
+
+<h4>Element 4: Deliberate conduct</h4>
+
+<p>
+The prosecution must establish that the accused advisedly
+attempted to achieve the prohibited purpose.
+</p>
+
+<h3>5.6 Punishment</h3>
+
+<p>
+Section 48 classifies inciting to mutiny as a felony and
+provides for imprisonment for life.
+</p>
+
+<h3>5.7 Aiding soldiers or police in acts of mutiny: section 49</h3>
+
+<p>
+Section 49 creates another offence involving assistance
+to mutiny or incitement to certain forms of disobedience.
+</p>
+
+<p>
+It applies to a person who:
+</p>
+
+<ul>
+<li>Aids, abets or is an accessory to an act of mutiny by
+a non-commissioned officer or private of the Defence Force
+or a member of the Zambia Police Force; or</li>
+
+<li>Incites such a person to sedition or disobedience to
+a lawful order given by a superior officer.</li>
+</ul>
+
+<p>
+The distinction between sections 48 and 49 is important.
+Section 48 focuses on attempts to achieve the specified
+mutinous purposes, while section 49 covers the forms of
+assistance and incitement described in its wording.
+</p>
+
+<h3>5.8 Inducing soldiers or police to desert: section 50</h3>
+
+<p>
+Section 50 addresses persons who directly or indirectly
+procure, persuade or attempt to procure or persuade a
+relevant member to desert.
+</p>
+
+<p>
+It also covers aiding, abetting or being an accessory
+to desertion and harbouring or assisting in concealing
+a person where the accused has reason to believe that
+the person is a deserter.
+</p>
+
+<h3>5.9 Essential elements under section 50</h3>
+
+<ol>
+<li>The conduct must concern a non-commissioned officer
+or private of the Defence Force or a member of the
+Zambia Police Force.</li>
+
+<li>The accused must engage in one of the forms of conduct
+listed in section 50.</li>
+
+<li>Where harbouring or concealment is alleged, the accused
+must have reason to believe that the person is a deserter.</li>
+</ol>
+
+<p>
+The punishment under section 50 is imprisonment for six months.
+</p>
+
+<h3>5.10 Distinguishing mutiny and desertion</h3>
+
+<div class="definition">
+<strong>Mutiny</strong>
+<p>
+Concerns conduct involving rebellion or serious disobedience
+within the disciplined force in the circumstances covered
+by law.
+</p>
+</div>
+
+<div class="definition">
+<strong>Inciting to mutiny</strong>
+<p>
+Concerns deliberately attempting to encourage members
+of the relevant forces to engage in the prohibited
+mutinous conduct.
+</p>
+</div>
+
+<div class="definition">
+<strong>Desertion</strong>
+<p>
+Concerns abandoning the required service in the
+circumstances recognised by the relevant law.
+Section 50 criminalises specified conduct by persons
+who induce, assist or conceal desertion.
+</p>
+</div>
+
+<h3>5.11 Practical examples</h3>
+
+<div class="example">
+<strong>Scenario A:</strong>
+A person deliberately encourages serving members of the
+Defence Force to abandon their duties and participate
+in a mutinous assembly.
+</div>
+
+<p>
+The conduct may fall within section 48 because the person
+has advisedly attempted to achieve a purpose identified
+in that section.
+</p>
+
+<div class="example">
+<strong>Scenario B:</strong>
+A person knowingly provides assistance to a member of
+the relevant force who has deserted, in circumstances
+covered by section 50.
+</div>
+
+<p>
+The facts may raise the offence of inducing soldiers or
+police to desert under section 50.
+</p>
+
+<h3>5.12 Topic summary</h3>
+
+<ul>
+<li>Section 48 deals with inciting to mutiny.</li>
+<li>Section 49 deals with specified assistance to mutiny
+and incitement to disobedience.</li>
+<li>Section 50 deals with inducing or assisting desertion.</li>
+<li>The offences have different elements and punishments.</li>
+<li>The exact conduct and status of the persons involved
+must be established.</li>
+</ul>
+`
+},
+
+/* TOPIC 6 */
+
+{
+title:"Seditious practices and seditious intention",
+body:`
+
+<h3>6.1 Introduction</h3>
+
+<p>
+The Penal Code contains provisions relating to seditious
+practices. These provisions concern specified conduct
+involving a seditious intention, seditious words and
+seditious publications.
+</p>
+
+<p>
+This area of law must be studied carefully because it
+interacts directly with freedom of expression and the
+constitutional right to communicate ideas.
+</p>
+
+<h3>6.2 Meaning of sedition</h3>
+
+<p>
+Sedition is concerned with conduct that falls within
+the statutory definition of seditious practices and
+seditious intention.
+</p>
+
+<p>
+The offence should not be reduced to the simple idea
+that a person has criticised the Government. The Penal
+Code identifies particular intentions and forms of
+conduct, and these must be examined.
+</p>
+
+<h3>6.3 Offences in respect of seditious practices: section 57</h3>
+
+<p>
+Section 57 creates offences in respect of seditious practices.
+It covers a person who:
+</p>
+
+<ul>
+<li>Does or attempts to do an act with a seditious intention.</li>
+<li>Makes preparations to do such an act.</li>
+<li>Conspires with another person to do such an act.</li>
+<li>Utters seditious words.</li>
+<li>Prints, publishes, sells, offers for sale, distributes
+or reproduces a seditious publication.</li>
+<li>Imports a seditious publication, unless the person
+has no reason to believe that it is seditious.</li>
+</ul>
+
+<p>
+Section 57 also deals with possession of a seditious
+publication without lawful excuse.
+</p>
+
+<h3>6.4 Meaning of seditious intention: section 60</h3>
+
+<p>
+Section 60 explains what constitutes a seditious intention.
+It identifies several categories of intention.
+</p>
+
+<p>These include an intention:</p>
+
+<ol>
+<li>To advocate the desirability of overthrowing the
+Government by unlawful means.</li>
+
+<li>To bring the Government into hatred or contempt or
+excite disaffection against it.</li>
+
+<li>To excite the people of Zambia to attempt to procure
+an alteration of a matter established by law otherwise
+than by lawful means.</li>
+
+<li>To bring the administration of justice into hatred
+or contempt or excite disaffection against it.</li>
+
+<li>To raise discontent or disaffection among the people
+of Zambia.</li>
+
+<li>To promote ill will or hostility between different
+communities or different parts of a community.</li>
+
+<li>To promote ill will or hostility between different
+classes of the population.</li>
+
+<li>To advocate the desirability of a part of Zambia
+becoming independent or seceding from the Republic.</li>
+
+<li>To incite violence or an offence prejudicial to
+public order or disturbing public peace.</li>
+
+<li>To incite resistance or disobedience to a law or
+its administration.</li>
+</ol>
+
+<h3>6.5 Statutory exceptions and lawful criticism</h3>
+
+<p>
+Section 60 contains an important proviso. It recognises
+that certain intentions are not to be treated as seditious
+where they are not manifested in a manner likely to
+achieve the prohibited purposes.
+</p>
+
+<p>
+The provision identifies purposes such as:
+</p>
+
+<ul>
+<li>Showing that the Government has been misled or mistaken
+in its measures.</li>
+
+<li>Pointing out errors or defects in the Government,
+Constitution, legislation or administration of justice
+with a view to reforming those errors or defects.</li>
+
+<li>Persuading the people of Zambia to seek lawful changes
+to matters established by law.</li>
+
+<li>Pointing out matters that produce hostility between
+different classes of the population with a view to
+removing those matters.</li>
+</ul>
+
+<p>
+This part of section 60 is especially important when
+distinguishing unlawful conduct from lawful criticism
+and reform advocacy.
+</p>
+
+<h3>6.6 Determining intention</h3>
+
+<p>
+Section 60(2) provides that, when determining the intention
+with which an act was done, words were spoken or a document
+was published, a person is deemed to intend the consequences
+that would naturally follow from the conduct in the
+circumstances in which it occurred.
+</p>
+
+<p>
+The court must therefore consider the conduct and the
+circumstances surrounding it when examining intention.
+</p>
+
+<h3>6.7 Essential elements of an offence under section 57</h3>
+
+<p>
+The prosecution must identify the specific form of conduct
+relied upon.
+</p>
+
+<h4>Element 1: Conduct covered by section 57</h4>
+
+<p>
+The accused must have done or attempted an act, prepared
+to do an act, conspired to do an act, uttered seditious
+words or engaged in one of the publication-related
+activities specified in the section.
+</p>
+
+<h4>Element 2: Seditious character or intention</h4>
+
+<p>
+Where the charge depends on seditious intention, the
+prosecution must establish the relevant intention as
+defined by section 60.
+</p>
+
+<h4>Element 3: Knowledge or relevant circumstances</h4>
+
+<p>
+For importation of a seditious publication, section 57
+recognises the qualification where the person has no
+reason to believe that the publication is seditious.
+The precise statutory wording must be applied.
+</p>
+
+<h3>6.8 Punishment</h3>
+
+<p>
+Under section 57(1), a first offence is punishable by
+imprisonment for seven years, a fine not exceeding
+six thousand penalty units, or both.
+</p>
+
+<p>
+Under section 57(2), unlawful possession of a seditious
+publication without lawful excuse is punishable for a
+first offence by imprisonment for two years, a fine
+not exceeding three thousand penalty units, or both.
+A subsequent offence carries imprisonment for five years.
+The publication is also liable to forfeiture.
+</p>
+
+<h3>6.9 Procedural and evidential safeguards</h3>
+
+<p>
+The Penal Code provides two important safeguards relating
+to prosecutions under section 57.
+</p>
+
+<ul>
+<li><strong>Section 58:</strong> A person cannot be prosecuted
+for an offence under section 57 without the written consent
+of the Director of Public Prosecutions.</li>
+
+<li><strong>Section 59:</strong> A person cannot be convicted
+of an offence under section 57 on the uncorroborated
+testimony of one witness.</li>
+</ul>
+
+<p>
+These provisions are important when studying the procedure
+and evidence applicable to sedition cases.
+</p>
+
+<h3>6.10 Relationship with freedom of expression</h3>
+
+<p>
+Article 20 of the Constitution protects freedom of expression.
+It includes the freedom to hold opinions, receive information
+and communicate ideas.
+</p>
+
+<p>
+Article 20 also permits certain restrictions where the
+constitutional requirements are satisfied. Public order
+is one of the interests identified in the Article.
+</p>
+
+<p>
+A legal analysis must therefore consider the statutory
+provision together with the constitutional protection.
+It is not sufficient to label every critical statement
+as seditious without examining the law and the facts.
+</p>
+
+<h3>6.11 Practical examples</h3>
+
+<div class="example">
+<strong>Scenario A:</strong>
+A person publishes an article identifying weaknesses
+in a government policy and proposes that Parliament
+should amend the law through lawful procedures.
+</div>
+
+<p>
+Section 60 expressly recognises certain forms of criticism
+and lawful reform advocacy. The article should not
+automatically be treated as seditious merely because
+it criticises the Government.
+</p>
+
+<div class="example">
+<strong>Scenario B:</strong>
+A person deliberately publishes material intended to
+incite violence or an offence prejudicial to public order.
+</div>
+
+<p>
+The facts may raise section 57 read together with section 60.
+The prosecution must establish the statutory conduct
+and the relevant seditious intention.
+</p>
+
+<h3>6.12 Topic summary</h3>
+
+<ul>
+<li>Section 57 creates offences in respect of seditious practices.</li>
+<li>Section 60 defines seditious intention.</li>
+<li>Section 60 contains important qualifications concerning
+criticism and lawful reform.</li>
+<li>Section 58 requires written consent of the Director
+of Public Prosecutions.</li>
+<li>Section 59 requires corroboration.</li>
+<li>Article 20 of the Constitution protects freedom of expression.</li>
+</ul>
+`
+},
+
+/* TOPIC 7 */
+
+{
+title:"Unlawful assembly: definition and elements",
+body:`
+
+<h3>7.1 Introduction</h3>
+
+<p>
+People have the right to gather for lawful purposes.
+They may assemble to discuss public issues, attend meetings,
+participate in lawful demonstrations or engage in social
+and cultural activities.
+</p>
+
+<p>
+However, an assembly may become unlawful where the
+circumstances and conduct of the participants satisfy
+the statutory requirements of the Penal Code.
+</p>
+
+<p>
+The offence of unlawful assembly is therefore concerned
+not simply with the existence of a gathering, but with
+the purpose and conduct of the people assembled.
+</p>
+
+<h3>7.2 Statutory provision</h3>
+
+<p>
+Section 74(1) of the Penal Code defines an unlawful assembly.
+It refers to an assembly of three or more persons in
+specified circumstances.
+</p>
+
+<p>
+The section identifies two main situations.
+</p>
+
+<h3>7.3 First situation: Assembly with intent to commit an offence</h3>
+
+<p>
+The first situation arises where three or more persons
+assemble with the intention of committing an offence.
+</p>
+
+<p>
+The important feature is the common unlawful purpose
+at the time of assembly.
+</p>
+
+<p>
+The prosecution must establish that:
+</p>
+
+<ol>
+<li>At least three persons assembled.</li>
+<li>They assembled with an intention to commit an offence.</li>
+<li>The accused took part in the assembly in the relevant
+circumstances.</li>
+</ol>
+
+<p>
+The intended offence must be identified. It is not enough
+to state that the group had a general intention to behave
+badly.
+</p>
+
+<h3>7.4 Second situation: Assembly with a common purpose
+and threatening conduct</h3>
+
+<p>
+The second situation concerns three or more persons who
+assemble with a common purpose and conduct themselves
+in a manner that causes persons in the neighbourhood
+reasonably to fear that:
+</p>
+
+<ul>
+<li>The assembled persons will commit a breach of the peace; or</li>
+<li>The assembly will needlessly and without reasonable
+occasion provoke other persons to commit a breach of the peace.</li>
+</ul>
+
+<p>
+This limb requires consideration of the common purpose,
+the conduct of the participants and the reasonable fear
+created among persons in the neighbourhood.
+</p>
+
+<h3>7.5 The importance of the original purpose</h3>
+
+<p>
+Section 74 makes it clear that the original assembly may
+have been lawful. It may nevertheless become unlawful
+if the participants, after assembling, conduct themselves
+with a common purpose in the manner described by the section.
+</p>
+
+<p>
+This means that a peaceful meeting does not necessarily
+remain lawful if the participants later develop and act
+upon an unlawful common purpose.
+</p>
+
+<h3>7.6 Essential elements of unlawful assembly</h3>
+
+<h4>Element 1: Three or more persons</h4>
+
+<p>
+The statutory definition requires at least three persons.
+A gathering of only two people does not satisfy the
+numerical requirement in section 74.
+</p>
+
+<h4>Element 2: Assembly</h4>
+
+<p>
+The persons must have assembled together. The prosecution
+must establish the relevant gathering and the accused's
+participation.
+</p>
+
+<h4>Element 3: The required intention or common purpose</h4>
+
+<p>
+The prosecution must establish either an intention to
+commit an offence or a common purpose accompanied by
+the conduct described in the second limb of section 74.
+</p>
+
+<h4>Element 4: The relevant conduct and circumstances</h4>
+
+<p>
+For the second limb, the conduct must cause reasonable
+fear of a breach of the peace or needlessly provoke
+others to commit a breach of the peace.
+</p>
+
+<h3>7.7 Actus reus and mens rea</h3>
+
+<p>
+The actus reus involves participating in an assembly
+of at least three persons in circumstances covered
+by section 74.
+</p>
+
+<p>
+The mental element involves the intention to commit
+an offence or the common purpose required by the second
+limb of the section.
+</p>
+
+<p>
+The court must examine the particular limb relied upon.
+The two situations should not be confused.
+</p>
+
+<h3>7.8 Punishment</h3>
+
+<p>
+Section 75 provides that a person who takes part in an
+unlawful assembly commits a misdemeanour and is liable
+to imprisonment for five years.
+</p>
+
+<h3>7.9 Relationship with freedom of assembly</h3>
+
+<p>
+Article 21 of the Constitution protects freedom of
+assembly and association.
+</p>
+
+<p>
+The Article permits certain restrictions reasonably
+required in the interests of defence, public safety,
+public order, public morality or public health, and
+for the protection of the rights and freedoms of others.
+Such restrictions must also satisfy the constitutional
+requirements.
+</p>
+
+<p>
+Consequently, the existence of a public meeting or
+demonstration does not by itself establish an unlawful
+assembly.
+</p>
+
+<h3>7.10 Practical examples</h3>
+
+<div class="example">
+<strong>Scenario A:</strong>
+Four people gather with the common intention of committing
+an offence. They have assembled for that unlawful purpose.
+</div>
+
+<p>
+The facts may satisfy the first limb of section 74(1).
+The prosecution must establish the assembly, the number
+of participants and the intention to commit the identified
+offence.
+</p>
+
+<div class="example">
+<strong>Scenario B:</strong>
+A group of people initially gathers peacefully. Later,
+the participants develop a common purpose and conduct
+themselves in a way that causes reasonable fear of a
+breach of the peace among people in the neighbourhood.
+</div>
+
+<p>
+The original gathering may have been lawful, but the
+subsequent conduct may bring the assembly within the
+second limb of section 74(1).
+</p>
+
+<h3>7.11 Distinguishing lawful assembly and unlawful assembly</h3>
+
+<p>
+A lawful assembly is one that does not fall within
+the statutory definition of unlawful assembly.
+</p>
+
+<p>
+An unlawful assembly is one that satisfies the
+requirements of section 74.
+</p>
+
+<p>
+The distinction must be made by examining the purpose,
+conduct and circumstances of the gathering rather
+than merely counting the number of people present.
+</p>
+
+<div class="callout">
+<strong>Examination point:</strong>
+Always discuss both limbs of section 74(1). Explain
+the numerical requirement, the relevant intention or
+common purpose and the conduct that makes the assembly
+unlawful.
+</div>
+
+<h3>7.12 Topic summary</h3>
+
+<ul>
+<li>Section 74(1) defines unlawful assembly.</li>
+<li>Three or more persons are required.</li>
+<li>The section contains two main situations.</li>
+<li>An originally lawful gathering may later become unlawful.</li>
+<li>Section 75 provides the punishment of five years' imprisonment.</li>
+<li>Article 21 protects freedom of assembly subject to
+constitutional limitations.</li>
+</ul>
+`
+},
+
+/* TOPIC 8 */
+
+{
+title:"Riots, proclamation and related offences",
+body:`
+
+<h3>8.1 Introduction</h3>
+
+<p>
+A riot is a more serious form of public disorder than
+an unlawful assembly. It involves an unlawful assembly
+that has begun executing its common purpose through
+a breach of the peace and to the terror of the public.
+</p>
+
+<p>
+The Penal Code distinguishes between the offence of
+unlawful assembly and the offence of riot. The distinction
+is important because the two offences have different
+statutory requirements and punishments.
+</p>
+
+<h3>8.2 Definition of riot</h3>
+
+<p>
+Section 74(2) defines a riot.
+</p>
+
+<p>
+An unlawful assembly becomes a riot when it begins to
+execute its common purpose by a breach of the peace
+and to the terror of the public.
+</p>
+
+<h3>8.3 Essential elements of riot</h3>
+
+<h4>Element 1: An unlawful assembly</h4>
+
+<p>
+There must first be an unlawful assembly as defined
+under section 74(1).
+</p>
+
+<h4>Element 2: Execution of the common purpose</h4>
+
+<p>
+The assembly must begin to carry out its common purpose.
+The law therefore requires more than the mere existence
+of an unlawful gathering.
+</p>
+
+<h4>Element 3: A breach of the peace</h4>
+
+<p>
+The common purpose must begin to be executed by a
+breach of the peace. The court must examine the actual
+conduct and circumstances.
+</p>
+
+<h4>Element 4: Terror of the public</h4>
+
+<p>
+The breach of the peace must be to the terror of the
+public, as required by section 74(2).
+</p>
+
+<h3>8.4 Punishment for riot</h3>
+
+<p>
+Section 76 provides that a person who takes part in
+a riot commits a misdemeanour and is liable to
+imprisonment for seven years.
+</p>
+
+<h3>8.5 Proclamation for rioters to disperse: section 77</h3>
+
+<p>
+Section 77 gives specified public officers the power
+to make or cause to be made a proclamation commanding
+rioters or persons assembled in the circumstances
+described by the section to disperse peaceably.
+</p>
+
+<p>
+The persons authorised by section 77 include:
+</p>
+
+<ul>
+<li>A magistrate.</li>
+<li>A police officer of or above the rank of Inspector.</li>
+<li>A commissioned officer in the Defence Force.</li>
+</ul>
+
+<p>
+The provision applies where twelve or more persons
+are riotously assembled within the officer's view,
+or where the officer apprehends that a riot is about
+to be committed by twelve or more persons assembled
+within the officer's view.
+</p>
+
+<h3>8.6 Dispersion after proclamation: section 78</h3>
+
+<p>
+Section 78 addresses the situation where twelve or
+more persons continue riotously assembled after a
+reasonable time has expired following the proclamation,
+or where the making of the proclamation has been
+prevented by force.
+</p>
+
+<p>
+The section permits authorised persons and police
+officers to take the measures provided by the law
+to disperse or apprehend the persons involved.
+</p>
+
+<p>
+Where resistance is made, the section refers to the
+use of force reasonably necessary to overcome that
+resistance.
+</p>
+
+<p>
+The statutory wording must be read carefully. The
+existence of a power to disperse does not mean that
+every use of force in every circumstance is lawful.
+</p>
+
+<h3>8.7 Rioting after proclamation: section 79</h3>
+
+<p>
+Section 79 creates an offence where a proclamation
+has been made commanding persons engaged in a riot,
+or assembled for the purpose of committing a riot,
+to disperse.
+</p>
+
+<p>
+A person who, at or after the expiration of a reasonable
+time from the making of the proclamation, takes or
+continues to take part in the riot or assembly commits
+the offence described in the section.
+</p>
+
+<p>
+The punishment is imprisonment for ten years.
+</p>
+
+<h3>8.8 Preventing or obstructing proclamation: section 80</h3>
+
+<p>
+Section 80 criminalises forcibly preventing or obstructing
+the making of a proclamation under section 77.
+</p>
+
+<p>
+The section also deals with persons who, knowing that
+the proclamation has been prevented, take or continue
+to take part in the riot or assembly.
+</p>
+
+<p>
+The punishment provided is imprisonment for ten years.
+</p>
+
+<h3>8.9 Other offences connected with riots</h3>
+
+<p>
+The Penal Code creates further offences involving
+destruction or damage during riots.
+</p>
+
+<ul>
+<li><strong>Section 81:</strong> Rioters unlawfully pulling
+down or destroying buildings, railways, machinery or
+structures. The punishment is life imprisonment.</li>
+
+<li><strong>Section 82:</strong> Rioters unlawfully damaging
+the things mentioned in section 81. The punishment is
+imprisonment for seven years.</li>
+
+<li><strong>Section 83:</strong> Riotously interfering with
+railways, vehicles and other matters identified in the
+provision.</li>
+</ul>
+
+<h3>8.10 Distinguishing unlawful assembly and riot</h3>
+
+<div class="definition">
+<strong>Unlawful assembly — Section 74(1)</strong>
+<p>
+The gathering satisfies one of the statutory situations
+that make an assembly unlawful.
+</p>
+</div>
+
+<div class="definition">
+<strong>Riot — Section 74(2)</strong>
+<p>
+The unlawful assembly begins executing its common purpose
+by a breach of the peace and to the terror of the public.
+</p>
+</div>
+
+<p>
+An unlawful assembly does not automatically become a riot.
+The additional requirements in section 74(2) must be
+established.
+</p>
+
+<h3>8.11 Practical example</h3>
+
+<div class="example">
+<strong>Scenario:</strong>
+A group assembles with an unlawful common purpose.
+The participants later begin carrying out that purpose
+through conduct involving a breach of the peace that
+causes terror among members of the public.
+</div>
+
+<p>
+The facts may satisfy the definition of riot under
+section 74(2). The prosecution must establish the
+unlawful assembly, the execution of the common purpose,
+the breach of the peace and the required public terror.
+</p>
+
+<p>
+If a proclamation is subsequently made and a person
+continues taking part after the relevant reasonable
+time, section 79 may also become relevant.
+</p>
+
+<h3>8.12 Individual responsibility</h3>
+
+<p>
+A person should not automatically be treated as guilty
+of a riot merely because that person was present at
+the place where disorder occurred.
+</p>
+
+<p>
+The prosecution must establish that the accused took
+part in the offence and satisfy the applicable legal
+requirements.
+</p>
+
+<p>
+The court should examine the conduct of the individual,
+the surrounding circumstances and any evidence showing
+participation.
+</p>
+
+<div class="callout">
+<strong>Examination point:</strong>
+A good answer should distinguish sections 74, 75 and 76
+from sections 77–83. Explain the definition of riot,
+the punishment and the additional offences that may
+arise after a proclamation or where property is damaged.
+</div>
+
+<h3>8.13 Topic summary</h3>
+
+<ul>
+<li>Section 74(2) defines riot.</li>
+<li>Section 76 provides seven years' imprisonment for riot.</li>
+<li>Section 77 deals with proclamations to disperse.</li>
+<li>Section 78 deals with dispersion after proclamation.</li>
+<li>Sections 79 and 80 create further offences relating
+to proclamation.</li>
+<li>Sections 81–83 address specified conduct involving
+property and transport during riots.</li>
+</ul>
+`
+},
+
+/* TOPIC 9 */
+
+{
+title:"Other offences against public tranquillity",
+body:`
+
+<h3>9.1 Introduction</h3>
+
+<p>
+Apart from treason, sedition, unlawful assembly and riots,
+the Penal Code creates other offences intended to protect
+public tranquillity.
+</p>
+
+<p>
+These offences address conduct that may create public
+danger, provoke violence, interfere with public safety
+or disturb peaceful community life.
+</p>
+
+<p>
+Most of these offences are contained in Chapter IX of
+the Penal Code, under sections 84–93.
+</p>
+
+<h3>9.2 Going armed in public: section 84</h3>
+
+<p>
+Section 84 deals with going armed in public without
+lawful excuse in the circumstances specified by the
+provision.
+</p>
+
+<p>
+The purpose of the provision is to address conduct
+involving the carrying of weapons in public where
+the statutory requirements are satisfied.
+</p>
+
+<p>
+In analysing the offence, a student should examine:
+</p>
+
+<ul>
+<li>Whether the accused was armed.</li>
+<li>Whether the conduct occurred in a public place.</li>
+<li>Whether the circumstances fall within the wording
+of section 84.</li>
+<li>Whether a lawful excuse is available.</li>
+</ul>
+
+<h3>9.3 Possession of offensive weapons or materials:
+section 85</h3>
+
+<p>
+Section 85 deals with possession of offensive weapons
+or materials in the circumstances identified by law.
+</p>
+
+<p>
+The prosecution must establish the relevant possession
+and the circumstances that bring the conduct within
+the statutory prohibition.
+</p>
+
+<p>
+Possession should not be treated as automatically
+criminal without examining the precise wording of
+the section and any relevant lawful explanation.
+</p>
+
+<h3>9.4 Forcible entry: section 86</h3>
+
+<p>
+Section 86 concerns forcible entry.
+</p>
+
+<p>
+The provision addresses specified forms of entry
+involving force or conduct falling within its statutory
+requirements.
+</p>
+
+<p>
+The important issues include the nature of the entry,
+the circumstances in which it occurred and the
+requirements relating to possession or occupation.
+</p>
+
+<h3>9.5 Forcible detainer: section 87</h3>
+
+<p>
+Section 87 deals with forcible detainer.
+</p>
+
+<p>
+It concerns specified circumstances in which a person
+wrongfully maintains possession or occupation through
+force or other conduct described by the provision.
+</p>
+
+<p>
+Forcible entry and forcible detainer should be distinguished.
+Entry concerns the act of entering, while detainer concerns
+the continued holding or retention of possession in the
+circumstances covered by law.
+</p>
+
+<h3>9.6 Affray: section 88</h3>
+
+<p>
+Section 88 creates the offence of affray.
+</p>
+
+<p>
+The section concerns fighting in a public place in the
+circumstances provided by the Penal Code.
+</p>
+
+<p>
+The offence is concerned with public disorder arising
+from fighting and should be distinguished from a private
+disagreement that does not satisfy the statutory definition.
+</p>
+
+<h3>9.7 Challenge to fight a duel: section 89</h3>
+
+<p>
+Section 89 criminalises challenging another person to
+fight a duel.
+</p>
+
+<p>
+A duel is a formal or agreed fight between individuals
+in the circumstances covered by the law.
+</p>
+
+<p>
+The provision addresses the danger of individuals
+attempting to settle disputes through organised
+violent confrontation.
+</p>
+
+<h3>9.8 Threatening violence: section 90</h3>
+
+<p>
+Section 90 deals with threatening violence.
+</p>
+
+<p>
+The provision must be examined according to its exact
+statutory wording. A student should consider the nature
+of the threat, the circumstances in which it was made
+and the other requirements of the section.
+</p>
+
+<p>
+A threatening statement should not be analysed in
+isolation from the surrounding facts.
+</p>
+
+<h3>9.9 Proposing violence or breaches of the law
+to assemblies: section 91</h3>
+
+<p>
+Section 91 concerns proposing violence or breaches
+of the law to assemblies.
+</p>
+
+<p>
+The provision is relevant where a person addresses
+or communicates with an assembly and proposes conduct
+of the kind described by the section.
+</p>
+
+<p>
+The prosecution must establish the prohibited proposal
+and the circumstances required by the provision.
+</p>
+
+<h3>9.10 Wrongfully inducing a boycott: section 92</h3>
+
+<p>
+Section 92 creates an offence relating to wrongfully
+inducing a boycott.
+</p>
+
+<p>
+The section must be read carefully to identify the
+particular conduct and circumstances that make the
+inducement unlawful.
+</p>
+
+<p>
+It should not be assumed that every request to refuse
+to deal with a person or organisation is automatically
+criminal. The precise statutory requirements must
+be established.
+</p>
+
+<h3>9.11 Assembling for the purpose of smuggling:
+section 93</h3>
+
+<p>
+Section 93 deals with assembling for the purpose of
+smuggling.
+</p>
+
+<p>
+The offence concerns a gathering of persons for the
+prohibited purpose identified by the section.
+</p>
+
+<p>
+The prosecution must establish the relevant assembly
+and its connection with the purpose of smuggling.
+</p>
+
+<h3>9.12 Why these offences are important</h3>
+
+<p>
+These provisions demonstrate that public tranquillity
+can be threatened by individual conduct as well as
+by large groups.
+</p>
+
+<p>
+For example, fighting in public may disturb public
+peace even where no large crowd is involved. Similarly,
+threatening violence may create a risk to public safety
+depending on the circumstances.
+</p>
+
+<h3>9.13 Distinguishing the offences</h3>
+
+<ul>
+<li><strong>Section 84:</strong> Going armed in public.</li>
+<li><strong>Section 85:</strong> Possession of offensive
+weapons or materials.</li>
+<li><strong>Section 86:</strong> Forcible entry.</li>
+<li><strong>Section 87:</strong> Forcible detainer.</li>
+<li><strong>Section 88:</strong> Affray.</li>
+<li><strong>Section 89:</strong> Challenge to fight a duel.</li>
+<li><strong>Section 90:</strong> Threatening violence.</li>
+<li><strong>Section 91:</strong> Proposing violence or
+breaches of the law to assemblies.</li>
+<li><strong>Section 92:</strong> Wrongfully inducing a boycott.</li>
+<li><strong>Section 93:</strong> Assembling for the purpose
+of smuggling.</li>
+</ul>
+
+<h3>9.14 Application to problem questions</h3>
+
+<p>
+When a question involves one of these offences, the student
+should avoid relying only on the general description of
+the conduct.
+</p>
+
+<p>
+Instead, the student should:
+</p>
+
+<ol>
+<li>Identify the particular section.</li>
+<li>Read and explain the statutory definition.</li>
+<li>Identify the conduct that must be proved.</li>
+<li>Identify any required intention, knowledge or lawful excuse.</li>
+<li>Apply the facts to each element.</li>
+<li>Reach a conclusion based on the evidence and law.</li>
+</ol>
+
+<div class="callout">
+<strong>Important:</strong>
+This topic introduces the offences and their statutory
+locations. For detailed legal analysis, always consult
+the full wording of the relevant section rather than
+relying on the heading alone.
+</div>
+
+<h3>9.15 Topic summary</h3>
+
+<p>
+Sections 84–93 contain several offences designed to protect
+public tranquillity. They cover weapons, forcible entry,
+affray, threats of violence, proposals to assemblies,
+boycotts and assemblies for smuggling.
+</p>
+`
+},
+
+/* TOPIC 10 */
+
+{
+title:"Integrated case study, revision and final assessment",
+body:`
+
+<h3>10.1 Introduction</h3>
+
+<p>
+This final topic brings together the major principles
+covered in the module. It provides an opportunity to
+apply the statutory provisions to practical situations
+and revise the differences between the offences.
+</p>
+
+<h3>10.2 Integrated case study</h3>
+
+<div class="example">
+<strong>Scenario:</strong>
+A group of people organises a public meeting to discuss
+government policy. The meeting begins peacefully.
+During the meeting, a number of participants begin
+encouraging violence against public institutions.
+Some members of the group later engage in conduct
+that causes serious disorder and damage to property.
+</div>
+
+<p>
+The facts may raise several legal questions under the
+Penal Code. However, each offence must be considered
+separately.
+</p>
+
+<h3>10.3 Issue one: Was the original gathering unlawful?</h3>
+
+<p>
+The starting point is section 74(1).
+The prosecution would have to establish that at least
+three persons assembled in one of the circumstances
+identified by the section.
+</p>
+
+<p>
+The original meeting was peaceful. Therefore, the mere
+fact that people gathered to discuss government policy
+does not establish an unlawful assembly.
+</p>
+
+<p>
+The subsequent conduct must be considered separately.
+If the participants developed a common unlawful purpose
+and conducted themselves in the manner described by
+section 74(1), the assembly may have become unlawful.
+</p>
+
+<h3>10.4 Issue two: Did the assembly become a riot?</h3>
+
+<p>
+The next issue is whether the unlawful assembly began
+executing its common purpose through a breach of the
+peace and to the terror of the public.
+</p>
+
+<p>
+This requires application of section 74(2).
+The prosecution must establish the additional elements
+that distinguish riot from unlawful assembly.
+</p>
+
+<h3>10.5 Issue three: Who is responsible?</h3>
+
+<p>
+The conduct of each accused person must be examined.
+A person who attended the original peaceful meeting
+should not automatically be treated as guilty of every
+offence later committed by another participant.
+</p>
+
+<p>
+The prosecution must establish the individual's
+participation and criminal responsibility under the
+relevant provision.
+</p>
+
+<h3>10.6 Issue four: Were constitutional rights involved?</h3>
+
+<p>
+Article 20 protects freedom of expression, while
+Article 21 protects freedom of assembly and association.
+</p>
+
+<p>
+The original meeting may fall within the exercise
+of these rights. However, the constitutional protection
+does not automatically protect conduct that satisfies
+the elements of a criminal offence.
+</p>
+
+<p>
+The court must consider the statutory offence and
+the constitutional provisions together.
+</p>
+
+<h3>10.7 Issue five: Could other offences apply?</h3>
+
+<p>
+Depending on the evidence, other provisions may also
+be relevant. For example:
+</p>
+
+<ul>
+<li>Section 90 may be relevant where threatening
+violence is alleged.</li>
+<li>Section 91 may be relevant where violence or
+breaches of the law are proposed to an assembly.</li>
+<li>Sections 81 or 82 may be relevant where the
+statutory requirements concerning damage to
+buildings or structures during a riot are established.</li>
+</ul>
+
+<p>
+The prosecution must prove each offence separately.
+The fact that one offence has occurred does not
+automatically establish every other offence.
+</p>
+
+<h3>10.8 Revision: important statutory provisions</h3>
+
+<table style="width:100%;border-collapse:collapse;font-size:13px">
+<tr style="background:#edf1f7">
+<th style="padding:9px;text-align:left;border:1px solid #dce2eb">Provision</th>
+<th style="padding:9px;text-align:left;border:1px solid #dce2eb">Offence or subject</th>
+</tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">43</td><td style="padding:8px;border:1px solid #dce2eb">Treason</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">44</td><td style="padding:8px;border:1px solid #dce2eb">Concealment of treason</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">45</td><td style="padding:8px;border:1px solid #dce2eb">Treason-felony</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">46</td><td style="padding:8px;border:1px solid #dce2eb">Promoting tribal war</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">48</td><td style="padding:8px;border:1px solid #dce2eb">Inciting to mutiny</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">49</td><td style="padding:8px;border:1px solid #dce2eb">Aiding soldiers or police in acts of mutiny</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">50</td><td style="padding:8px;border:1px solid #dce2eb">Inducing soldiers or police to desert</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">57</td><td style="padding:8px;border:1px solid #dce2eb">Offences in respect of seditious practices</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">58</td><td style="padding:8px;border:1px solid #dce2eb">Consent to prosecution under section 57</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">59</td><td style="padding:8px;border:1px solid #dce2eb">Corroboration under section 57</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">60</td><td style="padding:8px;border:1px solid #dce2eb">Seditious intention</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">74</td><td style="padding:8px;border:1px solid #dce2eb">Unlawful assembly and definition of riot</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">75</td><td style="padding:8px;border:1px solid #dce2eb">Punishment of unlawful assembly</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">76</td><td style="padding:8px;border:1px solid #dce2eb">Punishment of riot</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">77–80</td><td style="padding:8px;border:1px solid #dce2eb">Proclamation and related offences</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">81–83</td><td style="padding:8px;border:1px solid #dce2eb">Specified offences during riots</td></tr>
+<tr><td style="padding:8px;border:1px solid #dce2eb">84–93</td><td style="padding:8px;border:1px solid #dce2eb">Other offences against public tranquillity</td></tr>
+</table>
+
+<h3>10.9 Recommended legal reading</h3>
+
+<div class="resource">
+<strong>Penal Code Act, Chapter 87</strong>
+<p>
+Read Part II, Division I, particularly sections 43–70
+and 74–93.
+</p>
+<a href="https://zambialii.org/akn/zm/act/1930/42/eng%402023-12-26" target="_blank" rel="noopener">Read the Penal Code on ZambiaLII</a>
+</div>
+
+<div class="resource">
+<strong>Constitution of Zambia</strong>
+<p>
+Read Articles 11, 20 and 21, paying particular attention
+to freedom of expression and freedom of assembly.
+</p>
+<a href="https://zambialii.org/akn/zm/act/1991/1/eng%402025-12-18" target="_blank" rel="noopener">Read the Constitution on ZambiaLII</a>
+</div>
+
+<div class="resource">
+<strong>Penal Code (Amendment) Act No. 23 of 2022</strong>
+<p>
+Read section 8, which amended section 43 of the Penal
+Code in relation to the punishment for treason.
+</p>
+<a href="https://zambialii.org/" target="_blank" rel="noopener">Search ZambiaLII legislation</a>
+</div>
+
+<h3>10.10 Final assessment</h3>
+
+<p>
+The assessment below contains twenty multiple-choice
+questions covering the major principles in this module.
+Select one answer for each question and submit your
+answers to receive your score and explanations.
+</p>
+
+<div id="quiz"></div>
+
+<button class="action gold" id="grade">Submit assessment</button>
+
+<div id="score" class="feedback"></div>
+
+`
+}
+
+];
+
+
+/* ASSESSMENT QUESTIONS */
+
+const questions = [
+
+{
+q:"Which section of the Penal Code creates the offence of treason?",
+options:["Section 43","Section 44","Section 45","Section 46"],
+answer:0,
+explanation:"Section 43 creates the offence of treason and identifies the conduct that amounts to the offence."
+},
+
+{
+q:"What is the punishment for treason under the amended section 43?",
+options:["Five years imprisonment","Ten years imprisonment","Twenty years imprisonment","Life imprisonment"],
+answer:3,
+explanation:"Section 43 provides for life imprisonment following the amendment made by Act No. 23 of 2022."
+},
+
+{
+q:"Which section creates the offence commonly known as misprision of treason?",
+options:["Section 43","Section 44","Section 45","Section 48"],
+answer:1,
+explanation:"Section 44 deals with concealment of treason, commonly known as misprision of treason."
+},
+
+{
+q:"What is the punishment for treason-felony under section 45?",
+options:["Five years","Ten years","Twenty years","Life imprisonment"],
+answer:2,
+explanation:"Section 45 provides for imprisonment for twenty years."
+},
+
+{
+q:"Which section creates the offence of promoting tribal war?",
+options:["Section 43","Section 44","Section 46","Section 48"],
+answer:2,
+explanation:"Section 46 deals with promoting tribal war, including specified preparations, assistance and advice."
+},
+
+{
+q:"Which section creates the offence of inciting to mutiny?",
+options:["Section 46","Section 48","Section 49","Section 50"],
+answer:1,
+explanation:"Section 48 deals with inciting to mutiny."
+},
+
+{
+q:"Which section deals with aiding soldiers or police in acts of mutiny?",
+options:["Section 48","Section 49","Section 50","Section 51"],
+answer:1,
+explanation:"Section 49 addresses aiding soldiers or police in acts of mutiny and specified incitement to disobedience."
+},
+
+{
+q:"Which section deals with inducing soldiers or police to desert?",
+options:["Section 48","Section 49","Section 50","Section 52"],
+answer:2,
+explanation:"Section 50 creates the offence of inducing soldiers or police to desert."
+},
+
+{
+q:"Which section creates offences in respect of seditious practices?",
+options:["Section 53","Section 57","Section 58","Section 60"],
+answer:1,
+explanation:"Section 57 creates offences in respect of seditious practices."
+},
+
+{
+q:"Which section defines seditious intention?",
+options:["Section 43","Section 48","Section 57","Section 60"],
+answer:3,
+explanation:"Section 60 sets out the statutory meaning of seditious intention."
+},
+
+{
+q:"What does section 58 require before prosecution under section 57?",
+options:["Permission of a chief","Written consent of the Director of Public Prosecutions","Permission of a police officer","A presidential pardon"],
+answer:1,
+explanation:"Section 58 requires written consent of the Director of Public Prosecutions before prosecution under section 57."
+},
+
+{
+q:"Under section 59, a conviction under section 57 cannot be based on:",
+options:["Documentary evidence","The uncorroborated testimony of one witness","More than one witness","Admissible evidence"],
+answer:1,
+explanation:"Section 59 provides that a person cannot be convicted under section 57 on the uncorroborated testimony of one witness."
+},
+
+{
+q:"Which constitutional Article protects freedom of expression?",
+options:["Article 11","Article 18","Article 20","Article 21"],
+answer:2,
+explanation:"Article 20 of the Constitution protects freedom of expression."
+},
+
+{
+q:"Which constitutional Article protects freedom of assembly and association?",
+options:["Article 11","Article 18","Article 20","Article 21"],
+answer:3,
+explanation:"Article 21 protects freedom of assembly and association."
+},
+
+{
+q:"How many persons are required for an assembly to fall within the definition in section 74?",
+options:["Two or more","Three or more","Five or more","Twelve or more"],
+answer:1,
+explanation:"Section 74(1) refers to an assembly of three or more persons in the circumstances described by the section."
+},
+
+{
+q:"Which section defines unlawful assembly?",
+options:["Section 72","Section 74","Section 75","Section 76"],
+answer:1,
+explanation:"Section 74(1) defines unlawful assembly."
+},
+
+{
+q:"What is the punishment for taking part in an unlawful assembly under section 75?",
+options:["Two years","Five years","Seven years","Ten years"],
+answer:1,
+explanation:"Section 75 provides for imprisonment for five years."
+},
+
+{
+q:"When does an unlawful assembly become a riot under section 74(2)?",
+options:[
+"Whenever three people gather",
+"Whenever a person makes a speech",
+"When it begins executing its common purpose by a breach of the peace and to the terror of the public",
+"Whenever a police officer arrives"
+],
+answer:2,
+explanation:"Section 74(2) requires execution of the common purpose through a breach of the peace and to the terror of the public."
+},
+
+{
+q:"Which section provides the punishment for taking part in a riot?",
+options:["Section 74","Section 75","Section 76","Section 77"],
+answer:2,
+explanation:"Section 76 provides for imprisonment for seven years for taking part in a riot."
+},
+
+{
+q:"Which section deals with making a proclamation for rioters to disperse?",
+options:["Section 74","Section 76","Section 77","Section 80"],
+answer:2,
+explanation:"Section 77 deals with the making of a proclamation commanding rioters or persons assembled in the circumstances described to disperse."
+}
+
+];
+
+
+/* MODULE NAVIGATION AND PROGRESS */
+
+let current = 0;
+let completed = [];
+
+try{
+  completed = JSON.parse(
+    localStorage.getItem("lawbridge_crim2_m5_done") || "[]"
+  );
+
+  if(!Array.isArray(completed)){
+    completed = [];
+  }
+}catch(error){
+  completed = [];
+}
+
+const topics = document.getElementById("topics");
+const title = document.getElementById("title");
+const content = document.getElementById("content");
+
+function saveProgress(){
+  localStorage.setItem(
+    "lawbridge_crim2_m5_done",
+    JSON.stringify(completed)
+  );
+}
+
+function drawMenu(){
+
+  topics.innerHTML = "";
+
+  lessons.forEach((lesson,index)=>{
+
+    const button = document.createElement("button");
+
+    button.className =
+      "topic" +
+      (index === current ? " active" : "") +
+      (completed.includes(index) ? " done" : "");
+
+    button.textContent =
+      (index+1) + ". " + lesson.title;
+
+    button.onclick = ()=>{
+      show(index);
+    };
+
+    topics.appendChild(button);
+
+  });
+
+  const percentage =
+    (completed.length / lessons.length) * 100;
+
+  document.getElementById("bar").style.width =
+    percentage + "%";
+
+  document.getElementById("progressText").textContent =
+    completed.length + " of " +
+    lessons.length + " topics completed";
+}
+
+
+function show(index){
+
+  if(index < 0 || index >= lessons.length){
+    return;
+  }
+
+  current = index;
+
+  const lesson = lessons[index];
+
+  document.getElementById("eyebrow").textContent =
+    "Topic " + (index+1) + " of " + lessons.length;
+
+  title.textContent = lesson.title;
+
+  content.innerHTML = lesson.body;
+
+  document.getElementById("prev").disabled =
+    index === 0;
+
+  document.getElementById("next").disabled =
+    index === lessons.length-1;
+
+  document.getElementById("mark").textContent =
+    completed.includes(index)
+      ? "Completed ✓"
+      : "Mark as completed";
+
+  drawMenu();
+
+  if(index === 9){
+    buildQuiz();
+  }
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+}
+
+
+document.getElementById("prev").onclick = ()=>{
+  show(current-1);
+};
+
+document.getElementById("next").onclick = ()=>{
+  show(current+1);
+};
+
+document.getElementById("mark").onclick = ()=>{
+
+  if(!completed.includes(current)){
+    completed.push(current);
+    saveProgress();
+  }
+
+  show(current);
+};
+
+
+/* BUILD FINAL ASSESSMENT */
+
+function buildQuiz(){
+
+  const quiz = document.getElementById("quiz");
+
+  if(!quiz || quiz.dataset.ready === "1"){
+    return;
+  }
+
+  quiz.dataset.ready = "1";
+
+  quiz.innerHTML = "";
+
+  questions.forEach((q,index)=>{
+
+    const card = document.createElement("div");
+
+    card.className = "question";
+
+    const heading = document.createElement("strong");
+
+    heading.textContent =
+      "Question " + (index+1) + " of " +
+      questions.length + ": " + q.q;
+
+    card.appendChild(heading);
+
+    q.options.forEach((option,optionIndex)=>{
+
+      const label = document.createElement("label");
+
+      const radio = document.createElement("input");
+
+      radio.type = "radio";
+      radio.name = "question"+index;
+      radio.value = optionIndex;
+
+      const text = document.createElement("span");
+
+      text.textContent =
+        String.fromCharCode(65+optionIndex) +
+        ". " + option;
+
+      label.appendChild(radio);
+      label.appendChild(text);
+
+      card.appendChild(label);
+
+    });
+
+    const feedback = document.createElement("div");
+
+    feedback.className = "feedback";
+    feedback.id = "feedback"+index;
+
+    card.appendChild(feedback);
+
+    quiz.appendChild(card);
+
+  });
+
+  document.getElementById("grade").onclick =
+    gradeQuiz;
+
+}
+
+
+/* MARK ASSESSMENT */
+
+function gradeQuiz(){
+
+  let score = 0;
+  let unanswered = 0;
+
+  questions.forEach((q,index)=>{
+
+    const selected = document.querySelector(
+      'input[name="question'+index+'"]:checked'
+    );
+
+    const feedback =
+      document.getElementById("feedback"+index);
+
+    if(!selected){
+
+      unanswered++;
+
+      feedback.innerHTML =
+        '<div class="explanation">' +
+        'No answer selected. ' +
+        q.explanation +
+        '</div>';
+
+      return;
+
+    }
+
+    const answer = Number(selected.value);
+
+    if(answer === q.answer){
+
+      score++;
+
+      feedback.innerHTML =
+        '<span style="color:#168052">Correct ✓</span>' +
+        '<div class="explanation">' +
+        q.explanation +
+        '</div>';
+
+    }else{
+
+      feedback.innerHTML =
+        '<span style="color:#b42318">Incorrect ✗</span>' +
+        '<div class="explanation">' +
+        'Correct answer: ' +
+        String.fromCharCode(65+q.answer) +
+        '. ' + q.options[q.answer] +
+        '. ' + q.explanation +
+        '</div>';
+
+    }
+
+  });
+
+  const percentage =
+    Math.round((score/questions.length)*100);
+
+  let message = "";
+
+  if(percentage >= 80){
+
+    message =
+      "Excellent work! You have demonstrated a strong understanding of this module.";
+
+  }else if(percentage >= 60){
+
+    message =
+      "Good effort! Review the explanations and strengthen the areas where you lost marks.";
+
+  }else if(percentage >= 40){
+
+    message =
+      "You are making progress. Revisit the lessons and attempt the assessment again.";
+
+  }else{
+
+    message =
+      "Keep studying. Review the statutory provisions and lesson explanations before trying again.";
+
+  }
+
+  document.getElementById("score").innerHTML =
+    "Your score: " + score + " / " +
+    questions.length + " (" + percentage + "%)." +
+    "<br>" + message +
+    (unanswered
+      ? "<br>Unanswered questions: " + unanswered + "."
+      : "");
+
+  document.getElementById("score").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+
+}
+
+
+show(0);
+
+</script>
+
+</body>
+</html>
