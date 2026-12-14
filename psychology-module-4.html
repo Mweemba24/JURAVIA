@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology Module 4 | LAWBRIDGE Zambia</title>
+<style>
+:root{--navy:#101d35;--navy2:#182b4b;--gold:#d6ad54;--light:#f4f6fa;--white:#fff;--text:#263247;--muted:#68758a;--border:#e1e6ee;--green:#16865b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--text);line-height:1.7}
+header{background:var(--navy);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:800;letter-spacing:1px}.brand span{color:var(--gold)}
+header small{color:#d8deea}
+.layout{display:grid;grid-template-columns:280px 1fr;min-height:calc(100vh - 75px)}
+aside{background:var(--navy2);color:white;padding:25px 18px}
+aside h3{color:var(--gold);font-size:14px;text-transform:uppercase;letter-spacing:1px}
+aside button{display:block;width:100%;text-align:left;background:transparent;color:#e6eaf1;border:0;border-radius:7px;padding:10px 12px;margin:3px 0;cursor:pointer;font-size:14px}
+aside button:hover,aside button.active{background:#2b4165;color:white}
+aside button.completed:after{content:" ✓";color:#65d6a1}
+.progress-wrap{margin:20px 5px;padding:14px;background:#213657;border-radius:9px}
+.progress-track{height:8px;background:#52627b;border-radius:10px;overflow:hidden;margin-top:8px}
+.progress-fill{height:100%;width:0;background:var(--gold);transition:.3s}
+main{padding:35px 5%;max-width:1150px;width:100%;margin:auto}
+.hero{background:var(--navy);color:white;padding:32px;border-radius:14px;margin-bottom:25px}
+.hero h1{margin:0 0 8px;font-size:29px}.hero p{color:#dbe3f0;margin:5px 0}
+.tag{display:inline-block;background:#344966;color:var(--gold);padding:5px 11px;border-radius:20px;font-size:12px;margin-bottom:12px}
+.lesson{display:none;background:white;border:1px solid var(--border);border-radius:12px;padding:28px;margin-bottom:20px}
+.lesson.active{display:block}
+.lesson h2{color:var(--navy);margin-top:0;font-size:24px}
+.lesson h3{color:#203b62;margin-top:25px}
+.lesson h4{color:#344b6c;margin-bottom:5px}
+.lesson p{margin:10px 0}.lesson li{margin:7px 0}
+.callout{background:#f0f4fa;border-left:4px solid var(--gold);padding:15px 18px;margin:18px 0;border-radius:5px}
+.example{background:#f1f8f5;border-left:4px solid var(--green);padding:15px 18px;margin:18px 0;border-radius:5px}
+.warning{background:#fff8e9;border-left:4px solid #d6ad54;padding:15px 18px;margin:18px 0;border-radius:5px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:11px;text-align:left;vertical-align:top}
+th{background:#edf1f7;color:var(--navy)}
+.casebox{border:1px solid var(--border);padding:16px;border-radius:9px;margin:15px 0}
+.actions{display:flex;justify-content:space-between;gap:10px;margin-top:25px;flex-wrap:wrap}
+.btn{border:0;padding:11px 19px;border-radius:7px;cursor:pointer;font-weight:700}
+.primary{background:var(--navy);color:white}.secondary{background:#e8edf5;color:var(--navy)}
+.gold{background:var(--gold);color:var(--navy)}
+.question{padding:15px;border:1px solid var(--border);border-radius:8px;margin:15px 0}
+.question label{display:block;margin:7px 0;cursor:pointer}
+.result{padding:15px;background:#edf7f1;border-radius:8px;margin-top:15px}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}aside{padding:15px}aside nav{display:grid;grid-template-columns:1fr 1fr;gap:3px}main{padding:20px 4%}.hero{padding:23px}.lesson{padding:20px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+<small>Learn the Law. Understand Justice.</small>
+</header>
+
+<div class="layout">
+<aside>
+<h3>Psychology | Module 4</h3>
+<p style="font-size:13px;color:#c8d2e2">Psychology and Other Sciences</p>
+<div class="progress-wrap">
+<strong id="progressText">0 of 7 topics completed</strong>
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+</div>
+<nav id="topiclist">
+<button class="active" data-topic="0">1. Introduction</button>
+<button data-topic="1">2. Psychology and Sociology</button>
+<button data-topic="2">3. Psychology and Biological Sciences</button>
+<button data-topic="3">4. Psychology and Physical Sciences</button>
+<button data-topic="4">5. Psychology, Logic and Philosophy</button>
+<button data-topic="5">6. Psychology and Education</button>
+<button data-topic="6">7. Summary and Revision</button>
+</nav>
+<hr style="border-color:#40516c;margin:20px 0">
+<button onclick="location.href='psychology-module-3.html'">← Module 3</button>
+<button onclick="location.href='psychology-home.html'">Course Homepage</button>
+</aside>
+
+<main>
+<div class="hero">
+<span class="tag">FIRST YEAR PSYCHOLOGY</span>
+<h1>Module 4: Psychology and Its Relationship with Other Sciences</h1>
+<p>Understanding how psychology connects with other academic disciplines in explaining human behaviour and mental processes.</p>
+<p><strong>Learning objective:</strong> Explain the relationship between psychology and other sciences, distinguish their areas of study and demonstrate their importance in understanding human behaviour.</p>
+</div>
+
+<section class="lesson active">
+<h2>1. Introduction to the Relationship Between Psychology and Other Sciences</h2>
+<h3>Why psychology is connected to other disciplines</h3>
+<p>Psychology is the scientific study of behaviour and mental processes. Human behaviour is complex and cannot always be understood by examining one factor in isolation. It may involve biological processes, social relationships, physical experiences, reasoning, education and philosophical questions.</p>
+<p>For this reason, psychology is connected to several other academic disciplines. These relationships allow researchers and students to understand human behaviour from different points of view.</p>
+
+<h3>Meaning of an interdisciplinary relationship</h3>
+<p>An interdisciplinary relationship exists when two or more academic disciplines contribute knowledge, concepts or methods to the understanding of a particular subject or problem.</p>
+<p>Psychology may use knowledge from biology to understand the brain, sociology to understand social influences, education to understand learning and philosophy to examine questions about the mind and knowledge.</p>
+
+<div class="example">
+<strong>Example: Understanding examination performance</strong>
+<p>Suppose a student performs poorly in examinations. Psychology may examine the student's motivation, memory, emotions and behaviour. Biology may help explain the influence of sleep and bodily processes. Sociology may examine family and social circumstances. Education may examine teaching methods and learning conditions.</p>
+<p>Each discipline contributes a different part of the explanation.</p>
+</div>
+
+<h3>Disciplines covered in this module</h3>
+<ul>
+<li>Psychology and sociology.</li>
+<li>Psychology and biology.</li>
+<li>Psychology and physiology.</li>
+<li>Psychology and physical sciences.</li>
+<li>Psychology and logic.</li>
+<li>Psychology and philosophy.</li>
+<li>Psychology and education.</li>
+</ul>
+
+<div class="callout">
+<strong>Important:</strong> The disciplines are related, but they are not identical. Each has its own main questions, subject matter and methods of investigation.
+</div>
+
+<h3>Learning outcomes</h3>
+<p>By the end of this module, a student should be able to:</p>
+<ul>
+<li>Explain why psychology is connected to other sciences.</li>
+<li>Distinguish psychology from sociology.</li>
+<li>Explain the relationship between psychology, biology and physiology.</li>
+<li>Distinguish psychology from physical sciences.</li>
+<li>Explain the difference between psychology and logic.</li>
+<li>Discuss the relationship between psychology and philosophy.</li>
+<li>Explain the contribution of psychology to education.</li>
+</ul>
+</section>
+
+<section class="lesson">
+<h2>2. Psychology and Sociology</h2>
+<h3>Meaning of sociology</h3>
+<p>Sociology is the study of society, social relationships, groups, social institutions, culture and social structures. It examines how people interact and how society influences individuals and groups.</p>
+<p>Psychology and sociology are closely related because both are concerned with human behaviour. However, they generally approach the subject from different perspectives.</p>
+
+<h3>Psychology's area of study</h3>
+<p>Psychology mainly examines the behaviour, thoughts, emotions and motivations of individuals. It seeks to understand why a person behaves in a particular way, how people think and feel, and how mental processes influence actions.</p>
+
+<h3>Sociology's area of study</h3>
+<p>Sociology focuses more broadly on society, groups, social institutions, culture and social structures. It examines how social conditions and relationships influence people's lives.</p>
+
+<h3>Differences between psychology and sociology</h3>
+<table>
+<tr><th>Psychology</th><th>Sociology</th></tr>
+<tr><td>Mainly examines individual behaviour and mental processes.</td><td>Examines society, groups and social structures.</td></tr>
+<tr><td>Studies thoughts, emotions, memory and motivation.</td><td>Studies culture, social institutions and social relationships.</td></tr>
+<tr><td>May investigate why an individual experiences fear or anxiety.</td><td>May investigate how social conditions influence patterns of fear or insecurity within a community.</td></tr>
+<tr><td>Often examines individual experiences and differences.</td><td>Often examines patterns and relationships within groups and society.</td></tr>
+</table>
+
+<h3>How the two disciplines are related</h3>
+<p>Although they have different areas of emphasis, psychology and sociology complement each other. Individual behaviour is often influenced by society, while society is made up of individuals whose behaviour contributes to social life.</p>
+
+<div class="example">
+<strong>Example: Peer pressure among university students</strong>
+<p>A psychologist may investigate why a particular student gives in to peer pressure, examining confidence, emotions, beliefs and decision-making.</p>
+<p>A sociologist may investigate how peer groups, social expectations and group relationships influence students generally.</p>
+<p>Both perspectives help explain the same issue, but they focus on different aspects.</p>
+</div>
+
+<h3>Importance of the relationship</h3>
+<ul>
+<li>It helps explain how society influences individual behaviour.</li>
+<li>It helps researchers understand group behaviour and individual differences.</li>
+<li>It contributes to the study of family relationships and socialisation.</li>
+<li>It helps explain the influence of culture and social institutions on people.</li>
+<li>It supports research into social problems and human relationships.</li>
+</ul>
+
+<div class="callout"><strong>Key distinction:</strong> Psychology mainly examines the individual and mental processes, while sociology examines society, groups, social institutions and social structures.</div>
+</section>
+
+<section class="lesson">
+<h2>3. Psychology and Biological Sciences</h2>
+<h3>Psychology and biology</h3>
+<p>Biology is the scientific study of living organisms and life processes. It examines living systems, including the human body, organs, cells, genes and other biological processes.</p>
+<p>Psychology is connected to biology because human behaviour and mental processes are influenced by biological systems. Understanding the brain, genes, hormones and sense organs can help explain how people think, feel and act.</p>
+
+<h3>Areas of connection</h3>
+<h4>1. The brain</h4>
+<p>The brain is an important part of the nervous system. It plays a role in memory, emotions, movement, language, learning and decision-making. Biological knowledge helps psychologists investigate how brain functioning relates to behaviour.</p>
+
+<h4>2. Genes and heredity</h4>
+<p>Genes carry hereditary information from parents to offspring. Genetic factors may contribute to differences in physical and psychological characteristics. Psychology considers how inherited characteristics may interact with a person's environment and experiences.</p>
+
+<h4>3. Hormones</h4>
+<p>Hormones are chemical messengers produced by glands in the body. They help regulate bodily processes and may influence mood, stress responses, growth and other aspects of behaviour.</p>
+
+<h4>4. Sense organs</h4>
+<p>The sense organs receive information from the environment. Psychology studies how people perceive and interpret information received through sight, hearing, smell, taste and touch. Biology helps explain the physical structures involved in these processes.</p>
+
+<div class="example">
+<strong>Example: Fear</strong>
+<p>When a person encounters a threatening situation, the body may respond through changes in heart rate, breathing and other bodily processes. Psychology investigates the person's experience of fear and resulting behaviour, while biology helps explain the bodily processes involved.</p>
+</div>
+
+<h3>Psychology and physiology</h3>
+<p>Physiology is the study of how the body and its organs function. It examines the processes through which bodily systems operate.</p>
+<p>Psychology studies behaviour and mental processes while considering physiological processes, especially those involving the nervous system, when they help explain human experience and behaviour.</p>
+
+<h3>Difference between biology and physiology</h3>
+<ul>
+<li>Biology is a broad science concerned with living organisms and life processes.</li>
+<li>Physiology concentrates on the functions of the body and its organs.</li>
+<li>Psychology concentrates on behaviour and mental processes, while drawing on biological and physiological knowledge where relevant.</li>
+</ul>
+
+<table>
+<tr><th>Discipline</th><th>Main concern</th><th>Example</th></tr>
+<tr><td>Biology</td><td>Living organisms and biological processes.</td><td>Studying the structure of the brain.</td></tr>
+<tr><td>Physiology</td><td>How organs and body systems function.</td><td>Studying how the nervous system operates.</td></tr>
+<tr><td>Psychology</td><td>Behaviour and mental processes.</td><td>Studying how fear influences a person's actions.</td></tr>
+</table>
+
+<h3>Importance of the relationship</h3>
+<ul>
+<li>It helps explain the biological foundations of behaviour.</li>
+<li>It supports research into memory, emotions and learning.</li>
+<li>It helps explain the relationship between bodily processes and psychological experiences.</li>
+<li>It contributes to the understanding of health and human functioning.</li>
+</ul>
+
+<div class="callout"><strong>Key distinction:</strong> Biology studies living organisms, physiology studies bodily functions, and psychology studies behaviour and mental processes.</div>
+</section>
+
+<section class="lesson">
+<h2>4. Psychology and Physical Sciences</h2>
+<h3>Meaning of physical sciences</h3>
+<p>Physical sciences are branches of science concerned with non-living physical phenomena and the laws that govern them. They include subjects such as physics and chemistry.</p>
+<p>Psychology is connected to physical sciences because people experience and respond to physical stimuli in their environment.</p>
+
+<h3>How psychology differs from physical sciences</h3>
+<p>Physical sciences investigate physical phenomena themselves. Psychology is concerned with how people experience, interpret and respond to those phenomena.</p>
+
+<div class="example">
+<strong>Example: Sound</strong>
+<p>Physics may study sound waves, their frequency, intensity and movement through a medium.</p>
+<p>Psychology may study how a person hears, perceives or reacts emotionally to a particular sound.</p>
+<p>Both disciplines examine related aspects of the same event, but their questions are different.</p>
+</div>
+
+<h3>Other examples</h3>
+<ul>
+<li><strong>Light:</strong> Physics studies the properties of light, while psychology may study how people perceive colour and brightness.</li>
+<li><strong>Temperature:</strong> Physical science examines temperature and heat, while psychology may investigate how people experience discomfort or respond to hot and cold conditions.</li>
+<li><strong>Noise:</strong> Physics investigates the physical characteristics of sound, while psychology may examine how noise affects concentration and behaviour.</li>
+</ul>
+
+<h3>Importance of the relationship</h3>
+<ul>
+<li>It helps explain how physical stimuli affect human experience.</li>
+<li>It contributes to the study of sensation and perception.</li>
+<li>It helps researchers understand how environmental conditions influence concentration and behaviour.</li>
+<li>It demonstrates that human experience involves both physical events and psychological interpretation.</li>
+</ul>
+
+<div class="callout"><strong>Key distinction:</strong> Physical sciences investigate physical phenomena and stimuli, while psychology investigates how people experience and respond to those stimuli.</div>
+</section>
+
+<section class="lesson">
+<h2>5. Psychology, Logic and Philosophy</h2>
+<h3>Psychology and logic</h3>
+<p>Logic is the study of correct reasoning. It examines whether arguments are valid and whether conclusions follow properly from the information or premises provided.</p>
+<p>Psychology studies how people actually think and reason. It investigates the mental processes involved in making judgments, solving problems and reaching decisions.</p>
+
+<h3>Difference between psychology and logic</h3>
+<table>
+<tr><th>Psychology</th><th>Logic</th></tr>
+<tr><td>Studies how people actually think and reason.</td><td>Studies whether reasoning is valid and sound.</td></tr>
+<tr><td>Examines mental processes involved in decision-making.</td><td>Examines the rules and principles of correct reasoning.</td></tr>
+<tr><td>May investigate why a person reaches a particular conclusion.</td><td>May evaluate whether that conclusion logically follows from the premises.</td></tr>
+</table>
+
+<div class="example">
+<strong>Example: Reaching a conclusion</strong>
+<p>A person may believe that a particular conclusion is correct because of emotion, habit or personal experience. Psychology may investigate the mental processes that led to the belief.</p>
+<p>Logic examines whether the person's argument is valid and whether the conclusion follows from the reasons provided.</p>
+</div>
+
+<div class="callout"><strong>Remember:</strong> Psychology describes and investigates actual thinking. Logic evaluates the validity of reasoning.</div>
+
+<h3>Psychology and philosophy</h3>
+<p>Philosophy examines fundamental questions concerning knowledge, reality, existence, the mind and what human beings can know. It uses reasoning and critical examination to investigate these questions.</p>
+<p>Psychology developed partly from questions raised by philosophy. Early thinkers were interested in the nature of the mind, consciousness, knowledge and the relationship between the mind and body.</p>
+<p>Psychology later developed as a separate scientific discipline, using systematic observation and research methods to study behaviour and mental processes.</p>
+
+<h3>How psychology and philosophy are related</h3>
+<ul>
+<li>Both are concerned with questions about the human mind and human experience.</li>
+<li>Philosophy contributed important questions that helped shape the development of psychology.</li>
+<li>Philosophical reasoning helps examine assumptions about knowledge, consciousness and human nature.</li>
+<li>Psychology investigates behaviour and mental processes through scientific methods.</li>
+</ul>
+
+<h3>Differences between psychology and philosophy</h3>
+<table>
+<tr><th>Psychology</th><th>Philosophy</th></tr>
+<tr><td>Studies behaviour and mental processes scientifically.</td><td>Examines fundamental questions about knowledge, reality, existence and the mind.</td></tr>
+<tr><td>Uses methods such as observation and empirical research.</td><td>Uses philosophical reasoning, argument and critical examination.</td></tr>
+<tr><td>May investigate how people form beliefs.</td><td>May examine what knowledge is and whether a belief is justified.</td></tr>
+</table>
+
+<div class="example">
+<strong>Example: Human knowledge</strong>
+<p>A psychologist may investigate how memory works and how people acquire information. A philosopher may examine what it means to know something and what makes a belief justified.</p>
+</div>
+
+<h3>Importance of the relationship</h3>
+<ul>
+<li>It explains the philosophical origins of psychology.</li>
+<li>It encourages critical thinking about human behaviour and mental processes.</li>
+<li>It helps distinguish scientific investigation from philosophical argument.</li>
+<li>It supports careful examination of concepts such as knowledge, consciousness and reality.</li>
+</ul>
+</section>
+
+<section class="lesson">
+<h2>6. Psychology and Education</h2>
+<h3>Meaning of education</h3>
+<p>Education is the process through which individuals acquire knowledge, skills, values and understanding. It takes place in formal and informal settings, including schools, colleges, universities, homes and communities.</p>
+<p>Psychology is closely connected to education because it helps explain how people learn, remember information, develop skills, pay attention and respond to different teaching methods.</p>
+
+<h3>How psychology contributes to education</h3>
+<h4>1. Understanding learning</h4>
+<p>Psychology helps teachers understand how learners acquire knowledge and develop new skills. Knowledge of learning processes can help teachers choose suitable methods of instruction.</p>
+
+<h4>2. Memory</h4>
+<p>Psychology explains how information is encoded, stored and retrieved. Teachers can use this knowledge to encourage revision, repetition and meaningful connections between new information and existing knowledge.</p>
+
+<h4>3. Attention</h4>
+<p>Attention influences how learners concentrate on information. Understanding attention can help teachers organise lessons and reduce unnecessary distractions.</p>
+
+<h4>4. Motivation</h4>
+<p>Motivation influences the effort learners put into their studies. Psychological knowledge helps teachers understand why students may be interested in some activities but not others.</p>
+
+<h4>5. Individual differences</h4>
+<p>Learners differ in their abilities, experiences, interests, backgrounds and learning needs. Psychology helps educators recognise these differences and consider appropriate ways of supporting students.</p>
+
+<h4>6. Behaviour and classroom management</h4>
+<p>Psychological knowledge can help teachers understand classroom behaviour, encourage positive conduct and respond appropriately to difficulties that interfere with learning.</p>
+
+<div class="example">
+<strong>Example: A learner who struggles to remember information</strong>
+<p>A teacher may use psychological knowledge about memory to encourage the learner to revise regularly, organise notes into meaningful sections, practise recalling information and connect new ideas to previously learned material.</p>
+</div>
+
+<h3>Psychology and educational practice</h3>
+<p>Educational practice benefits from understanding the learner as a whole person. Academic performance may be influenced by motivation, memory, emotions, social circumstances, physical well-being and the learning environment.</p>
+<p>Psychology therefore helps teachers understand not only what learners know but also how they learn and what may affect their progress.</p>
+
+<h3>Importance of the relationship</h3>
+<ul>
+<li>It helps teachers understand the learning process.</li>
+<li>It supports the development of effective teaching methods.</li>
+<li>It helps identify factors that may affect academic performance.</li>
+<li>It encourages attention to individual differences.</li>
+<li>It supports positive classroom relationships and learning environments.</li>
+</ul>
+
+<div class="callout"><strong>Key point:</strong> Psychology contributes to education by explaining learning, memory, attention, motivation and individual differences.</div>
+</section>
+
+<section class="lesson">
+<h2>7. Summary and Revision</h2>
+<h3>Quick comparison of the disciplines</h3>
+<table>
+<tr><th>Discipline</th><th>Main question or concern</th></tr>
+<tr><td>Sociology</td><td>How do society and groups influence people?</td></tr>
+<tr><td>Biology</td><td>How do living systems and the brain influence behaviour?</td></tr>
+<tr><td>Physiology</td><td>How do body organs and systems function?</td></tr>
+<tr><td>Physical sciences</td><td>What are physical stimuli and phenomena like?</td></tr>
+<tr><td>Logic</td><td>Is the reasoning valid?</td></tr>
+<tr><td>Philosophy</td><td>What is knowledge, reality or the mind?</td></tr>
+<tr><td>Education</td><td>How can people learn and be taught effectively?</td></tr>
+</table>
+
+<h3>Important concepts to remember</h3>
+<ul>
+<li>Psychology studies behaviour and mental processes.</li>
+<li>Sociology studies society, groups, social institutions and culture.</li>
+<li>Biology studies living organisms and biological processes.</li>
+<li>Physiology studies the functions of body organs and systems.</li>
+<li>Physical sciences study physical phenomena and stimuli.</li>
+<li>Logic evaluates the validity of reasoning.</li>
+<li>Philosophy examines fundamental questions about knowledge, reality and the mind.</li>
+<li>Education concerns the acquisition of knowledge, skills and understanding.</li>
+</ul>
+
+<h3>Short-answer revision questions</h3>
+<ol>
+<li>Why is psychology connected to other academic disciplines?</li>
+<li>Define sociology.</li>
+<li>State three differences between psychology and sociology.</li>
+<li>Explain how sociology contributes to the understanding of human behaviour.</li>
+<li>Define biology and explain its relationship with psychology.</li>
+<li>Distinguish between biology and physiology.</li>
+<li>Explain how the nervous system is relevant to psychology.</li>
+<li>Distinguish between psychology and physical sciences using the example of sound.</li>
+<li>What is the main difference between psychology and logic?</li>
+<li>Explain how philosophy contributed to the development of psychology.</li>
+<li>State three differences between psychology and philosophy.</li>
+<li>Explain how psychology contributes to education.</li>
+<li>Discuss the importance of understanding individual differences in education.</li>
+</ol>
+
+<h3>Essay questions</h3>
+<ol>
+<li>Discuss the relationship between psychology and sociology, showing how both disciplines contribute to the understanding of human behaviour.</li>
+<li>Explain the relationship between psychology, biology and physiology.</li>
+<li>Distinguish between psychology and physical sciences, giving relevant examples.</li>
+<li>Discuss the relationship between psychology and philosophy, including the historical contribution of philosophy to psychology.</li>
+<li>Explain the differences between psychology and logic.</li>
+<li>Discuss the contribution of psychology to education, paying particular attention to learning, memory, attention and motivation.</li>
+<li>Explain why psychology benefits from knowledge obtained from other academic disciplines.</li>
+</ol>
+
+<h3>Overall course revision</h3>
+<p>The supplied introductory Psychology materials cover the meaning and definition of psychology, its origins and development, major approaches, major schools of psychology and its relationship with other sciences.</p>
+<p>Across the four modules, students should understand psychology as a scientific discipline concerned with behaviour and mental processes, recognise the historical development of psychological thought, explain different perspectives on behaviour and understand how psychology connects with other fields of knowledge.</p>
+
+<div class="callout">
+<strong>Course study reminder:</strong> Do not rely only on memorising definitions. Practise explaining each concept in your own words, comparing related disciplines and applying psychological ideas to everyday examples.
+</div>
+</section>
+
+<section class="lesson">
+<h2>Module 4 Assessment</h2>
+<p><strong>Instructions:</strong> Answer all 15 questions. Each question carries one mark. Select one answer for each question. The pass mark is 50%.</p>
+<div id="quiz"></div>
+<button class="btn primary" onclick="submitQuiz()">Submit Assessment</button>
+<div id="quizResult"></div>
+</section>
+
+<div class="actions">
+<button class="btn secondary" onclick="previousTopic()">← Previous Topic</button>
+<button class="btn gold" onclick="markComplete()">Mark Topic Complete ✓</button>
+<button class="btn primary" onclick="nextTopic()">Next Topic →</button>
+</div>
+</main>
+</div>
+
+<footer>
+LAWBRIDGE ZAMBIA | Learn the Law. Understand Justice.<br>
+Psychology – First Year Learning Programme
+</footer>
+
+<script>
+const STORAGE_KEY="lawbridge_psychology_done";
+const MODULE=4;
+const lessons=[...document.querySelectorAll(".lesson")];
+const navButtons=[...document.querySelectorAll("#topiclist button")];
+let current=0;
+let completed=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");
+
+function updateProgress(){
+ const done=completed[MODULE]||[];
+ document.getElementById("progressText").textContent=done.length+" of "+lessons.length+" topics completed";
+ document.getElementById("progressFill").style.width=(done.length/lessons.length*100)+"%";
+ navButtons.forEach((b,i)=>b.classList.toggle("completed",done.includes(i)));
+}
+function showTopic(n){
+ current=Math.max(0,Math.min(n,lessons.length-1));
+ lessons.forEach((l,i)=>l.classList.toggle("active",i===current));
+ navButtons.forEach((b,i)=>b.classList.toggle("active",i===current));
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function nextTopic(){if(current<lessons.length-1)showTopic(current+1)}
+function previousTopic(){if(current>0)showTopic(current-1)}
+function markComplete(){
+ completed[MODULE]=completed[MODULE]||[];
+ if(!completed[MODULE].includes(current))completed[MODULE].push(current);
+ localStorage.setItem(STORAGE_KEY,JSON.stringify(completed));
+ updateProgress();
+ if(current<lessons.length-1)showTopic(current+1);
+ else alert("You have completed all the lessons in Module 4. Proceed to the assessment.");
+}
+navButtons.forEach(b=>b.addEventListener("click",()=>showTopic(Number(b.dataset.topic))));
+
+const questions=[
+{q:"What is the main subject of sociology?",o:["The brain only","Society, groups and social structures","Physical stimuli","The validity of arguments"],a:1},
+{q:"Psychology mainly examines:",o:["Individual behaviour and mental processes","Only government institutions","Only physical laws","Only social structures"],a:0},
+{q:"Which discipline studies living organisms and life processes?",o:["Logic","Philosophy","Biology","Sociology"],a:2},
+{q:"Physiology is mainly concerned with:",o:["How body organs and systems function","How society is organised","The validity of arguments","The history of philosophy"],a:0},
+{q:"Physics may study sound waves while psychology may study:",o:["The chemical composition of the atmosphere","How people perceive and respond to sound","The structure of society","The rules of logical arguments"],a:1},
+{q:"Logic is concerned with:",o:["The structure of the brain","The validity of reasoning","Social institutions","The process of teaching"],a:1},
+{q:"Psychology studies how people actually think, while logic examines:",o:["How organs function","Whether reasoning is valid","How culture develops","How genes are inherited"],a:1},
+{q:"Which discipline examines fundamental questions about knowledge and reality?",o:["Physiology","Sociology","Philosophy","Education"],a:2},
+{q:"Psychology developed partly from questions raised by:",o:["Philosophy","Agriculture","Architecture","Accounting"],a:0},
+{q:"Which field examines how people learn and how they can be taught effectively?",o:["Education","Physics","Logic","Physiology"],a:0},
+{q:"Which is an example of psychology contributing to education?",o:["Studying the movement of planets","Understanding memory and attention","Measuring the chemical composition of rocks","Examining the structure of government"],a:1},
+{q:"A sociologist studying peer groups is mainly examining:",o:["The functioning of the brain","Social relationships and group behaviour","The validity of arguments","The physical properties of sound"],a:1},
+{q:"Which discipline helps explain the functions of the nervous system?",o:["Physiology","Logic","Philosophy","Sociology"],a:0},
+{q:"Why are psychology and biology related?",o:["Both study only social institutions","Biological processes can influence behaviour and mental processes","Both study only physical laws","Neither studies human beings"],a:1},
+{q:"Which statement best describes the relationship between psychology and other sciences?",o:["Psychology has no connection with other disciplines","Other disciplines have replaced psychology","Different disciplines contribute different explanations of human behaviour","All disciplines study exactly the same subject"],a:2}
+];
+
+function renderQuiz(){
+ const holder=document.getElementById("quiz");
+ holder.innerHTML="";
+ questions.forEach((q,i)=>{
+  const div=document.createElement("div");
+  div.className="question";
+  const heading=document.createElement("strong");
+  heading.textContent=(i+1)+". "+q.q;
+  div.appendChild(heading);
+  q.o.forEach((option,j)=>{
+   const label=document.createElement("label");
+   const radio=document.createElement("input");
+   radio.type="radio";radio.name="q"+i;radio.value=j;
+   label.appendChild(radio);
+   label.appendChild(document.createTextNode(" "+option));
+   div.appendChild(label);
+  });
+  holder.appendChild(div);
+ });
+}
+function submitQuiz(){
+ let score=0,answered=0;
+ questions.forEach((q,i)=>{
+  const selected=document.querySelector('input[name="q'+i+'"]:checked');
+  if(selected){answered++;if(Number(selected.value)===q.a)score++}
+ });
+ const percent=Math.round(score/questions.length*100);
+ const passed=percent>=50;
+ document.getElementById("quizResult").innerHTML=
+ '<div class="result"><h3>Assessment Result</h3>'+
+ '<p>Questions answered: '+answered+' / '+questions.length+'</p>'+
+ '<p>Correct answers: '+score+' / '+questions.length+'</p>'+
+ '<p>Percentage: '+percent+'%</p>'+
+ '<h3>'+(passed?'PASS':'NOT YET PASSED')+'</h3>'+
+ '<p>'+(passed?'Well done. You have achieved the required pass mark.':'Review the lessons and try again.')+'</p>'+
+ '<button class="btn secondary" onclick="renderQuiz();document.getElementById(\'quizResult\').innerHTML=\'\'">Try Again</button></div>';
+ document.getElementById("quizResult").scrollIntoView({behavior:"smooth"});
+}
+renderQuiz();
+updateProgress();
+</script>
+</body>
+</html>

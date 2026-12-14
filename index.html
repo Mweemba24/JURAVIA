@@ -2,11 +2,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- LAWBRIDGE ZAMBIA homepage -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b46">
   <meta name="description" content="LAWBRIDGE Zambia - A learning and legal research platform for Zambian law students.">
   <title>LAWBRIDGE ZAMBIA | Learn. Research. Excel.</title>
+
   <style>
     :root {
       --navy: #102b46;
@@ -17,7 +18,11 @@
       --white: #ffffff;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     html { scroll-behavior: smooth; }
 
@@ -26,6 +31,11 @@
       background: var(--light);
       color: var(--text);
       line-height: 1.6;
+    }
+
+    a:focus-visible, input:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
     }
 
     header {
@@ -45,9 +55,13 @@
       letter-spacing: 1px;
     }
 
-    .brand span { color: var(--gold); }
+    .brand span, footer span { color: var(--gold); }
 
-    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
 
     nav a {
       color: white;
@@ -93,6 +107,8 @@
       font-weight: bold;
     }
 
+    .button:hover { background: #e7c47e; }
+
     section { padding: 55px 8%; }
 
     .section-title {
@@ -120,19 +136,28 @@
       padding: 25px;
       border-radius: 9px;
       border: 1px solid #e3e9ee;
-      transition: transform .2s;
+      transition: transform .2s, box-shadow .2s;
     }
 
-    .card:hover { transform: translateY(-4px); }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 7px 18px rgba(16, 43, 70, 0.08);
+    }
 
     .card .symbol {
       font-size: 29px;
       margin-bottom: 12px;
     }
 
-    .card h3 { color: var(--navy); margin-bottom: 8px; }
+    .card h3 {
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
 
-    .card p { font-size: 14px; color: #637384; }
+    .card p {
+      font-size: 14px;
+      color: #637384;
+    }
 
     .card a {
       display: inline-block;
@@ -140,6 +165,11 @@
       color: var(--blue);
       font-weight: bold;
       text-decoration: none;
+    }
+
+    .card a:hover {
+      color: var(--navy);
+      text-decoration: underline;
     }
 
     .search-area {
@@ -153,6 +183,34 @@
       border: 1px solid #ccd5df;
       border-radius: 6px;
       font-size: 16px;
+    }
+
+    .year-section {
+      margin-top: 45px;
+      padding: 35px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .year-heading {
+      color: var(--navy);
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .year-description {
+      text-align: center;
+      color: #647382;
+      margin-bottom: 25px;
+    }
+
+    .coming-label {
+      display: inline-block;
+      margin-top: 12px;
+      color: #8a6b32;
+      font-size: 12px;
+      font-weight: bold;
     }
 
     .about {
@@ -173,13 +231,12 @@
       font-size: 13px;
     }
 
-    footer span { color: var(--gold); }
-
     @media(max-width: 600px) {
       header { justify-content: center; }
       nav { justify-content: center; gap: 12px; }
       .hero { padding: 60px 6%; }
       section { padding: 42px 6%; }
+      .year-section { padding: 22px 15px; }
     }
   </style>
 </head>
@@ -198,6 +255,7 @@
 </header>
 
 <main>
+
   <section class="hero" id="home">
     <div class="eyebrow">YOUR LEGAL ACADEMIC JOURNEY STARTS HERE</div>
     <h1>Learn the Law.<br>Understand Justice.</h1>
@@ -219,7 +277,8 @@
 
     <div class="search-area">
       <input type="search" id="resourceSearch"
-        placeholder="Search legal learning sections...">
+        placeholder="Search legal learning sections..."
+        aria-label="Search legal learning sections">
     </div>
 
     <div class="cards" id="resourceCards">
@@ -227,52 +286,47 @@
       <article class="card" data-search="study centre notes revision subjects">
         <div class="symbol">📚</div>
         <h3>Study Centre</h3>
-        <p>Access learning materials, subject guides,
-          revision resources and academic support.</p>
-        -soon">Explore <a href="#study-centre">Explore →</a>
+        <p>Access learning materials, subject guides, revision resources and academic support.</p>
+        <a href="#study-centre">Explore →</a>
       </article>
 
       <article class="card" data-search="case law judgments decisions analysis">
         <div class="symbol">⚖️</div>
         <h3>Case Law Hub</h3>
-        <p>Explore Zambian court decisions, case briefs
-          and legal principles.</p>
+        <p>Explore Zambian court decisions, case briefs and legal principles.</p>
         <a href="#library">Explore →</a>
       </article>
 
       <article class="card" data-search="library constitution legislation acts statutes">
         <div class="symbol">📖</div>
         <h3>Law Library</h3>
-        <p>Find legislation, constitutional materials
-          and reliable legal research sources.</p>
+        <p>Find legislation, constitutional materials and reliable legal research sources.</p>
         <a href="#library">Explore →</a>
       </article>
 
       <article class="card" data-search="legal writing essays research oscola citations">
         <div class="symbol">✍️</div>
         <h3>Legal Writing</h3>
-        <p>Improve legal research, essay writing,
-          referencing and legal analysis.</p>
+        <p>Improve legal research, essay writing, referencing and legal analysis.</p>
         <a href="#coming-soon">Explore →</a>
       </article>
 
       <article class="card" data-search="moot court advocacy courtroom practice">
         <div class="symbol">🏛️</div>
         <h3>Moot Court</h3>
-        <p>Practise advocacy, courtroom etiquette,
-          oral submissions and legal argument.</p>
+        <p>Practise advocacy, courtroom etiquette, oral submissions and legal argument.</p>
         <a href="#moot">Explore →</a>
       </article>
 
       <article class="card" data-search="scholarships internships opportunities competitions">
         <div class="symbol">🎓</div>
         <h3>Opportunities</h3>
-        <p>Discover academic competitions,
-          scholarships and internship opportunities.</p>
+        <p>Discover academic competitions, scholarships and internship opportunities.</p>
         <a href="#coming-soon">Explore →</a>
       </article>
 
     </div>
+
     <p id="noResults" hidden style="text-align:center;margin-top:20px">
       No matching sections found.
     </p>
@@ -287,7 +341,6 @@
     </p>
 
     <div class="cards">
-
       <article class="card">
         <div class="symbol">📘</div>
         <h3>First Year</h3>
@@ -315,79 +368,78 @@
         <p>Prepare for advanced legal study and professional practice.</p>
         <a href="#year-four">Explore →</a>
       </article>
-
     </div>
 
-    
-<div id="year-one" class="about">
-  <h3>First Year – LLB Subjects</h3>
-  <p>Select a subject to access its learning resources.</p>
+    <div id="year-one" class="year-section">
+      <h3 class="year-heading">First Year – LLB Subjects</h3>
+      <p class="year-description">Select a subject to access its learning resources.</p>
 
-  <div class="cards">
+      <div class="cards">
 
-    <article class="card">
-      <h3>Criminal Law</h3>
-      <p>Study criminal responsibility, offences and defences.</p>
-      <a href="criminal-law-ii.html">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Criminal Law</h3>
+          <p>Study criminal responsibility, offences and defences.</p>
+          <a href="criminal-law-ii.html">Open Subject →</a>
+        </article>
 
+        <article class="card">
+          <h3>Constitutional Law</h3>
+          <p>Explore constitutional principles, rights and governance.</p>
+          <a href="constitutional-law-home.html">Open Subject →</a>
+        </article>
 
-    <article class="card">
-      <h3>Constitutional Law</h3>
-      <p>Explore constitutional principles, rights and governance.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Legal Process</h3>
+          <p>Understand legal institutions, procedures and the administration of justice.</p>
+          <a href="legal-process-home.html">Open Subject →</a>
+        </article>
 
-    <article class="card">
-      <h3>Legal Process</h3>
-      <p>Understand legal institutions, procedures and the administration of justice.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Information and Communication Technology</h3>
+          <p>Develop essential digital and technological skills.</p>
+          <a href="#coming-soon">Open Subject →</a>
+          <span class="coming-label">MATERIALS COMING SOON</span>
+        </article>
 
-    <article class="card">
-      <h3>Information and Communication Technology</h3>
-      <p>Develop essential digital and technological skills.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Communication Skills</h3>
+          <p>Improve academic writing, speaking and communication.</p>
+          <a href="#coming-soon">Open Subject →</a>
+          <span class="coming-label">MATERIALS COMING SOON</span>
+        </article>
 
-    <article class="card">
-      <h3>Communication Skills</h3>
-      <p>Improve academic writing, speaking and communication.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Fundamentals of Psychology</h3>
+          <p>Understand human behaviour and psychological principles.</p>
+          <a href="psychology-home.html">Open Subject →</a>
+        </article>
 
-    <article class="card">
-      <h3>Fundamentals of Psychology</h3>
-      <p>Understand human behaviour and psychological principles.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
+        <article class="card">
+          <h3>Philosophy and Sociology</h3>
+          <p>Explore philosophical thought, society and social institutions.</p>
+          <a href="#coming-soon">Open Subject →</a>
+          <span class="coming-label">MATERIALS COMING SOON</span>
+        </article>
 
-    <article class="card">
-      <h3>Philosophy and Sociology</h3>
-      <p>Explore philosophical thought, society and social institutions.</p>
-      <a href="#coming-soon">Open Subject →</a>
-    </article>
-
-  </div>
-</div>
-
-      <h3>First Year Materials</h3>
-      <p>Learning materials will be added here.</p>
+      </div>
     </div>
 
-    <div id="year-two" class="about">
-      <h3>Second Year Materials</h3>
-      <p>Learning materials will be added here.</p>
+    <div id="year-two" class="year-section">
+      <h3 class="year-heading">Second Year Materials</h3>
+      <p class="year-description">Second Year learning materials and subject resources will be introduced here.</p>
+      <span class="coming-label">CONTENT COMING SOON</span>
     </div>
 
-    <div id="year-three" class="about">
-      <h3>Third Year Materials</h3>
-      <p>Learning materials will be added here.</p>
+    <div id="year-three" class="year-section">
+      <h3 class="year-heading">Third Year Materials</h3>
+      <p class="year-description">Third Year learning materials and subject resources will be introduced here.</p>
+      <span class="coming-label">CONTENT COMING SOON</span>
     </div>
 
-    <div id="year-four" class="about">
-      <h3>Fourth Year Materials</h3>
-      <p>Learning materials will be added here.</p>
+    <div id="year-four" class="year-section">
+      <h3 class="year-heading">Fourth Year Materials</h3>
+      <p class="year-description">Fourth Year learning materials and subject resources will be introduced here.</p>
+      <span class="coming-label">CONTENT COMING SOON</span>
     </div>
   </section>
 
@@ -397,20 +449,20 @@
       Connect with established sources of Zambian legal
       information and conduct responsible legal research.
     </p>
+
     <div class="cards">
       <article class="card">
         <div class="symbol">🇿🇲</div>
         <h3>ZambiaLII</h3>
         <p>Access Zambian legislation and judicial decisions.</p>
-        <a href="https://zambialii.org/"
-          target="_blank" rel="noopener">Visit ZambiaLII →</a>
+        <a href="https://zambialii.org/" target="_blank" rel="noopener">Visit ZambiaLII →</a>
       </article>
+
       <article class="card">
         <div class="symbol">📜</div>
         <h3>Constitutional Research</h3>
         <p>Study constitutional provisions and constitutional law.</p>
-        <a href="https://zambialii.org/"
-          target="_blank" rel="noopener">Find legal materials →</a>
+        <a href="https://zambialii.org/" target="_blank" rel="noopener">Find legal materials →</a>
       </article>
     </div>
   </section>
@@ -443,13 +495,13 @@
       introduced as LAWBRIDGE develops.
     </p>
   </section>
+
 </main>
 
 <footer>
   <p><span>LAWBRIDGE ZAMBIA</span> © 2026</p>
   <p>Know the Law. Learn the Law. Excel in Justice.</p>
-  <p>Educational resource platform. Not a substitute
-    for professional legal advice.</p>
+  <p>Educational resource platform. Not a substitute for professional legal advice.</p>
 </footer>
 
 <script>
@@ -462,10 +514,8 @@
     let visible = 0;
 
     cards.forEach(card => {
-      const content = (card.innerText + " " +
-        card.dataset.search).toLowerCase();
+      const content = (card.innerText + " " + card.dataset.search).toLowerCase();
       const match = content.includes(query);
-
       card.style.display = match ? "" : "none";
       if (match) visible++;
     });

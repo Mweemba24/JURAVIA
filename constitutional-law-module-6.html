@@ -1,0 +1,2254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Constitutional Law — Module 6 | LAWBRIDGE Zambia</title>
+
+<style>
+:root{
+  --navy:#101b35;
+  --navy2:#1b2c4d;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --line:#e1e6ef;
+  --green:#16835d;
+  --red:#bd4545;
+  --blue:#245c9e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+}
+a{color:#245c9e}
+header{
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:24px 6%;
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.brand{
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+.brand span{color:var(--gold)}
+.top-links{
+  display:flex;
+  gap:17px;
+  flex-wrap:wrap;
+}
+.top-links a{
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+.hero{
+  max-width:1100px;
+  margin:35px auto 15px;
+}
+.eyebrow{
+  color:var(--gold);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(28px,5vw,43px);
+  line-height:1.2;
+  margin:10px 0;
+}
+.hero p{
+  color:#dbe3f1;
+  max-width:790px;
+}
+.hero-meta{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+.meta{
+  border:1px solid #52617c;
+  border-radius:30px;
+  padding:6px 13px;
+  font-size:12px;
+}
+.progress-wrap{
+  margin-top:23px;
+  max-width:500px;
+}
+.progress-label{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:#e1e8f4;
+}
+.progress-track{
+  height:8px;
+  background:#35435d;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:7px;
+}
+.progress-fill{
+  width:0%;
+  height:100%;
+  background:var(--gold);
+  transition:.3s;
+}
+.layout{
+  max-width:1250px;
+  margin:30px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:255px minmax(0,1fr);
+  gap:25px;
+  align-items:start;
+}
+.sidebar{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:18px;
+  position:sticky;
+  top:15px;
+  max-height:calc(100vh - 30px);
+  overflow-y:auto;
+}
+.sidebar h3{
+  margin:0 0 12px;
+  font-size:14px;
+  color:var(--navy);
+}
+.sidebar a{
+  display:block;
+  padding:8px 10px;
+  margin:3px 0;
+  color:#526078;
+  font-size:13px;
+  text-decoration:none;
+  border-radius:7px;
+}
+.sidebar a:hover{
+  background:#f0f3f8;
+  color:var(--navy);
+}
+.side-divider{
+  border-top:1px solid var(--line);
+  margin:12px 0;
+}
+.content{min-width:0}
+.lesson-card{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:27px;
+  margin-bottom:20px;
+  scroll-margin-top:18px;
+}
+.lesson-card h2{
+  color:var(--navy);
+  font-size:23px;
+  line-height:1.3;
+  margin:0 0 15px;
+}
+.lesson-card h3{
+  color:var(--navy2);
+  font-size:17px;
+  margin-top:23px;
+}
+.lesson-card h4{
+  color:var(--navy2);
+  margin-bottom:5px;
+}
+.lesson-card p{margin:10px 0}
+.lesson-card li{margin:7px 0}
+.section-number{
+  color:#9a762f;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:7px;
+}
+.definition{
+  border-left:4px solid var(--gold);
+  background:#fbf8ef;
+  padding:15px 18px;
+  border-radius:0 8px 8px 0;
+  margin:17px 0;
+}
+.info{
+  border-left:4px solid #3975b7;
+  background:#eff5fc;
+  padding:14px 17px;
+  border-radius:0 8px 8px 0;
+  margin:16px 0;
+}
+.warning{
+  border-left:4px solid #c28c35;
+  background:#fff8e9;
+  padding:14px 17px;
+  border-radius:0 8px 8px 0;
+  margin:16px 0;
+}
+.case-card{
+  border:1px solid #dfe5ee;
+  border-radius:10px;
+  padding:20px;
+  margin:19px 0;
+  background:#fcfdff;
+}
+.case-card h3{margin-top:0}
+.case-citation{
+  color:#9a762f;
+  font-size:13px;
+  font-weight:800;
+}
+.case-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:13px;
+}
+.case-detail{
+  background:#f3f5f9;
+  border-radius:8px;
+  padding:13px;
+  font-size:13px;
+}
+.case-detail strong{
+  display:block;
+  color:var(--navy);
+  margin-bottom:5px;
+}
+.table-wrap{overflow-x:auto;margin:16px 0}
+table{
+  border-collapse:collapse;
+  width:100%;
+  min-width:520px;
+  font-size:14px;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:11px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--navy);color:white}
+tr:nth-child(even) td{background:#f7f9fc}
+.quiz-question{
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:17px;
+  margin:15px 0;
+}
+.quiz-question h4{margin:0 0 12px}
+.option{
+  display:block;
+  padding:9px 11px;
+  margin:7px 0;
+  background:#f5f7fa;
+  border:1px solid #e6eaf0;
+  border-radius:7px;
+  cursor:pointer;
+}
+.option:hover{background:#edf2f8}
+.option input{margin-right:8px}
+.feedback{
+  display:none;
+  padding:12px;
+  margin-top:10px;
+  border-radius:7px;
+  font-size:13px;
+}
+.feedback.correct{
+  display:block;
+  background:#e9f7f0;
+  color:#176c4d;
+}
+.feedback.incorrect{
+  display:block;
+  background:#fff0f0;
+  color:#a33636;
+}
+.btn{
+  display:inline-block;
+  border:0;
+  background:var(--navy);
+  color:white;
+  padding:11px 18px;
+  border-radius:7px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+  margin:5px 5px 5px 0;
+}
+.btn:hover{background:#263b61}
+.btn.gold{background:var(--gold);color:#17233a}
+.btn.light{background:#e9edf4;color:var(--navy)}
+.result-box{
+  display:none;
+  padding:18px;
+  margin-top:18px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#f6f8fb;
+}
+.result-box h3{margin-top:0}
+.revision-list li{margin-bottom:12px}
+.module-nav{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:20px 0 35px;
+}
+.small-note{
+  color:var(--muted);
+  font-size:13px;
+}
+footer{
+  text-align:center;
+  background:var(--navy);
+  color:#d8dfeb;
+  padding:27px 15px;
+  font-size:13px;
+}
+footer strong{color:var(--gold)}
+@media(max-width:850px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{
+    position:relative;
+    top:auto;
+    max-height:none;
+  }
+  .sidebar nav{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:2px;
+  }
+}
+@media(max-width:550px){
+  header{padding:20px 5%}
+  .layout{padding:0 12px;margin:17px auto}
+  .lesson-card{padding:19px}
+  .case-grid{grid-template-columns:1fr}
+  .hero{margin-top:25px}
+  .top-links{gap:10px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+    <nav class="top-links">
+      <a href="index.html">Home</a>
+      <a href="constitutional-law-home.html">Course Home</a>
+      <a href="https://zambialii.org/" target="_blank" rel="noopener">ZambiaLII</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">First Year · Constitutional Law</div>
+    <h1>Module 6: Democracy and Constitutional Supremacy</h1>
+    <p>
+      Understanding democratic government, political participation,
+      elections, constitutional authority and the supremacy of the
+      Constitution in Zambia.
+    </p>
+    <div class="hero-meta">
+      <span class="meta">Final Module</span>
+      <span class="meta">Lecture Notes</span>
+      <span class="meta">Zambian Case Law</span>
+      <span class="meta">Knowledge Assessment</span>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Course progress</span>
+        <span id="progressText">0 of 6 modules completed</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <nav>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#introduction">1. Introduction</a>
+    <a href="#democracy">2. Meaning of Democracy</a>
+    <a href="#principles">3. Principles of Democracy</a>
+    <a href="#forms">4. Forms of Democracy</a>
+    <a href="#elections">5. Elections and Participation</a>
+    <a href="#politicalparties">6. Political Parties</a>
+    <a href="#supremacy">7. Constitutional Supremacy</a>
+    <a href="#constitutionalism">8. Constitutionalism</a>
+    <a href="#relationship">9. Democracy and Supremacy</a>
+    <a href="#zambia">10. Zambian Framework</a>
+    <a href="#cases">11. Zambian Case Law</a>
+    <a href="#challenges">12. Challenges</a>
+    <a href="#summary">13. Summary</a>
+    <a href="#revision">Revision Questions</a>
+    <a href="#assessment">Knowledge Assessment</a>
+  </nav>
+
+  <div class="side-divider"></div>
+  <h3>Other Modules</h3>
+  <a href="constitutional-law-module-5.html">← Module 5: Separation of Powers</a>
+  <a href="constitutional-law-home.html">Return to Course Home</a>
+  <a href="constitutional-law-assessment.html">Final Course Assessment</a>
+</aside>
+
+<main class="content">
+
+<section class="lesson-card" id="objectives">
+  <div class="section-number">Before You Begin</div>
+  <h2>Learning Objectives</h2>
+
+  <p>By the end of this module, a student should be able to:</p>
+
+  <ul>
+    <li>Define democracy and explain its essential characteristics.</li>
+    <li>Distinguish between direct and representative democracy.</li>
+    <li>Explain the importance of elections and political participation.</li>
+    <li>Discuss the role of political parties in a democratic State.</li>
+    <li>Explain the meaning and legal consequences of constitutional supremacy.</li>
+    <li>Distinguish constitutional supremacy from parliamentary supremacy.</li>
+    <li>Explain the relationship between democracy, constitutionalism and the rule of law.</li>
+    <li>Identify constitutional provisions protecting democracy in Zambia.</li>
+    <li>Analyse Zambian judicial decisions concerning voting rights, elections and constitutional supremacy.</li>
+    <li>Evaluate challenges affecting democracy and constitutional government in Zambia.</li>
+  </ul>
+</section>
+
+<section class="lesson-card" id="introduction">
+  <div class="section-number">Section 1</div>
+  <h2>Introduction to Democracy and Constitutional Supremacy</h2>
+
+  <p>
+    Democracy and constitutional supremacy are two important principles
+    of modern constitutional government. They work together to ensure
+    that public authority is exercised according to the will of the
+    people and within the limits of the Constitution.
+  </p>
+
+  <p>
+    Democracy recognises the people as the source of political authority.
+    Citizens participate in government through elections, public debate,
+    political organisations and other lawful forms of participation.
+  </p>
+
+  <p>
+    However, democracy does not simply mean that the majority can do
+    anything it wishes. A majority may support a decision that violates
+    the rights of minorities or ignores constitutional requirements.
+  </p>
+
+  <p>
+    Constitutional supremacy therefore places legal limits on the
+    exercise of political power. It requires every person, public
+    institution and State organ to respect the Constitution.
+  </p>
+
+  <div class="definition">
+    <strong>Central idea:</strong> Democracy gives political authority
+    its foundation in the people, while constitutional supremacy ensures
+    that the exercise of that authority remains within constitutional
+    limits.
+  </div>
+
+  <p>
+    In Zambia, these principles are reflected in the Preamble to the
+    Constitution, the national values and principles in Articles 8 and 9,
+    and the supremacy provision in Article 1.
+  </p>
+</section>
+
+<section class="lesson-card" id="democracy">
+  <div class="section-number">Section 2</div>
+  <h2>Meaning and Definition of Democracy</h2>
+
+  <p>
+    The word democracy originates from the Greek words
+    <em>demos</em>, meaning people, and <em>kratos</em>, meaning rule
+    or power. It is commonly understood as government by the people.
+  </p>
+
+  <div class="definition">
+    <strong>Definition:</strong> Democracy is a system of government
+    in which political authority is derived from the people, who
+    participate directly or through elected representatives in
+    determining how the State is governed.
+  </div>
+
+  <h3>Government by the people</h3>
+  <p>
+    The people are the foundation of democratic authority. Government
+    officials do not exercise public power as personal property.
+    They hold and exercise authority under the Constitution and the law.
+  </p>
+
+  <h3>Government for the people</h3>
+  <p>
+    Democratic government should promote the public interest, protect
+    rights and provide services that contribute to the welfare of society.
+  </p>
+
+  <h3>Government with the participation of the people</h3>
+  <p>
+    Citizens should have meaningful opportunities to participate in
+    political and public affairs. This includes voting, joining political
+    parties, expressing opinions, attending public meetings and holding
+    public officials accountable.
+  </p>
+
+  <h3>Democracy is more than elections</h3>
+  <p>
+    Elections are essential to representative democracy, but they are
+    not the only requirement. A country may hold elections while still
+    experiencing restrictions on political freedoms, unfair treatment
+    of opponents or weak accountability.
+  </p>
+
+  <p>
+    A genuine democracy also requires respect for human rights, equality
+    before the law, independent institutions, freedom of expression,
+    political competition and peaceful changes of government.
+  </p>
+
+  <div class="info">
+    <strong>Zambian constitutional foundation:</strong> The Preamble
+    commits Zambia to democracy and good governance and describes the
+    Republic as a multi-party democratic sovereign State.
+  </div>
+</section>
+
+<section class="lesson-card" id="principles">
+  <div class="section-number">Section 3</div>
+  <h2>Essential Principles of Democracy</h2>
+
+  <h3>1. Popular sovereignty</h3>
+  <p>
+    Popular sovereignty means that the people are the ultimate source
+    of governmental authority. Public institutions derive their powers
+    from the constitutional system established by the people.
+  </p>
+
+  <h3>2. Political equality</h3>
+  <p>
+    Citizens should enjoy equal political status. The law should not
+    unfairly discriminate against people in the exercise of their
+    political rights.
+  </p>
+
+  <h3>3. Free and fair elections</h3>
+  <p>
+    Elections must allow voters to express their choices freely.
+    They should be conducted without violence, intimidation, corruption
+    or improper interference.
+  </p>
+
+  <h3>4. Universal adult suffrage</h3>
+  <p>
+    Universal adult suffrage means that eligible adult citizens should
+    have the right to participate in elections. In Zambia, Article 46
+    provides for the right of a citizen who has attained eighteen years
+    to register as a voter and vote by secret ballot.
+  </p>
+
+  <h3>5. Political pluralism</h3>
+  <p>
+    Political pluralism recognises the existence of different political
+    opinions, organisations and parties. Citizens should be able to
+    support competing political ideas and candidates.
+  </p>
+
+  <h3>6. Accountability</h3>
+  <p>
+    Public officials must explain and justify the exercise of their
+    authority. They may be questioned through elections, parliamentary
+    oversight, courts and other accountability mechanisms.
+  </p>
+
+  <h3>7. Transparency</h3>
+  <p>
+    Government activities should be conducted openly and responsibly.
+    Citizens need access to relevant public information to evaluate
+    government performance and participate meaningfully in public affairs.
+  </p>
+
+  <h3>8. Protection of fundamental rights</h3>
+  <p>
+    Democracy requires respect for rights such as freedom of expression,
+    association, assembly and protection of the law. These freedoms
+    allow citizens to discuss political matters and organise themselves.
+  </p>
+
+  <h3>9. Majority rule with minority protection</h3>
+  <p>
+    Decisions in a democracy are often made according to majority
+    support. However, majority rule must operate within constitutional
+    limits and must not be used to destroy the rights of minorities.
+  </p>
+
+  <h3>10. Peaceful transfer of power</h3>
+  <p>
+    Democratic government allows political leadership to change through
+    lawful constitutional procedures. Elections provide an important
+    means through which citizens can replace their representatives.
+  </p>
+</section>
+
+<section class="lesson-card" id="forms">
+  <div class="section-number">Section 4</div>
+  <h2>Forms of Democracy</h2>
+
+  <h3>Direct democracy</h3>
+  <p>
+    Direct democracy is a system in which citizens participate personally
+    in making decisions on public matters rather than relying entirely
+    on elected representatives.
+  </p>
+
+  <p>
+    Citizens may participate through referendums, public voting on
+    particular proposals or other legally recognised decision-making
+    processes.
+  </p>
+
+  <p><strong>Example:</strong> A referendum in which citizens vote
+  directly on a proposed constitutional question.</p>
+
+  <h3>Representative democracy</h3>
+  <p>
+    Representative democracy is a system in which citizens elect
+    representatives to make decisions and perform governmental
+    responsibilities on their behalf.
+  </p>
+
+  <p>
+    Representatives are expected to act in the public interest and
+    remain accountable to the electorate.
+  </p>
+
+  <p><strong>Example:</strong> Citizens electing Members of Parliament
+  to represent their constituencies in the National Assembly.</p>
+
+  <h3>Participatory democracy</h3>
+  <p>
+    Participatory democracy places emphasis on continuous involvement
+    of citizens in public decision-making beyond voting during elections.
+  </p>
+
+  <p>
+    It may involve public consultations, community meetings, civic
+    engagement and participation in local governance.
+  </p>
+
+  <h3>Deliberative democracy</h3>
+  <p>
+    Deliberative democracy emphasises reasoned public discussion.
+    Citizens should have opportunities to consider information, exchange
+    views and discuss public policies before decisions are made.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Form</th>
+          <th>Meaning</th>
+          <th>Main feature</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Direct democracy</td>
+          <td>Citizens make decisions themselves.</td>
+          <td>Direct public decision-making.</td>
+        </tr>
+        <tr>
+          <td>Representative democracy</td>
+          <td>Citizens elect representatives.</td>
+          <td>Government through elected officials.</td>
+        </tr>
+        <tr>
+          <td>Participatory democracy</td>
+          <td>Citizens remain involved in public affairs.</td>
+          <td>Continuous public participation.</td>
+        </tr>
+        <tr>
+          <td>Deliberative democracy</td>
+          <td>Citizens discuss and consider public issues.</td>
+          <td>Reasoned public debate.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Democracy in Zambia</h3>
+  <p>
+    Zambia operates as a multi-party representative democracy. Citizens
+    participate in national and local elections and elect representatives
+    under the constitutional electoral arrangements.
+  </p>
+
+  <p>
+    The Constitution also recognises political rights, participation
+    and the importance of democratic values. Public participation is
+    not limited to election day.
+  </p>
+</section>
+
+<section class="lesson-card" id="elections">
+  <div class="section-number">Section 5</div>
+  <h2>Elections and Political Participation</h2>
+
+  <h3>Meaning of elections</h3>
+  <p>
+    Elections are formal processes through which eligible citizens
+    choose persons to occupy public offices. They provide a peaceful
+    and lawful method of selecting political representatives and
+    determining who should exercise political authority.
+  </p>
+
+  <h3>Importance of elections</h3>
+  <ul>
+    <li>They allow citizens to choose their political representatives.</li>
+    <li>They give democratic legitimacy to elected institutions.</li>
+    <li>They provide an opportunity to remove representatives who have lost public confidence.</li>
+    <li>They encourage political competition and public debate.</li>
+    <li>They provide a peaceful method of changing government.</li>
+    <li>They promote political accountability.</li>
+  </ul>
+
+  <h3>Free and fair elections</h3>
+  <p>
+    An election is free when voters can make choices without intimidation,
+    coercion or improper influence. It is fair when the electoral process
+    is administered impartially and candidates and voters are treated
+    according to the law.
+  </p>
+
+  <p>
+    Electoral fairness includes accurate voter registration, transparent
+    voting procedures, proper counting of votes and timely resolution
+    of electoral disputes.
+  </p>
+
+  <h3>Secret ballot</h3>
+  <p>
+    A secret ballot protects the privacy of a voter's choice. It helps
+    prevent intimidation, coercion and retaliation based on how a person
+    votes.
+  </p>
+
+  <h3>Political participation beyond voting</h3>
+  <p>
+    Citizens may participate in democratic government in several ways:
+  </p>
+
+  <ul>
+    <li>Joining or supporting a political party.</li>
+    <li>Standing as a candidate where constitutionally qualified.</li>
+    <li>Attending public meetings and consultations.</li>
+    <li>Participating in peaceful demonstrations.</li>
+    <li>Expressing political opinions through lawful channels.</li>
+    <li>Engaging Members of Parliament and local representatives.</li>
+    <li>Monitoring public institutions and demanding accountability.</li>
+  </ul>
+
+  <div class="info">
+    <strong>Important distinction:</strong> The right to vote is one
+    form of political participation. Democracy also requires an
+    environment in which citizens can freely discuss, organise and
+    participate in public affairs.
+  </div>
+</section>
+
+<section class="lesson-card" id="politicalparties">
+  <div class="section-number">Section 6</div>
+  <h2>Political Parties and Multi-Party Democracy</h2>
+
+  <h3>Meaning of a political party</h3>
+  <p>
+    A political party is an organised group of people who share political
+    objectives and seek to influence government or obtain public office
+    through constitutional political processes.
+  </p>
+
+  <h3>Functions of political parties</h3>
+
+  <h4>1. Political representation</h4>
+  <p>
+    Political parties provide citizens with organised platforms through
+    which their political views and interests may be represented.
+  </p>
+
+  <h4>2. Selection of candidates</h4>
+  <p>
+    Parties identify and nominate candidates to contest elections.
+    Their internal procedures should allow fair and meaningful
+    participation by party members.
+  </p>
+
+  <h4>3. Formulation of policies</h4>
+  <p>
+    Political parties develop programmes and policies explaining how
+    they intend to govern if elected.
+  </p>
+
+  <h4>4. Political education</h4>
+  <p>
+    Parties help citizens understand political issues, government
+    programmes and competing policy proposals.
+  </p>
+
+  <h4>5. Government formation and opposition</h4>
+  <p>
+    Parties may form government when successful in elections. Parties
+    outside government perform opposition functions and scrutinise
+    government decisions.
+  </p>
+
+  <h4>6. Political accountability</h4>
+  <p>
+    Political competition gives citizens opportunities to evaluate
+    parties and their representatives through elections.
+  </p>
+
+  <h3>Internal party democracy</h3>
+  <p>
+    Internal party democracy means that political parties should
+    operate through fair, transparent and participatory procedures.
+    Members should have meaningful opportunities to participate in
+    party decisions and leadership processes.
+  </p>
+
+  <h3>Constitutional regulation of political parties in Zambia</h3>
+  <p>
+    Article 60 of the Constitution addresses political parties. It
+    establishes constitutional principles governing political parties,
+    including their organisation and conduct.
+  </p>
+
+  <p>
+    Article 60(2) sets out duties of political parties, including
+    promoting democracy and good governance, respecting human rights,
+    promoting national unity and observing constitutional obligations.
+  </p>
+
+  <p>
+    Article 60(4) requires legislation to provide a framework for
+    political-party financing and accountability, including matters
+    relating to a political parties fund and financial reporting.
+  </p>
+
+  <div class="warning">
+    <strong>Important case-law update:</strong> In April 2026, the
+    Constitutional Court considered the prolonged failure to enact
+    legislation required by Article 60(4). The Court declared that
+    failure unconstitutional and ordered legislative measures within
+    twelve months. It did not, however, declare the Societies Act
+    completely invalid. The full decision is discussed below.
+  </div>
+</section>
+
+<section class="lesson-card" id="supremacy">
+  <div class="section-number">Section 7</div>
+  <h2>Constitutional Supremacy</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    Constitutional supremacy means that the Constitution is the highest
+    law of the State. All other laws and exercises of public authority
+    must comply with it.
+  </p>
+
+  <div class="definition">
+    <strong>Definition:</strong> Constitutional supremacy is the
+    principle that the Constitution is the highest legal authority
+    in the State and that any law, conduct or governmental action
+    inconsistent with it is invalid or unlawful to the extent
+    provided by the Constitution.
+  </div>
+
+  <h3>Article 1 of the Constitution of Zambia</h3>
+  <p>
+    Article 1 establishes the supremacy of the Constitution. It provides
+    that the Constitution is the supreme law of Zambia and that written
+    law, customary law or customary practice inconsistent with it is
+    void to the extent of the inconsistency.
+  </p>
+
+  <p>
+    Article 1 also provides that an act or omission that contravenes
+    the Constitution is illegal and that the Constitution binds all
+    persons in Zambia, State organs and State institutions.
+  </p>
+
+  <h3>Consequences of constitutional supremacy</h3>
+
+  <h4>1. All laws must comply with the Constitution</h4>
+  <p>
+    Acts of Parliament, statutory instruments and other applicable
+    legal rules must be consistent with the Constitution.
+  </p>
+
+  <h4>2. Public institutions are constitutionally limited</h4>
+  <p>
+    Parliament, the Executive, the Judiciary and other public bodies
+    must exercise their authority within constitutional boundaries.
+  </p>
+
+  <h4>3. Unconstitutional laws may be invalidated</h4>
+  <p>
+    Where a law is inconsistent with the Constitution, a competent
+    court may declare it unconstitutional and void to the extent
+    of the inconsistency.
+  </p>
+
+  <h4>4. Government conduct is subject to constitutional control</h4>
+  <p>
+    Public officials cannot lawfully exercise authority in a manner
+    that contradicts constitutional requirements.
+  </p>
+
+  <h4>5. The Constitution protects citizens against arbitrary power</h4>
+  <p>
+    Constitutional supremacy provides a legal basis for challenging
+    unlawful exercises of public authority and seeking appropriate
+    constitutional remedies.
+  </p>
+
+  <h3>Constitutional supremacy and ordinary legislation</h3>
+  <p>
+    Parliament has authority to enact legislation, but that authority
+    is exercised under the Constitution. Parliament cannot use an
+    ordinary Act of Parliament to override a constitutional provision.
+  </p>
+
+  <p>
+    If a conflict arises between an ordinary law and the Constitution,
+    the Constitution prevails.
+  </p>
+
+  <h3>Constitutional amendment</h3>
+  <p>
+    Constitutional supremacy does not mean that the Constitution
+    can never be amended. The Constitution itself provides procedures
+    for amendment.
+  </p>
+
+  <p>
+    Any amendment must follow the applicable constitutional requirements.
+    An ordinary legislative process cannot be used to bypass the
+    special procedure prescribed for constitutional amendment.
+  </p>
+</section>
+
+<section class="lesson-card" id="constitutionalism">
+  <div class="section-number">Section 8</div>
+  <h2>Constitutionalism</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    Constitutionalism is the principle that governmental power must
+    be limited and exercised according to the Constitution. It requires
+    public institutions to respect constitutional rules, rights and
+    procedures.
+  </p>
+
+  <div class="definition">
+    <strong>Definition:</strong> Constitutionalism is a system of
+    government in which public authority is legally limited and
+    exercised in accordance with constitutional principles,
+    procedures and protections.
+  </div>
+
+  <h3>Characteristics of constitutionalism</h3>
+
+  <h4>1. Limited government</h4>
+  <p>
+    Government officials must exercise only the powers granted to
+    them by the Constitution and the law.
+  </p>
+
+  <h4>2. Rule of law</h4>
+  <p>
+    Public power must be exercised according to established legal
+    rules rather than personal discretion or arbitrary authority.
+  </p>
+
+  <h4>3. Protection of fundamental rights</h4>
+  <p>
+    A constitutional government recognises and protects fundamental
+    rights and freedoms.
+  </p>
+
+  <h4>4. Separation of powers</h4>
+  <p>
+    Governmental functions are distributed among institutions to
+    prevent excessive concentration of authority.
+  </p>
+
+  <h4>5. Judicial independence</h4>
+  <p>
+    Courts must be able to determine legal and constitutional disputes
+    without improper interference.
+  </p>
+
+  <h4>6. Accountability</h4>
+  <p>
+    Public officials and institutions must answer for the exercise
+    of their authority.
+  </p>
+
+  <h4>7. Constitutional supremacy</h4>
+  <p>
+    The Constitution remains the highest legal authority and binds
+    all public institutions.
+  </p>
+
+  <h3>Difference between constitutionalism and constitutional supremacy</h3>
+
+  <p>
+    Constitutional supremacy concerns the legal position of the
+    Constitution as the highest law. Constitutionalism is broader
+    because it concerns the practical limitation and responsible
+    exercise of governmental power.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Constitutional supremacy</th>
+          <th>Constitutionalism</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Constitution is the highest law.</td>
+          <td>Government must operate within constitutional limits.</td>
+        </tr>
+        <tr>
+          <td>Inconsistent laws are invalid to the extent of inconsistency.</td>
+          <td>Public authority must be limited and accountable.</td>
+        </tr>
+        <tr>
+          <td>Focuses on the legal authority of the Constitution.</td>
+          <td>Focuses on how constitutional government operates in practice.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="lesson-card" id="relationship">
+  <div class="section-number">Section 9</div>
+  <h2>Relationship between Democracy and Constitutional Supremacy</h2>
+
+  <p>
+    Democracy and constitutional supremacy are closely connected.
+    Democracy gives citizens the right to participate in government,
+    while constitutional supremacy ensures that public power is
+    exercised within legal limits.
+  </p>
+
+  <h3>1. Democracy provides political legitimacy</h3>
+  <p>
+    Democratic elections allow citizens to choose representatives
+    and determine who should exercise political authority.
+  </p>
+
+  <h3>2. Constitutional supremacy limits majority power</h3>
+  <p>
+    A majority cannot lawfully use its political strength to abolish
+    constitutional protections or violate the rights of others.
+  </p>
+
+  <h3>3. Constitutional rights support democracy</h3>
+  <p>
+    Freedom of expression, association and assembly allow citizens
+    to exchange political views, organise and participate in public
+    affairs.
+  </p>
+
+  <h3>4. Courts protect constitutional boundaries</h3>
+  <p>
+    Courts may determine whether legislation or public conduct
+    violates the Constitution. This protects the constitutional
+    framework within which democratic government operates.
+  </p>
+
+  <h3>5. Democratic institutions must remain accountable</h3>
+  <p>
+    Elected representatives and public officials must exercise
+    their authority in accordance with constitutional duties.
+    Elections alone do not excuse unconstitutional conduct.
+  </p>
+
+  <div class="definition">
+    Democracy without constitutional limits may allow majority
+    domination. Constitutional rules without meaningful democratic
+    participation may produce government that lacks genuine public
+    accountability. A constitutional democracy requires both.
+  </div>
+</section>
+
+<section class="lesson-card" id="zambia">
+  <div class="section-number">Section 10</div>
+  <h2>Democracy and Constitutional Supremacy under the Constitution of Zambia</h2>
+
+  <p>
+    The Constitution of Zambia establishes a multi-party democratic
+    State and provides legal protections for political participation,
+    elections and constitutional government.
+  </p>
+
+  <h3>Important constitutional provisions</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Provision</th>
+          <th>Subject</th>
+          <th>Importance</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preamble</td>
+          <td>Democratic commitments</td>
+          <td>Commits Zambia to democracy, good governance and a multi-party democratic State.</td>
+        </tr>
+        <tr>
+          <td>Article 1</td>
+          <td>Constitutional supremacy</td>
+          <td>Establishes the Constitution as the highest law and binds State institutions.</td>
+        </tr>
+        <tr>
+          <td>Article 2</td>
+          <td>Defence of the Constitution</td>
+          <td>Recognises the right and duty to defend the Constitution.</td>
+        </tr>
+        <tr>
+          <td>Article 8</td>
+          <td>National values and principles</td>
+          <td>Recognises democracy, constitutionalism, equality and good governance.</td>
+        </tr>
+        <tr>
+          <td>Article 9</td>
+          <td>Application of national values</td>
+          <td>Applies national values to constitutional interpretation, legislation and State policy.</td>
+        </tr>
+        <tr>
+          <td>Article 45</td>
+          <td>Electoral principles</td>
+          <td>Provides principles including political rights, universal adult suffrage, fair representation and free and fair elections.</td>
+        </tr>
+        <tr>
+          <td>Article 46</td>
+          <td>Franchise</td>
+          <td>Provides for the right of eligible adult citizens to register and vote by secret ballot.</td>
+        </tr>
+        <tr>
+          <td>Article 47</td>
+          <td>Electoral systems</td>
+          <td>Provides for the electoral systems used for presidential, parliamentary and local elections.</td>
+        </tr>
+        <tr>
+          <td>Article 60</td>
+          <td>Political parties</td>
+          <td>Provides constitutional principles and duties relating to political parties.</td>
+        </tr>
+        <tr>
+          <td>Article 128</td>
+          <td>Constitutional Court jurisdiction</td>
+          <td>Provides for the Court's constitutional jurisdiction and petitions for redress.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>The Preamble</h3>
+  <p>
+    The Preamble expresses the constitutional commitment of the people
+    of Zambia to democracy and good governance. It also recognises
+    the multi-party and democratic character of the Republic.
+  </p>
+
+  <h3>Article 1: Supremacy of the Constitution</h3>
+  <p>
+    Article 1 is the foundation of constitutional supremacy. It makes
+    the Constitution binding on all persons, State organs and State
+    institutions.
+  </p>
+
+  <h3>Articles 8 and 9: National values and principles</h3>
+  <p>
+    Article 8 identifies democracy and constitutionalism as national
+    values. It also recognises human dignity, equality, good governance
+    and integrity.
+  </p>
+
+  <p>
+    Article 9 requires these national values and principles to be
+    considered in constitutional interpretation, the enactment and
+    interpretation of laws, and the development and implementation
+    of State policy.
+  </p>
+
+  <h3>Article 45: Principles of electoral systems and process</h3>
+  <p>
+    Article 45 requires electoral systems to protect political rights,
+    universal adult suffrage based on equality of the vote, fair
+    representation and gender equity.
+  </p>
+
+  <p>
+    It also requires elections to be free and fair and free from
+    violence, intimidation and corruption. The electoral process
+    must promote independence, accountability, efficiency and
+    transparency.
+  </p>
+
+  <h3>Article 46: The right to vote</h3>
+  <p>
+    Article 46 provides that a citizen who has attained eighteen
+    years is entitled to be registered as a voter and to vote in
+    an election by secret ballot.
+  </p>
+
+  <h3>Article 47: Electoral systems</h3>
+  <p>
+    Article 47 must be read together with the Constitution of Zambia
+    (Amendment) Act No. 13 of 2025.
+  </p>
+
+  <p>
+    Under the amended Article 47(2), elections to the National Assembly
+    use a mixed-member proportional representation system. This
+    combines first-past-the-post elections for constituency-based
+    Members of Parliament with proportional representation seats
+    for women, youths and persons with disabilities, as prescribed.
+  </p>
+
+  <p>
+    Article 47(3) similarly provides a mixed-member proportional
+    representation arrangement for local council elections, combining
+    first-past-the-post elections with proportional representation
+    seats for specified groups.
+  </p>
+
+  <p>
+    The amended Article 47(4) provides for the distribution of the
+    proportional representation seats by the Electoral Commission
+    to political parties in proportion to the total valid votes
+    received by a presidential candidate, as prescribed.
+  </p>
+
+  <h3>Article 60: Political parties</h3>
+  <p>
+    Article 60 recognises the constitutional importance of political
+    parties and provides duties relating to democratic governance,
+    participation and accountability.
+  </p>
+
+  <p>
+    Article 60(4) requires legislation dealing with political-party
+    financing and accountability. The Constitutional Court's decision
+    in <em>Legal Resources Foundation Limited v Attorney-General</em>
+    [2026] ZMCC 9 is an important authority on this obligation.
+  </p>
+
+  <h3>Article 128: Constitutional Court</h3>
+  <p>
+    Article 128 gives the Constitutional Court jurisdiction over
+    specified constitutional matters, including questions concerning
+    constitutional interpretation and alleged violations or
+    contraventions of the Constitution.
+  </p>
+
+  <div class="warning">
+    <strong>Important legal update:</strong> The Constitution of
+    Zambia (Amendment) Act No. 13 of 2025 amended Article 47 and
+    other electoral provisions. The electoral-system explanation
+    above reflects that amendment. Do not rely on older descriptions
+    of Article 47 without checking the current law.
+  </div>
+
+  <p>
+    <strong>Primary constitutional text:</strong>
+    <a href="https://zambialii.org/akn/zm/act/1991/1/eng@2025-12-18"
+       target="_blank" rel="noopener">
+      Constitution of Zambia — consolidated text on ZambiaLII
+    </a>.
+  </p>
+
+  <p>
+    <strong>2025 Amendment:</strong>
+    <a href="https://constitution.gov.zm/files/Acts_No_13_of_2025_Constitution_of_Zambia.pdf"
+       target="_blank" rel="noopener">
+      Constitution of Zambia (Amendment) Act No. 13 of 2025 — official PDF
+    </a>.
+  </p>
+</section>
+
+<section class="lesson-card" id="cases">
+  <div class="section-number">Section 11</div>
+  <h2>Important Zambian Case Law</h2>
+
+  <p>
+    The following cases demonstrate how Zambian courts have applied
+    democratic principles, protected political rights and enforced
+    constitutional supremacy. Each case should be studied through
+    its facts, issues, decision, reasoning, legal principle and
+    relevance.
+  </p>
+
+  <div class="case-card">
+    <div class="case-citation">CASE 1 — DEMOCRACY AND PRESIDENTIAL ELECTIONS</div>
+    <h3>Lewanika and Others v Chiluba (Constitutional Jurisdiction) [1998] ZMSC 11</h3>
+
+    <p><strong>Court:</strong> Supreme Court of Zambia.</p>
+    <p><strong>Judgment date:</strong> 9 November 1998.</p>
+    <p><strong>Judgment reference:</strong> Supreme Court Judgment No. 14 of 1998.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        Five petitioners challenged the election of Frederick Chiluba
+        as President following the presidential election held in
+        November 1996. They argued that he did not satisfy the
+        constitutional citizenship and parentage qualifications
+        for election as President. They also challenged the
+        electoral process, alleging irregularities, bribery,
+        corruption and that the election was not free and fair.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issues</strong>
+        Whether the respondent satisfied the constitutional
+        qualifications for election as President; whether the
+        electoral irregularities proved that the election was
+        rigged or not free and fair; and whether the evidence
+        justified nullifying the presidential election.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Supreme Court dismissed the petition. It found that
+        Chiluba was qualified to contest the election. Although
+        the Court identified flaws and irregularities in the
+        electoral process, it was not satisfied that the defects
+        proved had prevented the majority of voters from freely
+        choosing their preferred candidate or seriously affected
+        the election result.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court examined the evidence relating to voter
+        registration, voter cards, polling arrangements and
+        announced results. It accepted that some administrative
+        weaknesses and irregularities had occurred. However,
+        the Court distinguished between defects that weakened
+        confidence in the electoral process and evidence
+        sufficient to establish that the election result no
+        longer represented the free choice of the electorate.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      Elections are the lawful and constitutional means through
+      which political power is acquired peacefully. Genuine
+      elections depend on the free choice of voters and on
+      electoral arrangements that allow eligible citizens to
+      participate without improper interference.
+    </p>
+
+    <h4>Relevance to democracy</h4>
+    <p>
+      This case is important because it explains the constitutional
+      significance of elections in a democratic society. It
+      recognises that elections derive their legitimacy from
+      the free choice of the people and that electoral defects
+      must be taken seriously.
+    </p>
+
+    <p>
+      It also demonstrates that an election petition must be
+      supported by sufficient evidence. The existence of
+      irregularities does not automatically mean that an
+      election must be nullified.
+    </p>
+
+    <div class="info">
+      <strong>Important qualification:</strong> The Court did
+      not declare the 1996 election perfect. It identified
+      electoral weaknesses and called for improvements, but
+      concluded that the proven defects did not justify
+      nullifying the presidential election.
+    </div>
+
+    <a href="https://media.zambialii.org/media/judgment/31750/attachments/lewanika-others-v-frederick-jacob-titus-chiluba-constitutional-jurisdiction-1998-zmsc-11-9-november-1998.pdf"
+       target="_blank" rel="noopener">
+      Read the full Lewanika judgment (PDF) →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMSC/1998/11/"
+       target="_blank" rel="noopener">
+      View the judgment listing on ZambiaLII →
+    </a>
+  </div>
+
+  <div class="case-card">
+    <div class="case-citation">CASE 2 — THE RIGHT TO VOTE</div>
+    <h3>Malembeka v Attorney-General and Electoral Commission of Zambia, Selected Judgment No. 34 of 2017</h3>
+
+    <p><strong>Court:</strong> Constitutional Court of Zambia.</p>
+    <p><strong>Judgment date:</strong> 14 August 2017.</p>
+    <p><strong>Judge:</strong> Sitali, JC, delivered the judgment.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        Godfrey Malembeka, acting as Executive Director of
+        Prisons Care and Counselling Association, brought a
+        constitutional petition concerning the right of persons
+        in lawful custody who were awaiting trial to vote.
+        The Electoral Process Act contained provisions that
+        excluded certain persons in lawful custody from voter
+        registration and voting.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issue</strong>
+        Whether sections 9(1)(e) and 47 of the Electoral Process
+        Act No. 35 of 2016, which prevented persons in lawful
+        custody from registering and voting, were inconsistent
+        with Article 46 of the Constitution.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Constitutional Court declared sections 9(1)(e)
+        and 47 of the Electoral Process Act unconstitutional
+        because they contravened Article 46. The impugned
+        provisions were declared void and ordered to be
+        expunged from the statute book.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court considered the constitutional guarantee
+        that a citizen who has attained eighteen years is
+        entitled to register as a voter and vote by secret
+        ballot. The statutory exclusion of persons in lawful
+        custody awaiting trial was inconsistent with that
+        constitutional guarantee. Their detention while
+        awaiting trial did not, by itself, remove the
+        constitutional right to vote.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      The constitutional right to vote must be respected.
+      Ordinary legislation cannot create an exclusion that
+      contradicts the constitutional guarantee of the
+      franchise.
+    </p>
+
+    <h4>Relevance to democracy</h4>
+    <p>
+      The decision demonstrates that democracy requires
+      meaningful political participation and that eligible
+      citizens should not be arbitrarily excluded from
+      the electoral process.
+    </p>
+
+    <p>
+      It also illustrates constitutional supremacy. Where
+      an ordinary Act of Parliament conflicts with the
+      Constitution, the Constitution prevails and the
+      inconsistent statutory provision may be declared void.
+    </p>
+
+    <div class="info">
+      <strong>Important qualification:</strong> The case
+      concerned persons in lawful custody awaiting trial.
+      It should not be inaccurately described as a general
+      ruling that every person serving a sentence in prison
+      has exactly the same legal position. The distinction
+      between pre-trial detention and imprisonment following
+      conviction must be maintained.
+    </div>
+
+    <a href="https://judiciaryzambia.com/selected-judgment-no-34-of-2017-godfrey-malembeka-vs-the-attorney-general-and-the-electoral-commission-of-zambia-aug-2017-justice-a-m-stali/"
+       target="_blank" rel="noopener">
+      Read the judgment through the Judiciary of Zambia →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMCC/2017/8/"
+       target="_blank" rel="noopener">
+      View the 2017 Constitutional Court judgment listing on ZambiaLII →
+    </a>
+  </div>
+
+  <div class="case-card">
+    <div class="case-citation">CASE 3 — CONSTITUTIONAL SUPREMACY</div>
+    <h3>Mulubisha v Attorney-General (13 of 2018) [2019] ZMCC 17</h3>
+
+    <p><strong>Court:</strong> Constitutional Court of Zambia.</p>
+    <p><strong>Judgment date:</strong> 27 November 2019.</p>
+    <p><strong>Judges:</strong> Mulembe, Mulonda and Munalula, JJCC.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        Webby Mulubisha, a traditional leader of the Nkoya
+        people in Kaoma District, petitioned the Constitutional
+        Court. He challenged sections 3, 4, 5, 6 and 7 of
+        the Chiefs Act, arguing that they were inconsistent
+        with Article 165 of the Constitution. The challenged
+        provisions gave the President powers relating to
+        recognition, withdrawal of recognition, inquiries
+        and appointment of deputy chiefs.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issue</strong>
+        Whether the challenged provisions of the Chiefs Act
+        were inconsistent with Article 165, which protects
+        chieftaincy and traditional institutions and restricts
+        Parliament from giving a person or authority the
+        power to recognise or withdraw recognition of a chief.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Constitutional Court declared sections 3, 4,
+        5, 6 and 7 of the Chiefs Act inconsistent with
+        Article 165 of the Constitution. The provisions
+        were declared unconstitutional and void, and the
+        Court ordered that they be expunged from the
+        statute book.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court examined Article 165 and the powers
+        conferred on the President by the Chiefs Act.
+        It found that the Constitution had changed the
+        legal position concerning recognition of chiefs.
+        The President could no longer exercise powers
+        that the Constitution prohibited Parliament from
+        conferring on a person or authority. The Court
+        therefore found the impugned statutory provisions
+        inconsistent with the Constitution.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      The Constitution is the supreme law of Zambia.
+      Any written law, customary law or customary practice
+      inconsistent with the Constitution is void to the
+      extent of the inconsistency. An ordinary statute
+      cannot override a constitutional provision.
+    </p>
+
+    <h4>Relevance to constitutional supremacy</h4>
+    <p>
+      This case is a direct illustration of constitutional
+      supremacy in operation. The Court did not allow
+      the continued existence of statutory provisions
+      to defeat a constitutional protection introduced
+      by the Constitution.
+    </p>
+
+    <p>
+      It also demonstrates that constitutional supremacy
+      applies to the Executive and Parliament. Neither
+      may exercise authority contrary to the Constitution.
+    </p>
+
+    <div class="info">
+      <strong>Important qualification:</strong> The case
+      concerned the constitutional protection of
+      chieftaincy under Article 165. It should not be
+      presented as a general decision abolishing the
+      President's entire role in traditional affairs.
+      The Court specifically invalidated the challenged
+      statutory provisions because of their inconsistency
+      with Article 165.
+    </div>
+
+    <a href="https://media.zambialii.org/media/judgment/34126/source_file/mulubisha-v-attorney-general-2019-zmcc-17-27-november-2019.pdf"
+       target="_blank" rel="noopener">
+      Read the full Mulubisha judgment (PDF) →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMCC/2019/"
+       target="_blank" rel="noopener">
+      View the Constitutional Court judgment listings on ZambiaLII →
+    </a>
+  </div>
+
+  <div class="case-card">
+    <div class="case-citation">CASE 4 — DEMOCRATIC ACCOUNTABILITY AND POLITICAL PARTIES</div>
+    <h3>Legal Resources Foundation Limited v Attorney-General (2025/CCZ/0020) [2026] ZMCC 9</h3>
+
+    <p><strong>Court:</strong> Constitutional Court of Zambia.</p>
+    <p><strong>Judgment date:</strong> 2 April 2026.</p>
+    <p><strong>Judge:</strong> Mwandenga, JC, delivered the judgment.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        Legal Resources Foundation Limited brought a
+        public-interest constitutional petition concerning
+        the failure to enact legislation required by
+        Article 60(4) of the Constitution. The provision
+        requires legislation dealing with political-party
+        financing and accountability, including financial
+        reporting and a framework for the regulation of
+        political parties. The petitioner argued that
+        the prolonged failure to enact the required
+        legislation undermined constitutional democracy.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issue</strong>
+        Whether the failure to enact legislation under
+        Article 60(4) was an unconstitutional omission;
+        whether the continued regulation of political
+        parties under the Societies Act was unconstitutional;
+        and whether the Court could grant relief requiring
+        compliance with the Constitution.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Constitutional Court declared that the failure
+        to enact legislation required by Article 60(4)
+        was unconstitutional. It ordered appropriate
+        legislative measures to enact legislation and a
+        Code of Conduct giving effect to Article 60(4)
+        and Article 60(2)(g) within twelve months from
+        the judgment. However, it declined to declare
+        the Societies Act invalid and directed that it
+        continue to be read and applied consistently
+        with Article 60.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court considered the mandatory wording
+        of Article 60(4), the long period without the
+        required legislation and the constitutional
+        importance of regulating political parties.
+        It held that the constitutional obligation
+        could not be postponed indefinitely. The
+        Court also explained that constitutional
+        duties may be enforced through Article 128(3)
+        where a State institution fails to perform
+        a duty imposed by the Constitution.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      A constitutional duty cannot be ignored indefinitely.
+      Failure by the State to perform a mandatory
+      constitutional obligation may amount to an
+      unconstitutional omission that is capable of
+      being challenged before the Constitutional Court.
+    </p>
+
+    <h4>Relevance to democracy</h4>
+    <p>
+      Political parties are important institutions in
+      a multi-party democracy. Their regulation,
+      financing and accountability affect political
+      competition, internal democracy and public
+      confidence in the electoral system.
+    </p>
+
+    <p>
+      The decision demonstrates that democratic
+      constitutional principles are not merely
+      political aspirations. Where the Constitution
+      imposes a legal duty, that duty may be enforced
+      through the courts.
+    </p>
+
+    <div class="warning">
+      <strong>Important qualification:</strong> The Court
+      did not declare the Societies Act entirely
+      unconstitutional. It declined that particular
+      declaration and directed that the Act be read
+      and applied in conformity with Article 60.
+      The Court also declined to declare that the
+      absence of a Political Parties Act automatically
+      invalidated the 2026 General Elections.
+      The twelve-month compliance order ran from
+      2 April 2026.
+    </div>
+
+    <a href="https://sheriahub.com/cases/zm/caselaw/legal-resources-foundation-limited-v-the-attorney-general-2025-ccz-0020-2026-zmcc-9-2-april-2026-babbb1e8c04d5518"
+       target="_blank" rel="noopener">
+      Read the full Legal Resources Foundation judgment →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMCC/2026/4/"
+       target="_blank" rel="noopener">
+      View the April 2026 Constitutional Court judgment listing on ZambiaLII →
+    </a>
+  </div>
+
+  <h3>Comparative lessons from the four cases</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Case</th>
+          <th>Main principle</th>
+          <th>Area of study</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lewanika v Chiluba</td>
+          <td>Political power must be acquired through genuine elections reflecting the free choice of voters.</td>
+          <td>Democracy and elections</td>
+        </tr>
+        <tr>
+          <td>Malembeka v Attorney-General</td>
+          <td>Ordinary legislation cannot unlawfully exclude eligible citizens from the constitutional franchise.</td>
+          <td>Voting rights</td>
+        </tr>
+        <tr>
+          <td>Mulubisha v Attorney-General</td>
+          <td>Inconsistent legislation is void to the extent of its inconsistency with the Constitution.</td>
+          <td>Constitutional supremacy</td>
+        </tr>
+        <tr>
+          <td>Legal Resources Foundation v Attorney-General</td>
+          <td>Failure to perform a mandatory constitutional duty may be declared unconstitutional.</td>
+          <td>Democratic accountability</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="lesson-card" id="challenges">
+  <div class="section-number">Section 12</div>
+  <h2>Challenges to Democracy and Constitutional Supremacy</h2>
+
+  <h3>1. Electoral violence and intimidation</h3>
+  <p>
+    Violence and intimidation prevent citizens from making free
+    political choices. They discourage participation and weaken
+    confidence in elections.
+  </p>
+
+  <h3>2. Corruption and vote buying</h3>
+  <p>
+    Corruption can distort political competition and undermine
+    the ability of citizens to make independent electoral choices.
+  </p>
+
+  <h3>3. Political intolerance</h3>
+  <p>
+    Political intolerance occurs when individuals or groups refuse
+    to respect opposing political opinions. It may result in
+    harassment, threats and restrictions on peaceful political activity.
+  </p>
+
+  <h3>4. Weak accountability</h3>
+  <p>
+    Where public officials are not properly held accountable,
+    constitutional duties may be ignored and public resources
+    may be misused.
+  </p>
+
+  <h3>5. Restrictions on political freedoms</h3>
+  <p>
+    Unjustified restrictions on freedom of expression, association
+    and assembly weaken democratic participation.
+  </p>
+
+  <h3>6. Unequal political opportunities</h3>
+  <p>
+    Financial inequality, discrimination and unequal access to
+    political platforms may prevent some groups from participating
+    effectively in public affairs.
+  </p>
+
+  <h3>7. Failure to implement constitutional duties</h3>
+  <p>
+    A constitutional provision may be undermined where the State
+    fails to enact required legislation or establish the institutions
+    necessary to give effect to constitutional obligations.
+  </p>
+
+  <h3>8. Weak public legal awareness</h3>
+  <p>
+    Citizens who do not understand their constitutional rights
+    and duties may struggle to demand accountability or challenge
+    unlawful public action.
+  </p>
+
+  <h3>9. Disregard for constitutional limitations</h3>
+  <p>
+    Democracy is weakened when public institutions exercise
+    powers beyond their constitutional authority or ignore
+    constitutional procedures.
+  </p>
+
+  <h3>Possible solutions</h3>
+  <ul>
+    <li>Strengthen the independence and capacity of electoral institutions.</li>
+    <li>Promote civic education and public legal awareness.</li>
+    <li>Protect freedom of expression, assembly and association.</li>
+    <li>Promote transparent political-party financing and accountability.</li>
+    <li>Ensure timely resolution of electoral disputes.</li>
+    <li>Strengthen the independence of courts and other constitutional institutions.</li>
+    <li>Ensure that all public institutions comply with constitutional obligations.</li>
+    <li>Encourage political tolerance and peaceful democratic competition.</li>
+  </ul>
+</section>
+
+<section class="lesson-card" id="summary">
+  <div class="section-number">Section 13</div>
+  <h2>Module Summary</h2>
+
+  <p>
+    Democracy is a system of government in which political authority
+    is derived from the people. Citizens participate through elections,
+    political organisations, public debate and other lawful methods.
+  </p>
+
+  <p>
+    A democratic system requires more than periodic elections.
+    It also requires political equality, free and fair elections,
+    protection of fundamental rights, accountability, transparency,
+    political pluralism and peaceful changes of government.
+  </p>
+
+  <p>
+    Constitutional supremacy means that the Constitution is the
+    highest law of the State. In Zambia, Article 1 establishes
+    constitutional supremacy and requires all persons and State
+    institutions to comply with the Constitution.
+  </p>
+
+  <p>
+    Constitutionalism requires public authority to be limited
+    and exercised in accordance with constitutional rules.
+    It is supported by the rule of law, separation of powers,
+    judicial independence and protection of fundamental rights.
+  </p>
+
+  <p>
+    The decisions in <em>Lewanika v Chiluba</em>,
+    <em>Malembeka v Attorney-General</em>,
+    <em>Mulubisha v Attorney-General</em> and
+    <em>Legal Resources Foundation v Attorney-General</em>
+    demonstrate how Zambian courts have protected democratic
+    participation and enforced constitutional obligations.
+  </p>
+
+  <div class="definition">
+    <strong>Remember:</strong> Democracy gives the people a voice
+    in government. Constitutional supremacy ensures that the
+    government and all other institutions remain subject to
+    the Constitution.
+  </div>
+</section>
+
+<section class="lesson-card" id="revision">
+  <div class="section-number">Test Your Understanding</div>
+  <h2>Revision Questions</h2>
+
+  <p>
+    These questions are designed to prepare students for written
+    examinations and class discussions. Support your answers
+    with constitutional provisions and relevant case law.
+  </p>
+
+  <ol class="revision-list">
+    <li>Define democracy and explain its essential characteristics.</li>
+    <li>Discuss the principles of popular sovereignty and political equality.</li>
+    <li>Distinguish between direct, representative, participatory and deliberative democracy.</li>
+    <li>Explain the importance of free and fair elections in a democratic State.</li>
+    <li>Discuss the role of political parties in promoting democracy.</li>
+    <li>Explain the meaning and legal consequences of constitutional supremacy.</li>
+    <li>Discuss the relationship between constitutional supremacy and parliamentary authority.</li>
+    <li>Distinguish between constitutional supremacy and constitutionalism.</li>
+    <li>Explain the relationship between democracy, constitutionalism and the rule of law.</li>
+    <li>Discuss the importance of Articles 1, 8, 9, 45, 46, 47 and 60 of the Constitution of Zambia.</li>
+    <li>Analyse the decision in <em>Lewanika and Others v Chiluba</em> [1998] ZMSC 11 and explain its relevance to democracy.</li>
+    <li>Discuss the decision in <em>Malembeka v Attorney-General</em>, Selected Judgment No. 34 of 2017, with reference to the right to vote.</li>
+    <li>Explain how <em>Mulubisha v Attorney-General</em> [2019] ZMCC 17 demonstrates constitutional supremacy.</li>
+    <li>Discuss the constitutional duties considered in <em>Legal Resources Foundation Limited v Attorney-General</em> [2026] ZMCC 9.</li>
+    <li>Identify and discuss five challenges affecting democracy and constitutional supremacy in Zambia.</li>
+  </ol>
+</section>
+
+<section class="lesson-card" id="assessment">
+  <div class="section-number">Module Assessment</div>
+  <h2>Knowledge Assessment</h2>
+
+  <p>
+    Answer all eight multiple-choice questions. Select one answer
+    for each question and submit your responses to receive your
+    score and explanations.
+  </p>
+
+  <form id="quizForm">
+
+    <div class="quiz-question" data-answer="b">
+      <h4>Question 1. What is the basic meaning of democracy?</h4>
+      <label class="option"><input type="radio" name="q1" value="a"> Government by one individual without limitations</label>
+      <label class="option"><input type="radio" name="q1" value="b"> Government in which political authority is derived from the people</label>
+      <label class="option"><input type="radio" name="q1" value="c"> Government controlled entirely by the Judiciary</label>
+      <label class="option"><input type="radio" name="q1" value="d"> Government without elections or public participation</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="c">
+      <h4>Question 2. Which form of democracy allows citizens to make decisions directly?</h4>
+      <label class="option"><input type="radio" name="q2" value="a"> Representative democracy</label>
+      <label class="option"><input type="radio" name="q2" value="b"> Parliamentary democracy</label>
+      <label class="option"><input type="radio" name="q2" value="c"> Direct democracy</label>
+      <label class="option"><input type="radio" name="q2" value="d"> Administrative democracy</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="a">
+      <h4>Question 3. Which Article of the Zambian Constitution establishes constitutional supremacy?</h4>
+      <label class="option"><input type="radio" name="q3" value="a"> Article 1</label>
+      <label class="option"><input type="radio" name="q3" value="b"> Article 8</label>
+      <label class="option"><input type="radio" name="q3" value="c"> Article 45</label>
+      <label class="option"><input type="radio" name="q3" value="d"> Article 60</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="d">
+      <h4>Question 4. What is the legal effect of a law that is inconsistent with the Constitution?</h4>
+      <label class="option"><input type="radio" name="q4" value="a"> It automatically becomes superior to the Constitution</label>
+      <label class="option"><input type="radio" name="q4" value="b"> It can never be challenged</label>
+      <label class="option"><input type="radio" name="q4" value="c"> It remains valid because Parliament enacted it</label>
+      <label class="option"><input type="radio" name="q4" value="d"> It is void to the extent of the inconsistency</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="b">
+      <h4>Question 5. Which case concerned the right of persons in lawful custody awaiting trial to vote?</h4>
+      <label class="option"><input type="radio" name="q5" value="a"> Lewanika v Chiluba</label>
+      <label class="option"><input type="radio" name="q5" value="b"> Malembeka v Attorney-General</label>
+      <label class="option"><input type="radio" name="q5" value="c"> Mulubisha v Attorney-General</label>
+      <label class="option"><input type="radio" name="q5" value="d"> Kambwili v Attorney-General</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="c">
+      <h4>Question 6. What was the main constitutional issue in Mulubisha v Attorney-General?</h4>
+      <label class="option"><input type="radio" name="q6" value="a"> The right to stand for President</label>
+      <label class="option"><input type="radio" name="q6" value="b"> The validity of a presidential election</label>
+      <label class="option"><input type="radio" name="q6" value="c"> Whether provisions of the Chiefs Act were inconsistent with Article 165</label>
+      <label class="option"><input type="radio" name="q6" value="d"> The jurisdiction of the Subordinate Court</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="a">
+      <h4>Question 7. What did the Constitutional Court declare in Legal Resources Foundation v Attorney-General [2026] ZMCC 9?</h4>
+      <label class="option"><input type="radio" name="q7" value="a"> Failure to enact legislation required by Article 60(4) was unconstitutional</label>
+      <label class="option"><input type="radio" name="q7" value="b"> All political parties were unconstitutional</label>
+      <label class="option"><input type="radio" name="q7" value="c"> The Societies Act was entirely void</label>
+      <label class="option"><input type="radio" name="q7" value="d"> Elections must be suspended indefinitely</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="d">
+      <h4>Question 8. Which statement best describes constitutionalism?</h4>
+      <label class="option"><input type="radio" name="q8" value="a"> Government by unlimited majority rule</label>
+      <label class="option"><input type="radio" name="q8" value="b"> The removal of constitutional limitations</label>
+      <label class="option"><input type="radio" name="q8" value="c"> The complete absence of judicial oversight</label>
+      <label class="option"><input type="radio" name="q8" value="d"> Governmental power limited and exercised according to the Constitution</label>
+      <div class="feedback"></div>
+    </div>
+
+    <button type="button" class="btn gold" id="submitQuiz">Submit Assessment</button>
+    <button type="button" class="btn light" id="resetQuiz">Retake Assessment</button>
+  </form>
+
+  <div class="result-box" id="quizResult">
+    <h3>Assessment Result</h3>
+    <p id="scoreText"></p>
+    <p id="resultMessage"></p>
+  </div>
+
+  <div class="info">
+    <strong>Assessment guidance:</strong> A score of at least
+    6 out of 8 indicates a good understanding of the main
+    principles. Review the explanations for any questions
+    answered incorrectly.
+  </div>
+</section>
+
+<section class="lesson-card">
+  <div class="section-number">Completion</div>
+  <h2>Complete Module 6</h2>
+
+  <p>
+    You have reached the end of the Constitutional Law teaching
+    modules. Review the lecture notes, study the cases and attempt
+    the assessment before marking this module as completed.
+  </p>
+
+  <button class="btn gold" id="completeModule" type="button">
+    Mark Module 6 as Completed
+  </button>
+
+  <p id="completionMessage" class="small-note"></p>
+
+  <div class="module-nav">
+    <a class="btn light" href="constitutional-law-module-5.html">
+      ← Previous Module
+    </a>
+    <a class="btn" href="constitutional-law-assessment.html">
+      Final Course Assessment →
+    </a>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <strong>LAWBRIDGE ZAMBIA</strong>
+  <p>Learn the Law. Understand Justice.</p>
+  <p>Constitutional Law · First Year · Module 6</p>
+  <p class="small-note">
+    Educational resource. Consult current legislation and full judgments
+    when conducting legal research.
+  </p>
+</footer>
+
+<script>
+const COMPLETION_KEY = "lawbridge_constitutional_done";
+
+function getCompletedModules(){
+  try{
+    const saved = JSON.parse(
+      localStorage.getItem(COMPLETION_KEY) || "[]"
+    );
+    return Array.isArray(saved) ? saved.map(Number) : [];
+  }catch(error){
+    return [];
+  }
+}
+
+function updateProgress(){
+  const completed = getCompletedModules();
+  const count = completed.length;
+  const percentage = Math.min((count / 6) * 100,100);
+
+  document.getElementById("progressFill").style.width =
+    percentage + "%";
+
+  document.getElementById("progressText").textContent =
+    count + " of 6 modules completed";
+
+  const isComplete = completed.includes(6);
+
+  document.getElementById("completionMessage").textContent =
+    isComplete
+      ? "Module 6 is recorded as completed in your browser."
+      : "Module 6 has not yet been marked as completed.";
+
+  const button = document.getElementById("completeModule");
+
+  if(isComplete){
+    button.textContent = "Module 6 Completed";
+    button.disabled = true;
+  }
+}
+
+document.getElementById("completeModule").addEventListener(
+  "click",
+  function(){
+    const completed = getCompletedModules();
+
+    if(!completed.includes(6)){
+      completed.push(6);
+    }
+
+    completed.sort((a,b)=>a-b);
+
+    localStorage.setItem(
+      COMPLETION_KEY,
+      JSON.stringify(completed)
+    );
+
+    updateProgress();
+  }
+);
+
+const explanations = {
+  q1:
+    "Correct answer: B. Democracy is a system in which political authority is derived from the people, who participate directly or through representatives.",
+
+  q2:
+    "Correct answer: C. Direct democracy allows citizens to make decisions themselves, for example through a referendum.",
+
+  q3:
+    "Correct answer: A. Article 1 establishes the Constitution as the supreme law of the Republic of Zambia.",
+
+  q4:
+    "Correct answer: D. Article 1 provides that inconsistent written law, customary law and customary practice are void to the extent of the inconsistency.",
+
+  q5:
+    "Correct answer: B. Malembeka v Attorney-General concerned the exclusion of persons in lawful custody awaiting trial from voter registration and voting.",
+
+  q6:
+    "Correct answer: C. Mulubisha v Attorney-General concerned whether sections of the Chiefs Act were inconsistent with Article 165 of the Constitution.",
+
+  q7:
+    "Correct answer: A. The Court declared the failure to enact legislation required by Article 60(4) unconstitutional and ordered legislative measures within twelve months.",
+
+  q8:
+    "Correct answer: D. Constitutionalism requires governmental power to be limited and exercised according to the Constitution."
+};
+
+document.getElementById("submitQuiz").addEventListener(
+  "click",
+  function(){
+    const questions = document.querySelectorAll(".quiz-question");
+    let score = 0;
+    let answered = 0;
+
+    questions.forEach((question,index)=>{
+      const questionNumber = index + 1;
+
+      const selected = question.querySelector(
+        'input[name="q' + questionNumber + '"]:checked'
+      );
+
+      const correctAnswer = question.dataset.answer;
+      const feedback = question.querySelector(".feedback");
+
+      feedback.className = "feedback";
+
+      if(selected){
+        answered++;
+
+        if(selected.value === correctAnswer){
+          score++;
+          feedback.classList.add("correct");
+          feedback.textContent =
+            "Correct. " + explanations["q" + questionNumber];
+        }else{
+          feedback.classList.add("incorrect");
+          feedback.textContent =
+            "Incorrect. " + explanations["q" + questionNumber];
+        }
+      }else{
+        feedback.classList.add("incorrect");
+        feedback.textContent =
+          "Not answered. " + explanations["q" + questionNumber];
+      }
+    });
+
+    const result = document.getElementById("quizResult");
+    const percentage = Math.round(
+      (score / questions.length) * 100
+    );
+
+    document.getElementById("scoreText").textContent =
+      "Your score: " + score + " out of " +
+      questions.length + " (" + percentage + "%).";
+
+    let message = "";
+
+    if(score === 8){
+      message =
+        "Excellent work. You have demonstrated a strong understanding of this module.";
+    }else if(score >= 6){
+      message =
+        "Good work. Review the explanations and strengthen the areas where you made mistakes.";
+    }else{
+      message =
+        "Revise the lecture notes and case law before attempting the assessment again.";
+    }
+
+    document.getElementById("resultMessage").textContent =
+      message + " You answered " + answered +
+      " of 8 questions.";
+
+    result.style.display = "block";
+
+    result.scrollIntoView({
+      behavior:"smooth",
+      block:"center"
+    });
+  }
+);
+
+document.getElementById("resetQuiz").addEventListener(
+  "click",
+  function(){
+    document.getElementById("quizForm").reset();
+
+    document.querySelectorAll(".feedback").forEach(feedback=>{
+      feedback.className = "feedback";
+      feedback.textContent = "";
+    });
+
+    document.getElementById("quizResult").style.display = "none";
+  }
+);
+
+updateProgress();
+</script>
+
+</body>
+</html>

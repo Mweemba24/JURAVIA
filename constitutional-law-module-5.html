@@ -1,0 +1,1779 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Constitutional Law — Module 5 | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#1b2c4d;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#ffffff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --line:#e1e6ef;
+  --green:#16835d;
+  --red:#bd4545;
+  --blue:#245c9e;
+}
+
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+}
+a {color:#245c9e}
+header {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:24px 6%;
+}
+.topbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.brand {
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+.brand span {color:var(--gold)}
+.top-links {
+  display:flex;
+  gap:17px;
+  flex-wrap:wrap;
+}
+.top-links a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+.hero {
+  max-width:1100px;
+  margin:35px auto 15px;
+}
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.hero h1 {
+  font-size:clamp(28px,5vw,43px);
+  line-height:1.2;
+  margin:10px 0;
+}
+.hero p {
+  color:#dbe3f1;
+  max-width:760px;
+}
+.hero-meta {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+.meta {
+  border:1px solid #52617c;
+  border-radius:30px;
+  padding:6px 13px;
+  font-size:12px;
+}
+.progress-wrap {
+  margin-top:23px;
+  max-width:500px;
+}
+.progress-label {
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:#e1e8f4;
+}
+.progress-track {
+  height:8px;
+  background:#35435d;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:7px;
+}
+.progress-fill {
+  width:0%;
+  height:100%;
+  background:var(--gold);
+  transition:.3s;
+}
+.layout {
+  max-width:1250px;
+  margin:30px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:255px minmax(0,1fr);
+  gap:25px;
+  align-items:start;
+}
+.sidebar {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:18px;
+  position:sticky;
+  top:15px;
+  max-height:calc(100vh - 30px);
+  overflow-y:auto;
+}
+.sidebar h3 {
+  margin:0 0 12px;
+  font-size:14px;
+  color:var(--navy);
+}
+.sidebar a {
+  display:block;
+  padding:8px 10px;
+  margin:3px 0;
+  color:#526078;
+  font-size:13px;
+  text-decoration:none;
+  border-radius:7px;
+}
+.sidebar a:hover {
+  background:#f0f3f8;
+  color:var(--navy);
+}
+.sidebar .side-divider {
+  border-top:1px solid var(--line);
+  margin:12px 0;
+}
+.content {min-width:0}
+.lesson-card {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:27px;
+  margin-bottom:20px;
+  scroll-margin-top:18px;
+}
+.lesson-card h2 {
+  color:var(--navy);
+  font-size:23px;
+  line-height:1.3;
+  margin:0 0 15px;
+}
+.lesson-card h3 {
+  color:var(--navy2);
+  font-size:17px;
+  margin-top:23px;
+}
+.lesson-card h4 {
+  color:var(--navy2);
+  margin-bottom:5px;
+}
+.lesson-card p {margin:10px 0}
+.lesson-card li {margin:7px 0}
+.section-number {
+  color:#9a762f;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:7px;
+}
+.definition {
+  border-left:4px solid var(--gold);
+  background:#fbf8ef;
+  padding:15px 18px;
+  border-radius:0 8px 8px 0;
+  margin:17px 0;
+}
+.info {
+  border-left:4px solid #3975b7;
+  background:#eff5fc;
+  padding:14px 17px;
+  border-radius:0 8px 8px 0;
+  margin:16px 0;
+}
+.warning {
+  border-left:4px solid #c28c35;
+  background:#fff8e9;
+  padding:14px 17px;
+  border-radius:0 8px 8px 0;
+  margin:16px 0;
+}
+.case-card {
+  border:1px solid #dfe5ee;
+  border-radius:10px;
+  padding:19px;
+  margin:18px 0;
+  background:#fcfdff;
+}
+.case-card h3 {margin-top:0}
+.case-citation {
+  color:#9a762f;
+  font-size:13px;
+  font-weight:800;
+}
+.case-card a {
+  display:inline-block;
+  margin-top:9px;
+  font-weight:700;
+}
+.case-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:13px;
+}
+.case-detail {
+  background:#f3f5f9;
+  border-radius:8px;
+  padding:12px;
+  font-size:13px;
+}
+.case-detail strong {
+  display:block;
+  color:var(--navy);
+  margin-bottom:4px;
+}
+.table-wrap {overflow-x:auto;margin:16px 0}
+table {
+  border-collapse:collapse;
+  width:100%;
+  min-width:520px;
+  font-size:14px;
+}
+th,td {
+  border:1px solid var(--line);
+  padding:11px;
+  text-align:left;
+  vertical-align:top;
+}
+th {
+  background:var(--navy);
+  color:white;
+}
+tr:nth-child(even) td {background:#f7f9fc}
+.quiz-question {
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:17px;
+  margin:15px 0;
+}
+.quiz-question h4 {margin:0 0 12px}
+.option {
+  display:block;
+  padding:9px 11px;
+  margin:7px 0;
+  background:#f5f7fa;
+  border:1px solid #e6eaf0;
+  border-radius:7px;
+  cursor:pointer;
+}
+.option:hover {background:#edf2f8}
+.option input {margin-right:8px}
+.feedback {
+  display:none;
+  padding:12px;
+  margin-top:10px;
+  border-radius:7px;
+  font-size:13px;
+}
+.feedback.correct {
+  display:block;
+  background:#e9f7f0;
+  color:#176c4d;
+}
+.feedback.incorrect {
+  display:block;
+  background:#fff0f0;
+  color:#a33636;
+}
+.btn {
+  display:inline-block;
+  border:0;
+  background:var(--navy);
+  color:white;
+  padding:11px 18px;
+  border-radius:7px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+  margin:5px 5px 5px 0;
+}
+.btn:hover {background:#263b61}
+.btn.gold {
+  background:var(--gold);
+  color:#17233a;
+}
+.btn.light {
+  background:#e9edf4;
+  color:var(--navy);
+}
+.result-box {
+  display:none;
+  padding:18px;
+  margin-top:18px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#f6f8fb;
+}
+.result-box h3 {margin-top:0}
+.revision-list li {margin-bottom:12px}
+.module-nav {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:20px 0 35px;
+}
+footer {
+  text-align:center;
+  background:var(--navy);
+  color:#d8dfeb;
+  padding:27px 15px;
+  font-size:13px;
+}
+footer strong {color:var(--gold)}
+.small-note {
+  color:var(--muted);
+  font-size:13px;
+}
+@media(max-width:850px) {
+  .layout {grid-template-columns:1fr}
+  .sidebar {
+    position:relative;
+    top:auto;
+    max-height:none;
+  }
+  .sidebar nav {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:2px;
+  }
+}
+@media(max-width:550px) {
+  header {padding:20px 5%}
+  .layout {padding:0 12px;margin:17px auto}
+  .lesson-card {padding:19px}
+  .case-grid {grid-template-columns:1fr}
+  .hero {margin-top:25px}
+  .top-links {gap:10px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+    <nav class="top-links">
+      <a href="index.html">Home</a>
+      <a href="constitutional-law-home.html">Course Home</a>
+      <a href="https://zambialii.org/" target="_blank" rel="noopener">ZambiaLII</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">First Year · Constitutional Law</div>
+    <h1>Module 5: Separation of Powers</h1>
+    <p>
+      Understanding the division of governmental authority between the
+      Legislature, Executive and Judiciary, and the constitutional safeguards
+      that prevent the abuse of public power in Zambia.
+    </p>
+    <div class="hero-meta">
+      <span class="meta">Module 5 of 6</span>
+      <span class="meta">Lecture Notes</span>
+      <span class="meta">Zambian Case Law</span>
+      <span class="meta">Knowledge Assessment</span>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Course progress</span>
+        <span id="progressText">0 of 6 modules completed</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <nav>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#introduction">1. Introduction</a>
+    <a href="#meaning">2. Meaning and Definition</a>
+    <a href="#history">3. Historical Development</a>
+    <a href="#branches">4. Three Arms of Government</a>
+    <a href="#legislature">5. The Legislature</a>
+    <a href="#executive">6. The Executive</a>
+    <a href="#judiciary">7. The Judiciary</a>
+    <a href="#checks">8. Checks and Balances</a>
+    <a href="#zambia">9. Zambia's Framework</a>
+    <a href="#cases">10. Case Law</a>
+    <a href="#overlap">11. Overlap and Limitations</a>
+    <a href="#importance">12. Importance</a>
+    <a href="#challenges">13. Challenges</a>
+    <a href="#summary">14. Summary</a>
+    <a href="#revision">Revision Questions</a>
+    <a href="#assessment">Knowledge Assessment</a>
+  </nav>
+  <div class="side-divider"></div>
+  <h3>Other Modules</h3>
+  <a href="constitutional-law-module-4.html">← Module 4: Rule of Law</a>
+  <a href="constitutional-law-module-6.html">Module 6: Democracy and Constitutional Supremacy →</a>
+  <a href="constitutional-law-home.html">Return to Course Home</a>
+</aside>
+
+<main class="content">
+
+<section class="lesson-card" id="objectives">
+  <div class="section-number">Before You Begin</div>
+  <h2>Learning Objectives</h2>
+  <p>By the end of this module, a student should be able to:</p>
+  <ul>
+    <li>Explain the meaning and purpose of the doctrine of separation of powers.</li>
+    <li>Identify the three principal arms of government and explain their functions.</li>
+    <li>Discuss the historical development of the doctrine.</li>
+    <li>Distinguish separation of powers from checks and balances.</li>
+    <li>Explain how the doctrine operates under the Constitution of Zambia.</li>
+    <li>Discuss the constitutional limits placed on Parliament, the Executive and the Judiciary.</li>
+    <li>Analyse relevant Zambian judicial decisions dealing with constitutional boundaries between the arms of government.</li>
+    <li>Evaluate the importance and challenges of separation of powers in a constitutional democracy.</li>
+  </ul>
+</section>
+
+<section class="lesson-card" id="introduction">
+  <div class="section-number">Section 1</div>
+  <h2>Introduction to Separation of Powers</h2>
+
+  <p>
+    Government exercises authority on behalf of the people. This authority
+    includes making laws, implementing laws and resolving disputes. If all
+    these powers are placed in the hands of one person or institution, there
+    is a serious risk that public authority may be abused.
+  </p>
+
+  <p>
+    A government official or institution with unlimited power may make laws
+    for personal benefit, enforce those laws unfairly or decide disputes
+    without independence. Such a situation threatens individual rights,
+    accountability and democratic government.
+  </p>
+
+  <p>
+    The doctrine of separation of powers addresses this danger by distributing
+    the principal functions of government among three arms: the Legislature,
+    the Executive and the Judiciary.
+  </p>
+
+  <p>
+    Each arm has its own constitutional responsibilities. Although they
+    operate within the same system of government, none should unlawfully
+    take over the essential functions assigned to another.
+  </p>
+
+  <div class="definition">
+    <strong>Central idea:</strong> Governmental power should be distributed
+    among different institutions so that public authority is exercised
+    according to the Constitution and is not concentrated in one place.
+  </div>
+
+  <p>
+    Separation of powers is therefore an important safeguard against
+    dictatorship, arbitrary government and the misuse of public authority.
+    It also supports the rule of law by requiring every institution to
+    respect the legal limits of its powers.
+  </p>
+</section>
+
+<section class="lesson-card" id="meaning">
+  <div class="section-number">Section 2</div>
+  <h2>Meaning and Definition of Separation of Powers</h2>
+
+  <p>
+    Separation of powers is a constitutional principle under which the
+    functions of government are distributed among different institutions.
+    The three principal functions are legislation, administration and
+    adjudication.
+  </p>
+
+  <h3>Legislation</h3>
+  <p>
+    Legislation is the process of making, amending and repealing laws.
+    This function is principally performed by the Legislature.
+  </p>
+
+  <h3>Administration or execution</h3>
+  <p>
+    Administration involves implementing laws, formulating government
+    policies and managing the affairs of the State. This function is
+    principally performed by the Executive.
+  </p>
+
+  <h3>Adjudication</h3>
+  <p>
+    Adjudication means hearing disputes, interpreting and applying the law,
+    and determining the legal rights and obligations of parties. This
+    function is performed by the Judiciary.
+  </p>
+
+  <div class="definition">
+    <strong>Definition:</strong> Separation of powers is the doctrine
+    that the principal functions of government should be allocated to
+    separate constitutional institutions, with each institution exercising
+    its authority within the limits established by the Constitution.
+  </div>
+
+  <h3>Separation of powers does not mean complete isolation</h3>
+  <p>
+    The doctrine does not require the three arms to operate without any
+    relationship with one another. Modern constitutional systems recognise
+    that the arms must interact in certain ways.
+  </p>
+
+  <p>
+    For example, Parliament makes laws, the Executive implements them and
+    courts interpret and apply them. Their functions are distinct, but they
+    are connected in the administration of the State.
+  </p>
+
+  <p>
+    The important requirement is that cooperation must not become an
+    unlawful takeover of another institution's constitutional responsibilities.
+  </p>
+</section>
+
+<section class="lesson-card" id="history">
+  <div class="section-number">Section 3</div>
+  <h2>Historical Development of the Doctrine</h2>
+
+  <h3>Aristotle</h3>
+  <p>
+    The ancient Greek philosopher Aristotle discussed different functions
+    of government in his political writings. He identified deliberative,
+    magisterial and judicial functions as important parts of government.
+    His work contributed to the early development of thinking about the
+    distribution of public authority.
+  </p>
+
+  <h3>John Locke</h3>
+  <p>
+    John Locke, in his work <em>Two Treatises of Government</em>, discussed
+    the distribution of governmental authority. He distinguished between
+    legislative, executive and federative powers.
+  </p>
+
+  <p>
+    Locke believed that the power to make laws should not be concentrated
+    in the same hands responsible for executing them. This was important
+    because those who make laws may be tempted to create rules that benefit
+    themselves if they also have unrestricted power to enforce them.
+  </p>
+
+  <h3>Montesquieu</h3>
+  <p>
+    Baron de Montesquieu is one of the most influential writers associated
+    with the modern doctrine of separation of powers. In
+    <em>The Spirit of the Laws</em>, published in 1748, he explained the
+    importance of separating legislative, executive and judicial authority.
+  </p>
+
+  <p>
+    Montesquieu argued that liberty is threatened when the powers of making
+    laws, executing laws and judging disputes are concentrated in the same
+    person or institution.
+  </p>
+
+  <div class="info">
+    <strong>Academic point:</strong> Montesquieu is commonly associated with
+    the classical formulation of the doctrine. However, the modern doctrine
+    has developed beyond a strict division of functions and now includes
+    institutional accountability and checks and balances.
+  </div>
+
+  <h3>Modern constitutional development</h3>
+  <p>
+    Modern constitutions generally establish different institutions with
+    separate powers and responsibilities. They also provide mechanisms
+    through which those institutions can supervise or restrain unlawful
+    conduct by other institutions.
+  </p>
+</section>
+
+<section class="lesson-card" id="branches">
+  <div class="section-number">Section 4</div>
+  <h2>The Three Arms of Government</h2>
+
+  <p>
+    The doctrine identifies three principal arms of government. Each arm
+    performs a different function, although their responsibilities may
+    sometimes interact.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Arm</th>
+          <th>Principal function</th>
+          <th>Main responsibility</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Legislature</td>
+          <td>Making laws</td>
+          <td>Enacts legislation and oversees executive performance.</td>
+        </tr>
+        <tr>
+          <td>Executive</td>
+          <td>Implementing laws</td>
+          <td>Administers government and implements public policy.</td>
+        </tr>
+        <tr>
+          <td>Judiciary</td>
+          <td>Interpreting and applying law</td>
+          <td>Resolves disputes and determines legal questions independently.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    The three arms are established and regulated by the Constitution.
+    Their authority is not unlimited. Each must exercise its functions
+    consistently with the Constitution and other applicable laws.
+  </p>
+</section>
+
+<section class="lesson-card" id="legislature">
+  <div class="section-number">Section 5</div>
+  <h2>The Legislature</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    The Legislature is the arm of government principally responsible for
+    making laws. It represents the people through the constitutional
+    arrangements governing representation and parliamentary participation.
+  </p>
+
+  <h3>Functions of the Legislature</h3>
+
+  <h4>1. Making laws</h4>
+  <p>
+    The Legislature debates proposed laws, considers Bills and participates
+    in the legislative process. Once a Bill has completed the constitutionally
+    required process, it becomes law.
+  </p>
+
+  <h4>2. Representation</h4>
+  <p>
+    Members of Parliament represent their constituencies and participate
+    in national legislative debates. Through representation, public concerns
+    can be brought into the law-making process.
+  </p>
+
+  <h4>3. Oversight of the Executive</h4>
+  <p>
+    The Legislature examines the performance of the Executive. This includes
+    questioning government officials, scrutinising public expenditure and
+    considering reports presented to Parliament.
+  </p>
+
+  <h4>4. Approval of public expenditure</h4>
+  <p>
+    Parliament participates in the approval and scrutiny of public finances.
+    This is important because the Executive should not have unlimited
+    authority to collect and spend public resources without constitutional
+    and legal accountability.
+  </p>
+
+  <h4>5. Public debate</h4>
+  <p>
+    Parliament provides a forum for discussing matters of national importance,
+    including government policy, public administration and proposed legislation.
+  </p>
+
+  <h3>Limits of legislative authority</h3>
+  <p>
+    Parliament does not possess unlimited power. Its authority is derived
+    from and exercised under the Constitution. It must respect constitutional
+    rights, procedures and the jurisdiction of the courts.
+  </p>
+
+  <p>
+    Parliament may regulate its own internal procedures, but that does not
+    automatically mean that every action taken within Parliament is beyond
+    constitutional scrutiny.
+  </p>
+
+  <div class="info">
+    <strong>Zambian constitutional reference:</strong> Article 62 establishes
+    Parliament and vests legislative authority in it. Article 63 provides
+    for the functions of Parliament and the oversight responsibilities of
+    the National Assembly.
+  </div>
+</section>
+
+<section class="lesson-card" id="executive">
+  <div class="section-number">Section 6</div>
+  <h2>The Executive</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    The Executive is the arm of government responsible for administering
+    the State and implementing the law. It carries out government policies
+    and manages public institutions and services.
+  </p>
+
+  <p>
+    In Zambia, executive authority is constitutionally vested in the
+    President and is exercised in accordance with the Constitution.
+    Government ministries and public officers assist in carrying out
+    executive responsibilities.
+  </p>
+
+  <h3>Functions of the Executive</h3>
+
+  <h4>1. Implementing laws</h4>
+  <p>
+    After legislation is enacted, the Executive is responsible for
+    administering and implementing it through the appropriate government
+    institutions.
+  </p>
+
+  <h4>2. Formulating and implementing policy</h4>
+  <p>
+    The Executive develops public policies and directs government programmes
+    in areas such as education, health, infrastructure and economic development.
+  </p>
+
+  <h4>3. Maintaining public order</h4>
+  <p>
+    The Executive is responsible for maintaining public order through
+    constitutionally and legally established institutions, including the
+    relevant law enforcement agencies.
+  </p>
+
+  <h4>4. Managing public administration</h4>
+  <p>
+    Government ministries and departments manage public services and
+    administer government programmes.
+  </p>
+
+  <h4>5. Conducting external relations</h4>
+  <p>
+    The Executive participates in the conduct of foreign relations,
+    subject to the constitutional requirements governing international
+    agreements and treaties.
+  </p>
+
+  <h3>Limits of executive authority</h3>
+  <p>
+    Executive authority must be exercised according to the Constitution
+    and the law. The President and other executive officials cannot use
+    public power arbitrarily or assume powers that have not been legally
+    conferred upon them.
+  </p>
+
+  <p>
+    Executive decisions may be challenged before courts where there is a
+    proper legal basis for doing so. Parliament also exercises oversight
+    over executive performance.
+  </p>
+
+  <div class="info">
+    <strong>Zambian constitutional reference:</strong> Article 90 deals
+    with principles of executive authority, while Article 91 establishes
+    the Presidency and provides for the vesting and exercise of executive
+    authority.
+  </div>
+</section>
+
+<section class="lesson-card" id="judiciary">
+  <div class="section-number">Section 7</div>
+  <h2>The Judiciary</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    The Judiciary is the arm of government responsible for administering
+    justice through the courts. It determines disputes, interprets the law
+    and protects the Constitution through the exercise of judicial authority.
+  </p>
+
+  <h3>Functions of the Judiciary</h3>
+
+  <h4>1. Interpretation of the law</h4>
+  <p>
+    Courts interpret constitutional provisions, Acts of Parliament and
+    other legal rules when resolving disputes.
+  </p>
+
+  <h4>2. Resolving disputes</h4>
+  <p>
+    The Judiciary determines disputes between individuals, organisations
+    and public institutions, according to the jurisdiction of the relevant
+    court.
+  </p>
+
+  <h4>3. Protecting constitutional rights</h4>
+  <p>
+    Courts provide legal remedies where constitutional rights have been
+    violated, subject to the jurisdiction and procedures established by law.
+  </p>
+
+  <h4>4. Reviewing the exercise of public power</h4>
+  <p>
+    Courts may examine whether public institutions have acted within their
+    legal and constitutional powers. This is an important safeguard against
+    arbitrary government.
+  </p>
+
+  <h4>5. Upholding the Constitution</h4>
+  <p>
+    The Judiciary contributes to constitutional supremacy by ensuring
+    that legal and governmental actions are consistent with the Constitution.
+  </p>
+
+  <h3>Judicial independence</h3>
+  <p>
+    Judicial independence means that judges and judicial officers must
+    perform their judicial functions without improper interference,
+    control or direction from other persons or institutions.
+  </p>
+
+  <p>
+    Independence is important because courts must be able to decide cases
+    according to the law and evidence, even where a decision may be
+    unpopular or affect powerful public officials.
+  </p>
+
+  <p>
+    Judicial independence does not mean that judges are above the law.
+    They must comply with the Constitution, judicial procedures and
+    applicable legal standards.
+  </p>
+
+  <div class="info">
+    <strong>Zambian constitutional references:</strong> Article 118 sets
+    out principles of judicial authority. Article 119 addresses judicial
+    functions. Article 122 provides for the functional independence of
+    the Judiciary, while Article 123 addresses its financial independence.
+  </div>
+</section>
+
+<section class="lesson-card" id="checks">
+  <div class="section-number">Section 8</div>
+  <h2>Checks and Balances</h2>
+
+  <h3>Meaning</h3>
+  <p>
+    Checks and balances refer to constitutional mechanisms through which
+    each arm of government can supervise, restrain or hold another arm
+    accountable in the exercise of public power.
+  </p>
+
+  <p>
+    The purpose is to prevent any institution from exercising unlimited
+    authority. Each arm must respect the constitutional responsibilities
+    of the others.
+  </p>
+
+  <h3>Examples of checks and balances</h3>
+
+  <h4>1. Parliamentary oversight of the Executive</h4>
+  <p>
+    Parliament scrutinises executive performance, examines public
+    expenditure and exercises the oversight functions provided by
+    the Constitution.
+  </p>
+
+  <h4>2. Judicial review of executive action</h4>
+  <p>
+    Courts may determine whether an executive decision was made within
+    the limits of the law. Where an action is unlawful, the court may
+    grant an appropriate remedy.
+  </p>
+
+  <h4>3. Constitutional review of legislation</h4>
+  <p>
+    Where legislation is challenged on constitutional grounds, a
+    competent court may determine whether the legislation is consistent
+    with the Constitution.
+  </p>
+
+  <h4>4. Presidential assent and the legislative process</h4>
+  <p>
+    The Constitution provides for a legislative process involving the
+    National Assembly and presidential assent, subject to the applicable
+    constitutional provisions.
+  </p>
+
+  <h4>5. Constitutional procedures for public appointments</h4>
+  <p>
+    The Constitution provides procedures governing certain appointments
+    to public and constitutional offices. These procedures may involve
+    more than one institution.
+  </p>
+
+  <div class="definition">
+    <strong>Important distinction:</strong> Separation of powers distributes
+    governmental functions. Checks and balances provide safeguards against
+    misuse of those functions. The two principles work together to promote
+    constitutional government.
+  </div>
+
+  <h3>Relationship between the three arms</h3>
+  <p>
+    The Legislature makes laws, the Executive implements them and the
+    Judiciary interprets and applies them. At the same time, Parliament
+    oversees executive performance and courts may examine the legality
+    of actions taken by public institutions.
+  </p>
+
+  <p>
+    This interaction is not necessarily a violation of separation of
+    powers. It becomes constitutionally problematic when one institution
+    improperly takes over a function assigned to another or acts outside
+    its own powers.
+  </p>
+</section>
+
+<section class="lesson-card" id="zambia">
+  <div class="section-number">Section 9</div>
+  <h2>Separation of Powers under the Constitution of Zambia</h2>
+
+  <p>
+    Zambia's constitutional system recognises the Executive, Legislature
+    and Judiciary as the three principal State organs. The Constitution
+    assigns functions and responsibilities to each of them.
+  </p>
+
+  <p>
+    The doctrine must therefore be understood through the actual
+    constitutional provisions rather than through theory alone.
+  </p>
+
+  <h3>Important constitutional provisions</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Provision</th>
+          <th>Subject</th>
+          <th>Constitutional significance</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Article 1</td>
+          <td>Supremacy of the Constitution</td>
+          <td>All State organs and persons are bound by the Constitution.</td>
+        </tr>
+        <tr>
+          <td>Article 62</td>
+          <td>Parliament and legislative authority</td>
+          <td>Vests legislative authority in Parliament.</td>
+        </tr>
+        <tr>
+          <td>Article 63</td>
+          <td>Functions of Parliament</td>
+          <td>Provides for legislation and National Assembly oversight of executive functions.</td>
+        </tr>
+        <tr>
+          <td>Article 67</td>
+          <td>Statutory instruments</td>
+          <td>Allows delegated law-making subject to constitutional safeguards.</td>
+        </tr>
+        <tr>
+          <td>Article 77</td>
+          <td>National Assembly procedure</td>
+          <td>Provides for the National Assembly to regulate its own procedure.</td>
+        </tr>
+        <tr>
+          <td>Article 90</td>
+          <td>Executive authority</td>
+          <td>Sets out principles governing executive authority.</td>
+        </tr>
+        <tr>
+          <td>Article 91</td>
+          <td>Presidency</td>
+          <td>Provides for the vesting and exercise of executive authority.</td>
+        </tr>
+        <tr>
+          <td>Article 118</td>
+          <td>Judicial authority</td>
+          <td>Sets out principles guiding the exercise of judicial authority.</td>
+        </tr>
+        <tr>
+          <td>Article 119</td>
+          <td>Judicial functions</td>
+          <td>Provides for the functions of the Judiciary.</td>
+        </tr>
+        <tr>
+          <td>Article 122</td>
+          <td>Functional independence</td>
+          <td>Protects the Judiciary from improper control or direction.</td>
+        </tr>
+        <tr>
+          <td>Article 123</td>
+          <td>Financial independence</td>
+          <td>Provides for the Judiciary's financial independence.</td>
+        </tr>
+        <tr>
+          <td>Article 128</td>
+          <td>Constitutional Court</td>
+          <td>Provides for the Constitutional Court's jurisdiction.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Constitutional supremacy and the three arms</h3>
+  <p>
+    Article 1 is particularly important because it establishes the
+    supremacy of the Constitution. The Legislature, Executive and
+    Judiciary are all subject to constitutional limitations.
+  </p>
+
+  <p>
+    This means that Parliament cannot enact legislation contrary to the
+    Constitution, the Executive cannot exercise powers outside its legal
+    authority, and the Judiciary must exercise judicial authority
+    according to the Constitution and the law.
+  </p>
+
+  <h3>Parliamentary independence and constitutional limits</h3>
+  <p>
+    Article 77 provides that the National Assembly regulates its own
+    procedure and makes Standing Orders for the conduct of its business.
+    This protects Parliament's ability to manage its internal proceedings.
+  </p>
+
+  <p>
+    However, internal parliamentary authority must be exercised consistently
+    with the Constitution. The existence of parliamentary privileges does
+    not automatically place every constitutional question beyond the
+    jurisdiction of the courts.
+  </p>
+
+  <h3>Delegated legislation</h3>
+  <p>
+    Although Parliament has legislative authority, the Constitution allows
+    it to confer powers on persons or authorities to make statutory
+    instruments. Article 67 provides for this arrangement and includes
+    publication and constitutional challenge requirements.
+  </p>
+
+  <div class="warning">
+    <strong>Legal update:</strong> These references follow the Constitution
+    of Zambia consolidated as at 18 December 2025, incorporating the
+    Constitution of Zambia (Amendment) Act No. 13 of 2025. Always check
+    the applicable text when relying on a particular provision in legal
+    research or litigation.
+  </div>
+
+  <p>
+    <strong>Primary legislation:</strong>
+    <a href="https://zambialii.org/akn/zm/act/1991/1/eng@2025-12-18"
+       target="_blank" rel="noopener">
+      Constitution of Zambia Act, Chapter 1 — consolidated version of
+      18 December 2025
+    </a>.
+  </p>
+
+  <p>
+    <strong>Amending legislation:</strong>
+    <a href="https://constitution.gov.zm/act-13-2025"
+       target="_blank" rel="noopener">
+      Constitution of Zambia (Amendment) Act No. 13 of 2025
+    </a>.
+  </p>
+</section>
+
+<section class="lesson-card" id="cases">
+  <div class="section-number">Section 10</div>
+  <h2>Important Zambian Case Law</h2>
+
+  <p>
+    Judicial decisions are essential to understanding how separation
+    of powers operates in practice. Constitutional provisions establish
+    the powers of public institutions, while courts explain how those
+    provisions should be interpreted and applied.
+  </p>
+
+  <div class="case-card">
+    <div class="case-citation">PRIMARY ZAMBIAN AUTHORITY</div>
+    <h3>Kambwili v Attorney-General (9 of 2019) [2020] ZMCC 2</h3>
+    <p><strong>Court:</strong> Constitutional Court of Zambia.</p>
+    <p><strong>Date:</strong> 18 February 2020.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        The dispute arose after the Speaker of the National Assembly
+        ruled that the petitioner's parliamentary seat had become vacant
+        following issues concerning his membership of the political party
+        that sponsored him. The petitioner challenged the Speaker's
+        decision, raising constitutional questions about parliamentary
+        authority and the role of the courts.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issue</strong>
+        Whether the Speaker had exceeded the constitutional powers of
+        Parliament by undertaking the interpretation of the Constitution
+        and determining a matter that involved judicial functions.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Constitutional Court considered the Speaker's constitutional
+        role and held that the Speaker exceeded his powers when he
+        undertook constitutional interpretation to address the identified
+        gap in Article 72. However, the Court dismissed the petition and
+        did not grant the substantive relief sought.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court distinguished Parliament's authority to regulate its
+        internal proceedings from the judicial function of interpreting
+        the Constitution. It considered the constitutional mandates of
+        the Legislature and Judiciary and the limits of parliamentary
+        authority.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      The power to interpret the law and Constitution as a judicial
+      function belongs to the Judiciary. Parliament may regulate its
+      proceedings, but it cannot use that authority to take over a
+      constitutional function assigned to the courts.
+    </p>
+
+    <h4>Relevance to separation of powers</h4>
+    <p>
+      This is a direct Zambian authority on separation of powers. It
+      demonstrates that parliamentary authority is not unlimited and
+      that the courts may scrutinise an alleged constitutional
+      encroachment by the Legislature.
+    </p>
+
+    <div class="info">
+      <strong>Important qualification:</strong> The Court's finding
+      concerning the Speaker's exercise of power must be distinguished
+      from its final order dismissing the petition. A finding of
+      constitutional overreach does not mean that every remedy requested
+      by a litigant will automatically be granted.
+    </div>
+
+    <a href="https://media.zambialii.org/media/judgment/34112/source_file/kambwili-v-attorney-general-2020-zmcc-2-18-february-2020.pdf"
+       target="_blank" rel="noopener">
+      Read the full Kambwili judgment (PDF) →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMCC/2020/2/"
+       target="_blank" rel="noopener">
+      View the judgment listing on ZambiaLII →
+    </a>
+  </div>
+
+  <div class="case-card">
+    <div class="case-citation">ADDITIONAL ZAMBIAN CONSTITUTIONAL AUTHORITY</div>
+    <h3>Hichilema and Another v Attorney-General (33 of 2016) [2020] ZMCC 1</h3>
+    <p><strong>Court:</strong> Constitutional Court of Zambia.</p>
+    <p><strong>Date:</strong> 30 January 2020.</p>
+
+    <div class="case-grid">
+      <div class="case-detail">
+        <strong>Facts</strong>
+        The petitioners challenged the continued performance of
+        presidential functions by the incumbent President during the
+        period when a presidential election petition was pending in 2016.
+        They argued that the Speaker of the National Assembly should
+        have performed the relevant executive functions under Article
+        104(3) of the Constitution as it then stood.
+      </div>
+
+      <div class="case-detail">
+        <strong>Legal issue</strong>
+        Whether the circumstances of the presidential election petition
+        activated Article 104(3), requiring the Speaker to perform
+        specified executive functions instead of the incumbent President.
+      </div>
+
+      <div class="case-detail">
+        <strong>Decision</strong>
+        The Constitutional Court dismissed the petition. It held that
+        Article 104(3), as then applicable, was restricted to the
+        circumstances specified in Article 103(1) and Article 103(3)(b).
+        Those circumstances did not arise in the petition before it.
+      </div>
+
+      <div class="case-detail">
+        <strong>Reasoning</strong>
+        The Court interpreted the relevant constitutional provisions
+        together and considered the type of presidential election
+        petition that had actually been filed. It rejected an
+        interpretation that would extend Article 104(3) beyond its
+        specified constitutional circumstances.
+      </div>
+    </div>
+
+    <h4>Legal principle established</h4>
+    <p>
+      Constitutional powers and functions must be exercised according
+      to the conditions and limits prescribed by the Constitution.
+      A constitutional provision cannot be extended beyond its proper
+      scope merely because a different interpretation may appear desirable.
+    </p>
+
+    <h4>Relevance to separation of powers</h4>
+    <p>
+      The decision illustrates how the Constitution allocates executive
+      responsibilities and identifies the circumstances in which
+      another constitutional office holder may temporarily perform
+      specified executive functions.
+    </p>
+
+    <div class="warning">
+      <strong>Historical context:</strong> This case concerned the
+      Constitution as it applied to the 2016 presidential election
+      dispute. It should be used as an illustration of constitutional
+      interpretation and the allocation of executive functions, not
+      as proof that the same transitional circumstances necessarily
+      apply under every later constitutional amendment.
+    </div>
+
+    <a href="https://sheriahub.com/cases/zm/caselaw/hichilema-another-v-attorneygeneral-33-of-2016-2020-zmcc-1-30-january-2020.pdf"
+       target="_blank" rel="noopener">
+      Read the full Hichilema judgment (PDF) →
+    </a>
+    <br>
+    <a href="https://zambialii.org/judgments/ZMCC/2020/1/"
+       target="_blank" rel="noopener">
+      View the judgment listing on ZambiaLII →
+    </a>
+  </div>
+
+  <h3>What the cases teach us</h3>
+  <ul>
+    <li>Constitutional institutions must remain within their legally assigned powers.</li>
+    <li>Parliamentary autonomy is protected, but it is not unlimited.</li>
+    <li>Constitutional interpretation is a judicial function.</li>
+    <li>Executive authority must be exercised according to constitutional conditions.</li>
+    <li>Courts play an important role in maintaining constitutional boundaries.</li>
+  </ul>
+</section>
+
+<section class="lesson-card" id="overlap">
+  <div class="section-number">Section 11</div>
+  <h2>Separation of Powers, Overlap and Constitutional Limitations</h2>
+
+  <h3>Strict separation of powers</h3>
+  <p>
+    Strict separation refers to an arrangement in which the functions
+    and personnel of the three arms are kept as separate as possible.
+    The objective is to prevent one institution from controlling the
+    essential functions of another.
+  </p>
+
+  <h3>Partial separation of powers</h3>
+  <p>
+    In many modern constitutional systems, there is some overlap between
+    the arms of government. This is known as partial separation.
+  </p>
+
+  <p>
+    For example, the Executive may participate in the legislative
+    process by introducing Bills or assenting to legislation, where
+    the Constitution provides for such participation.
+  </p>
+
+  <h3>Fusion of powers</h3>
+  <p>
+    Fusion of powers occurs where certain governmental functions or
+    personnel overlap. It is often discussed in relation to parliamentary
+    systems in which members of the Executive may also be members of
+    Parliament.
+  </p>
+
+  <p>
+    Fusion does not automatically mean that separation of powers has
+    been abandoned. The central question is whether constitutional
+    responsibilities and safeguards are still respected.
+  </p>
+
+  <h3>Why overlap does not necessarily violate the doctrine</h3>
+  <p>
+    Government requires cooperation. The law-making process, public
+    administration and judicial supervision cannot operate in complete
+    isolation.
+  </p>
+
+  <p>
+    The doctrine is therefore concerned with preventing improper
+    interference and unconstitutional concentration of power, rather
+    than preventing every form of institutional interaction.
+  </p>
+
+  <h3>Constitutional limitations</h3>
+  <ul>
+    <li>The Legislature cannot assume the judicial function of deciding disputes.</li>
+    <li>The Executive cannot disregard judicial decisions merely because it disagrees with them.</li>
+    <li>The Judiciary must not take over the political responsibilities assigned to the elected branches.</li>
+    <li>All arms must act within their constitutional powers.</li>
+    <li>Each arm must respect the independence and lawful authority of the others.</li>
+  </ul>
+
+  <div class="definition">
+    The doctrine requires both institutional independence and
+    constitutional accountability. Independence without accountability
+    may encourage abuse, while accountability without independence
+    may permit improper interference.
+  </div>
+</section>
+
+<section class="lesson-card" id="importance">
+  <div class="section-number">Section 12</div>
+  <h2>Importance of Separation of Powers</h2>
+
+  <h3>1. Prevents abuse of power</h3>
+  <p>
+    The doctrine prevents excessive concentration of public authority
+    in one person or institution. Different institutions perform
+    different functions and operate within constitutional limits.
+  </p>
+
+  <h3>2. Protects fundamental rights</h3>
+  <p>
+    Independent courts and accountable public institutions help protect
+    individuals against arbitrary government action.
+  </p>
+
+  <h3>3. Promotes accountability</h3>
+  <p>
+    Each arm is subject to constitutional controls. Parliament oversees
+    executive performance, while courts may examine whether public
+    authorities have acted lawfully.
+  </p>
+
+  <h3>4. Promotes the rule of law</h3>
+  <p>
+    The doctrine ensures that public officials and institutions exercise
+    authority according to established legal rules rather than personal
+    interests or arbitrary decisions.
+  </p>
+
+  <h3>5. Strengthens democracy</h3>
+  <p>
+    The doctrine supports democratic government by distributing power
+    and ensuring that different constitutional institutions perform
+    their responsibilities.
+  </p>
+
+  <h3>6. Protects judicial independence</h3>
+  <p>
+    Courts must be free to determine disputes without improper influence
+    from political or administrative authorities.
+  </p>
+
+  <h3>7. Encourages responsible government</h3>
+  <p>
+    Public institutions are encouraged to exercise their powers carefully
+    because their actions may be scrutinised under the Constitution
+    and the law.
+  </p>
+</section>
+
+<section class="lesson-card" id="challenges">
+  <div class="section-number">Section 13</div>
+  <h2>Challenges to Separation of Powers</h2>
+
+  <h3>1. Executive dominance</h3>
+  <p>
+    Where the Executive exercises excessive influence over other
+    institutions, the independence and effectiveness of those
+    institutions may be weakened.
+  </p>
+
+  <h3>2. Political interference</h3>
+  <p>
+    Political pressure may affect the independence of public institutions,
+    particularly where decisions involve powerful political interests.
+  </p>
+
+  <h3>3. Weak institutional accountability</h3>
+  <p>
+    Where oversight institutions fail to perform their responsibilities,
+    public power may be exercised without adequate scrutiny.
+  </p>
+
+  <h3>4. Threats to judicial independence</h3>
+  <p>
+    Improper pressure, intimidation, inadequate resources and interference
+    in judicial functions can weaken the ability of courts to administer
+    justice independently.
+  </p>
+
+  <h3>5. Constitutional conflicts</h3>
+  <p>
+    Disagreements may arise when one arm believes that another has
+    exceeded its constitutional powers. Such disputes may require
+    judicial interpretation and resolution.
+  </p>
+
+  <h3>6. Lack of public awareness</h3>
+  <p>
+    Where citizens do not understand the functions of constitutional
+    institutions, it may be difficult for them to demand accountability
+    or recognise unlawful exercises of public power.
+  </p>
+
+  <h3>Possible solutions</h3>
+  <ul>
+    <li>Respect for constitutional provisions by all public institutions.</li>
+    <li>Protection of judicial independence.</li>
+    <li>Effective parliamentary oversight.</li>
+    <li>Transparent and accountable public administration.</li>
+    <li>Public legal education and civic awareness.</li>
+    <li>Respect for court decisions and lawful institutional boundaries.</li>
+  </ul>
+</section>
+
+<section class="lesson-card" id="summary">
+  <div class="section-number">Section 14</div>
+  <h2>Module Summary</h2>
+
+  <p>
+    Separation of powers is a fundamental principle of constitutional
+    government. It distributes the principal functions of the State
+    among the Legislature, Executive and Judiciary.
+  </p>
+
+  <p>
+    The Legislature principally makes laws, the Executive implements
+    laws and administers government, while the Judiciary interprets
+    and applies the law and resolves disputes.
+  </p>
+
+  <p>
+    The doctrine is supported by checks and balances, which prevent
+    excessive concentration and misuse of public authority. However,
+    separation of powers does not require complete isolation of the
+    three arms. Some institutional interaction is necessary for
+    effective government.
+  </p>
+
+  <p>
+    In Zambia, the Constitution establishes the powers and responsibilities
+    of the three arms and requires them to operate within constitutional
+    limits. Articles 62, 63, 90, 91, 118, 119 and 122 are particularly
+    relevant to understanding the doctrine.
+  </p>
+
+  <p>
+    The decision in <em>Kambwili v Attorney-General</em> demonstrates
+    that parliamentary authority is subject to constitutional limitations
+    and that the Judiciary has an important role in protecting the
+    constitutional boundaries between the arms of government.
+  </p>
+
+  <div class="definition">
+    <strong>Remember:</strong> No arm of government is above the
+    Constitution. The Legislature, Executive and Judiciary must each
+    exercise their powers within the limits established by law.
+  </div>
+</section>
+
+<section class="lesson-card" id="revision">
+  <div class="section-number">Test Your Understanding</div>
+  <h2>Revision Questions</h2>
+
+  <p>
+    These questions are intended to help you prepare for written
+    examinations and class discussions. Attempt them before reading
+    the answers in your own notes.
+  </p>
+
+  <ol class="revision-list">
+    <li>Define the doctrine of separation of powers and explain its purpose in constitutional government.</li>
+    <li>Discuss the contributions of John Locke and Montesquieu to the development of the doctrine.</li>
+    <li>Explain the principal functions of the Legislature, Executive and Judiciary.</li>
+    <li>Distinguish between separation of powers and checks and balances.</li>
+    <li>Explain how the doctrine of separation of powers operates under the Constitution of Zambia.</li>
+    <li>Discuss the importance of judicial independence in maintaining separation of powers.</li>
+    <li>Explain why parliamentary autonomy does not place all parliamentary actions beyond judicial scrutiny.</li>
+    <li>Discuss the decision in <em>Kambwili v Attorney-General</em> [2020] ZMCC 2 and its significance to separation of powers.</li>
+    <li>Explain the constitutional issues considered in <em>Hichilema and Another v Attorney-General</em> [2020] ZMCC 1.</li>
+    <li>Discuss the importance of checks and balances in preventing the abuse of public power.</li>
+    <li>Explain why complete separation of powers may be difficult to achieve in modern constitutional systems.</li>
+    <li>Discuss five challenges affecting the effective operation of separation of powers and suggest possible solutions.</li>
+  </ol>
+</section>
+
+<section class="lesson-card" id="assessment">
+  <div class="section-number">Module Assessment</div>
+  <h2>Knowledge Assessment</h2>
+
+  <p>
+    Answer all six multiple-choice questions. Select one answer for
+    each question and submit your responses to receive your score
+    and explanations.
+  </p>
+
+  <form id="quizForm">
+
+    <div class="quiz-question" data-answer="b">
+      <h4>Question 1. What is the main purpose of separation of powers?</h4>
+      <label class="option"><input type="radio" name="q1" value="a"> To give the President unlimited authority</label>
+      <label class="option"><input type="radio" name="q1" value="b"> To distribute governmental functions and prevent excessive concentration of power</label>
+      <label class="option"><input type="radio" name="q1" value="c"> To remove the Judiciary from government</label>
+      <label class="option"><input type="radio" name="q1" value="d"> To prevent Parliament from making laws</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="c">
+      <h4>Question 2. Which arm of government is principally responsible for interpreting and applying the law?</h4>
+      <label class="option"><input type="radio" name="q2" value="a"> Legislature</label>
+      <label class="option"><input type="radio" name="q2" value="b"> Executive</label>
+      <label class="option"><input type="radio" name="q2" value="c"> Judiciary</label>
+      <label class="option"><input type="radio" name="q2" value="d"> Cabinet</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="a">
+      <h4>Question 3. Which thinker is particularly associated with the classical formulation of separation of powers?</h4>
+      <label class="option"><input type="radio" name="q3" value="a"> Montesquieu</label>
+      <label class="option"><input type="radio" name="q3" value="b"> Karl Marx</label>
+      <label class="option"><input type="radio" name="q3" value="c"> Thomas Hobbes</label>
+      <label class="option"><input type="radio" name="q3" value="d"> Niccolò Machiavelli</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="d">
+      <h4>Question 4. Which of the following best describes checks and balances?</h4>
+      <label class="option"><input type="radio" name="q4" value="a"> One arm controlling every government institution</label>
+      <label class="option"><input type="radio" name="q4" value="b"> Courts making all government policies</label>
+      <label class="option"><input type="radio" name="q4" value="c"> The removal of parliamentary oversight</label>
+      <label class="option"><input type="radio" name="q4" value="d"> Constitutional mechanisms that restrain and hold institutions accountable</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="b">
+      <h4>Question 5. Which Zambian case directly considered the relationship between parliamentary authority and judicial functions?</h4>
+      <label class="option"><input type="radio" name="q5" value="a"> Donoghue v Stevenson</label>
+      <label class="option"><input type="radio" name="q5" value="b"> Kambwili v Attorney-General [2020] ZMCC 2</label>
+      <label class="option"><input type="radio" name="q5" value="c"> Carlill v Carbolic Smoke Ball Company</label>
+      <label class="option"><input type="radio" name="q5" value="d"> Rylands v Fletcher</label>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="quiz-question" data-answer="c">
+      <h4>Question 6. Which Article of the Zambian Constitution provides for the functional independence of the Judiciary?</h4>
+      <label class="option"><input type="radio" name="q6" value="a"> Article 62</label>
+      <label class="option"><input type="radio" name="q6" value="b"> Article 90</label>
+      <label class="option"><input type="radio" name="q6" value="c"> Article 122</label>
+      <label class="option"><input type="radio" name="q6" value="d"> Article 63</label>
+      <div class="feedback"></div>
+    </div>
+
+    <button type="button" class="btn gold" id="submitQuiz">Submit Assessment</button>
+    <button type="button" class="btn light" id="resetQuiz">Retake Assessment</button>
+  </form>
+
+  <div class="result-box" id="quizResult">
+    <h3>Assessment Result</h3>
+    <p id="scoreText"></p>
+    <p id="resultMessage"></p>
+  </div>
+
+  <div class="info">
+    <strong>Assessment guidance:</strong> A score of at least 4 out of
+    6 is a good indication that you understand the main principles.
+    Review the explanations for any questions you answered incorrectly.
+  </div>
+</section>
+
+<section class="lesson-card">
+  <div class="section-number">Completion</div>
+  <h2>Complete Module 5</h2>
+  <p>
+    You have reached the end of the lesson. After studying the notes,
+    reviewing the cases and attempting the assessment, mark this module
+    as completed.
+  </p>
+
+  <button class="btn gold" id="completeModule" type="button">
+    Mark Module 5 as Completed
+  </button>
+
+  <p id="completionMessage" class="small-note"></p>
+
+  <div class="module-nav">
+    <a class="btn light" href="constitutional-law-module-4.html">
+      ← Previous Module
+    </a>
+    <a class="btn" href="constitutional-law-module-6.html">
+      Next Module →
+    </a>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <strong>LAWBRIDGE ZAMBIA</strong>
+  <p>Learn the Law. Understand Justice.</p>
+  <p>Constitutional Law · First Year · Module 5</p>
+  <p class="small-note">Educational resource. Consult the current law and full judgments when conducting legal research.</p>
+</footer>
+
+<script>
+const COMPLETION_KEY = "lawbridge_constitutional_done";
+
+function getCompletedModules() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(COMPLETION_KEY) || "[]");
+    return Array.isArray(saved) ? saved.map(Number) : [];
+  } catch (error) {
+    return [];
+  }
+}
+
+function updateProgress() {
+  const completed = getCompletedModules();
+  const count = completed.length;
+  const percentage = Math.min((count / 6) * 100, 100);
+
+  document.getElementById("progressFill").style.width = percentage + "%";
+  document.getElementById("progressText").textContent =
+    count + " of 6 modules completed";
+
+  const isComplete = completed.includes(5);
+  document.getElementById("completionMessage").textContent =
+    isComplete
+      ? "Module 5 is recorded as completed in your browser."
+      : "Module 5 has not yet been marked as completed.";
+}
+
+document.getElementById("completeModule").addEventListener("click", function() {
+  const completed = getCompletedModules();
+
+  if (!completed.includes(5)) {
+    completed.push(5);
+  }
+
+  completed.sort((a, b) => a - b);
+  localStorage.setItem(COMPLETION_KEY, JSON.stringify(completed));
+
+  updateProgress();
+
+  this.textContent = "Module 5 Completed";
+  this.disabled = true;
+});
+
+const explanations = {
+  q1: "Correct answer: B. Separation of powers distributes governmental functions among different institutions to prevent excessive concentration and misuse of power.",
+  q2: "Correct answer: C. The Judiciary interprets and applies the law and determines disputes.",
+  q3: "Correct answer: A. Montesquieu is particularly associated with the classical formulation of the doctrine in The Spirit of the Laws.",
+  q4: "Correct answer: D. Checks and balances are constitutional mechanisms that allow institutions to restrain and hold one another accountable.",
+  q5: "Correct answer: B. Kambwili v Attorney-General [2020] ZMCC 2 considered parliamentary authority, judicial functions and the constitutional limits of the Speaker's powers.",
+  q6: "Correct answer: C. Article 122 provides for the functional independence of the Judiciary."
+};
+
+document.getElementById("submitQuiz").addEventListener("click", function() {
+  const questions = document.querySelectorAll(".quiz-question");
+  let score = 0;
+  let answered = 0;
+
+  questions.forEach((question, index) => {
+    const questionNumber = index + 1;
+    const selected = question.querySelector(
+      'input[name="q' + questionNumber + '"]:checked'
+    );
+    const correctAnswer = question.dataset.answer;
+    const feedback = question.querySelector(".feedback");
+
+    feedback.className = "feedback";
+
+    if (selected) {
+      answered++;
+
+      if (selected.value === correctAnswer) {
+        score++;
+        feedback.classList.add("correct");
+        feedback.textContent = "Correct. " + explanations["q" + questionNumber];
+      } else {
+        feedback.classList.add("incorrect");
+        feedback.textContent = "Incorrect. " + explanations["q" + questionNumber];
+      }
+    } else {
+      feedback.classList.add("incorrect");
+      feedback.textContent =
+        "Not answered. " + explanations["q" + questionNumber];
+    }
+  });
+
+  const result = document.getElementById("quizResult");
+  const percentage = Math.round((score / questions.length) * 100);
+
+  document.getElementById("scoreText").textContent =
+    "Your score: " + score + " out of " + questions.length +
+    " (" + percentage + "%).";
+
+  let message = "";
+
+  if (score === 6) {
+    message = "Excellent work. You have demonstrated a strong understanding of this module.";
+  } else if (score >= 4) {
+    message = "Good work. Review the explanations and strengthen the areas where you made mistakes.";
+  } else {
+    message = "You should revise the lecture notes and case law before attempting the assessment again.";
+  }
+
+  document.getElementById("resultMessage").textContent =
+    message + " You answered " + answered + " of 6 questions.";
+
+  result.style.display = "block";
+  result.scrollIntoView({behavior:"smooth", block:"center"});
+});
+
+document.getElementById("resetQuiz").addEventListener("click", function() {
+  document.getElementById("quizForm").reset();
+
+  document.querySelectorAll(".feedback").forEach(feedback => {
+    feedback.className = "feedback";
+    feedback.textContent = "";
+  });
+
+  document.getElementById("quizResult").style.display = "none";
+});
+
+updateProgress();
+</script>
+
+</body>
+</html>

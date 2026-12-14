@@ -1,0 +1,1484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Module 3: Constitutionalism | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#192b4c;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --border:#e2e7ef;
+  --green:#23845b;
+  --red:#b83c3c;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:17px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.brand {
+  font-size:19px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.brand span, footer span {color:var(--gold)}
+header a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+header a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:48px 7%;
+}
+.hero-inner {max-width:900px;margin:auto}
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.hero h1 {
+  font-size:clamp(29px,5vw,42px);
+  line-height:1.2;
+  margin:12px 0;
+}
+.hero p {color:#dce3ef;max-width:750px}
+.container {
+  width:88%;
+  max-width:1100px;
+  margin:35px auto 60px;
+}
+.layout {
+  display:grid;
+  grid-template-columns:250px minmax(0,1fr);
+  gap:25px;
+  align-items:start;
+}
+.sidebar {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:20px;
+  position:sticky;
+  top:20px;
+}
+.sidebar h3 {
+  color:var(--navy);
+  font-size:15px;
+  margin-bottom:12px;
+}
+.sidebar a {
+  display:block;
+  color:var(--muted);
+  font-size:13px;
+  text-decoration:none;
+  padding:8px 0;
+  border-bottom:1px solid #f0f2f6;
+}
+.sidebar a:hover {color:#a47b2c}
+.lesson {min-width:0}
+.lesson-section {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:27px;
+  margin-bottom:20px;
+  scroll-margin-top:20px;
+}
+.lesson-section h2 {
+  color:var(--navy);
+  font-size:22px;
+  margin-bottom:14px;
+  line-height:1.35;
+}
+.lesson-section h3 {
+  color:var(--navy2);
+  font-size:17px;
+  margin:20px 0 8px;
+}
+.lesson-section p {
+  margin-bottom:13px;
+  font-size:14px;
+}
+.lesson-section ul,.lesson-section ol {
+  padding-left:23px;
+  margin:10px 0 16px;
+}
+.lesson-section li {
+  font-size:14px;
+  margin-bottom:8px;
+}
+.lesson-section a {
+  color:#174f91;
+  overflow-wrap:anywhere;
+}
+.tag {
+  display:inline-block;
+  color:#8a6826;
+  background:#fbf3df;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+.callout {
+  background:#f8f4e9;
+  border-left:4px solid var(--gold);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+.example {
+  background:#f0f4fa;
+  border-left:4px solid var(--navy2);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+.case-card {
+  border:1px solid #d9e1ed;
+  border-left:5px solid var(--navy2);
+  border-radius:8px;
+  padding:20px;
+  margin:20px 0;
+  background:#fbfcfe;
+}
+.case-card h3 {margin:0 0 12px;color:var(--navy)}
+.case-card p {margin-bottom:10px}
+.case-label {
+  color:#8a6826;
+  font-size:11px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.case-principle {
+  background:#f8f4e9;
+  border-radius:6px;
+  padding:13px;
+  margin-top:12px;
+  font-size:14px;
+}
+.objectives {
+  background:#f3f7f5;
+  border:1px solid #dcebe2;
+  padding:18px;
+  border-radius:8px;
+}
+.objectives h3 {margin-top:0;color:var(--green)}
+.quiz-question {
+  padding:18px 0;
+  border-bottom:1px solid var(--border);
+}
+.quiz-question:last-child {border-bottom:none}
+.quiz-question p {font-weight:bold;margin-bottom:10px}
+.option {
+  display:block;
+  padding:8px 10px;
+  margin:6px 0;
+  background:#f7f8fb;
+  border:1px solid var(--border);
+  border-radius:6px;
+  cursor:pointer;
+  font-size:14px;
+}
+.option:hover {border-color:var(--gold)}
+.option input {margin-right:8px}
+.feedback {
+  font-size:13px;
+  margin-top:8px;
+  font-weight:bold;
+}
+.correct {color:var(--green)}
+.incorrect {color:var(--red)}
+.action-button {
+  border:none;
+  background:var(--navy);
+  color:white;
+  padding:12px 20px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:14px;
+  margin-top:12px;
+}
+.action-button:hover {background:var(--navy2)}
+.complete-button {background:var(--green)}
+.complete-button:hover {background:#176b48}
+.result {
+  display:none;
+  background:#f0f7f2;
+  border:1px solid #cfe5d5;
+  border-radius:8px;
+  padding:17px;
+  margin-top:18px;
+}
+.completion-area {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:25px;
+  text-align:center;
+  margin-top:20px;
+}
+.completion-area h2 {color:var(--navy);margin-bottom:8px}
+.completion-area p {color:var(--muted);font-size:14px}
+.navigation {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+.navigation a {
+  display:inline-block;
+  text-decoration:none;
+  background:var(--navy);
+  color:white;
+  padding:11px 17px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+}
+.navigation a:hover {background:var(--navy2)}
+footer {
+  background:var(--navy);
+  color:#dce3ef;
+  text-align:center;
+  padding:25px;
+  font-size:13px;
+}
+@media(max-width:800px) {
+  .layout {grid-template-columns:1fr}
+  .sidebar {position:static}
+  .sidebar nav {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0 15px;
+  }
+  .container {width:92%}
+  .lesson-section {padding:21px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <a href="constitutional-law-home.html">← Back to Course</a>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Constitutional Law • First Year</div>
+    <h1>Module 3: Constitutionalism</h1>
+    <p>
+      Understand the meaning, foundations and importance of
+      constitutionalism, the limits of public power, accountability,
+      constitutional supremacy and the protection of constitutional government.
+    </p>
+  </div>
+</section>
+
+<main class="container">
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <nav>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#meaning">Meaning of Constitutionalism</a>
+    <a href="#constitution">Constitution vs Constitutionalism</a>
+    <a href="#development">Development of Constitutionalism</a>
+    <a href="#elements">Elements of Constitutionalism</a>
+    <a href="#limited-government">Limited Government</a>
+    <a href="#accountability">Accountability</a>
+    <a href="#zambia">Constitutionalism in Zambia</a>
+    <a href="#cases">Important Case Law</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#importance">Importance</a>
+    <a href="#summary">Module Summary</a>
+    <a href="#revision">Revision Questions</a>
+    <a href="#quiz">Knowledge Check</a>
+  </nav>
+</aside>
+
+<div class="lesson">
+
+<section class="lesson-section" id="objectives">
+  <span class="tag">Start Here</span>
+  <h2>Learning Objectives</h2>
+  <div class="objectives">
+    <h3>By the end of this module, you should be able to:</h3>
+    <ul>
+      <li>Define constitutionalism and explain its meaning.</li>
+      <li>Distinguish between having a constitution and practising constitutionalism.</li>
+      <li>Explain the principal elements of constitutionalism.</li>
+      <li>Discuss the relationship between constitutionalism and limited government.</li>
+      <li>Explain how accountability and judicial independence support constitutional government.</li>
+      <li>Apply constitutionalism to the Zambian legal and political system.</li>
+      <li>Discuss relevant Zambian court decisions and the principles established in them.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lesson-section" id="introduction">
+  <span class="tag">Topic 1</span>
+  <h2>1. Introduction to Constitutionalism</h2>
+
+  <p>
+    A country may have a written constitution containing provisions
+    about government institutions, elections, public powers and
+    fundamental rights. However, the existence of a constitutional
+    document does not automatically mean that the country is governed
+    according to constitutional principles.
+  </p>
+
+  <p>
+    The important question is whether those who exercise public
+    authority actually respect the constitutional rules that limit
+    their powers. Government institutions must operate within the
+    law, respect the rights of individuals and remain accountable
+    for their actions.
+  </p>
+
+  <p>
+    This is the central concern of constitutionalism. It requires
+    government to be conducted according to constitutional rules
+    and principles rather than the personal wishes of those holding
+    political or public office.
+  </p>
+
+  <div class="callout">
+    <strong>Central idea:</strong> Constitutionalism means that
+    government must be limited by the Constitution and must exercise
+    public power according to the law.
+  </div>
+</section>
+
+<section class="lesson-section" id="meaning">
+  <span class="tag">Topic 2</span>
+  <h2>2. Meaning of Constitutionalism</h2>
+
+  <p>
+    Constitutionalism is the principle that the exercise of
+    governmental authority must be controlled by constitutional
+    rules and legal limitations. It requires public institutions
+    and public officials to respect the Constitution and remain
+    within the powers given to them.
+  </p>
+
+  <p>
+    It is concerned with preventing arbitrary government.
+    Arbitrary government occurs where public power is exercised
+    without proper legal authority, without accountability or
+    without respect for constitutional rights and procedures.
+  </p>
+
+  <p>
+    Constitutionalism therefore requires more than the existence
+    of constitutional provisions. It requires those provisions
+    to guide actual government conduct.
+  </p>
+
+  <h3>2.1 Constitutionalism as limited government</h3>
+
+  <p>
+    Under constitutionalism, government does not possess unlimited
+    power. The Constitution determines the authority of public
+    institutions and establishes boundaries that they must respect.
+  </p>
+
+  <p>
+    A public official cannot lawfully exercise a power simply
+    because that official believes it is necessary or convenient.
+    The official must identify the legal authority for the action
+    and act within the limits of that authority.
+  </p>
+
+  <h3>2.2 Constitutionalism as accountable government</h3>
+
+  <p>
+    Constitutionalism requires public institutions to explain
+    and justify the exercise of public authority. Where an
+    institution acts unlawfully, there must be legal or
+    constitutional mechanisms through which the conduct can
+    be challenged.
+  </p>
+
+  <h3>2.3 Constitutionalism as protection against abuse</h3>
+
+  <p>
+    Constitutional rules help prevent the concentration and
+    misuse of power. They protect individuals from unlawful
+    government action and promote respect for fundamental rights.
+  </p>
+
+  <div class="definition">
+    <strong>Working definition:</strong> Constitutionalism is a
+    system of government in which public power is exercised
+    according to the Constitution, subject to legal limits,
+    accountability, institutional checks and respect for rights.
+  </div>
+</section>
+
+<section class="lesson-section" id="constitution">
+  <span class="tag">Topic 3</span>
+  <h2>3. Difference Between a Constitution and Constitutionalism</h2>
+
+  <p>
+    A constitution and constitutionalism are closely connected,
+    but they are not the same. A constitution refers to the
+    fundamental rules governing a state, while constitutionalism
+    concerns respect for and practical enforcement of those rules.
+  </p>
+
+  <h3>A constitution</h3>
+  <ul>
+    <li>Provides the fundamental legal framework of a state.</li>
+    <li>Establishes or recognises institutions of government.</li>
+    <li>Allocates powers and responsibilities.</li>
+    <li>May recognise rights and freedoms.</li>
+    <li>Provides procedures for constitutional change.</li>
+  </ul>
+
+  <h3>Constitutionalism</h3>
+  <ul>
+    <li>Requires government to respect the Constitution.</li>
+    <li>Prevents arbitrary exercise of public authority.</li>
+    <li>Requires public officials to act within legal powers.</li>
+    <li>Promotes accountability and institutional checks.</li>
+    <li>Supports the protection of rights and judicial independence.</li>
+  </ul>
+
+  <div class="example">
+    <strong>Illustration:</strong> A country may have a constitutional
+    provision requiring public officials to respect fundamental
+    rights. If those officials regularly disregard that provision
+    without effective accountability, the country has a constitution,
+    but constitutionalism is not being properly practised.
+  </div>
+
+  <p>
+    It is therefore possible to have a constitution without
+    effective constitutionalism. Constitutionalism requires
+    constitutional rules to be respected in practice.
+  </p>
+</section>
+
+<section class="lesson-section" id="development">
+  <span class="tag">Topic 4</span>
+  <h2>4. Development and Foundations of Constitutionalism</h2>
+
+  <p>
+    Constitutionalism developed from the idea that rulers should
+    not exercise unlimited authority. Over time, political and
+    legal systems developed rules and institutions intended to
+    control the exercise of public power.
+  </p>
+
+  <h3>4.1 Limitation of absolute power</h3>
+
+  <p>
+    One important foundation of constitutionalism is the rejection
+    of unlimited political authority. A ruler or government should
+    not be above the law.
+  </p>
+
+  <h3>4.2 The rule of law</h3>
+
+  <p>
+    Constitutionalism is closely connected to the rule of law.
+    Government must act according to established legal rules,
+    and public officials must not exercise power arbitrarily.
+  </p>
+
+  <h3>4.3 Separation of powers</h3>
+
+  <p>
+    Constitutionalism supports the distribution of governmental
+    authority among different institutions. This reduces the
+    danger of excessive concentration of power in one institution.
+  </p>
+
+  <h3>4.4 Protection of individual rights</h3>
+
+  <p>
+    Constitutionalism recognises that individuals must be protected
+    against unlawful interference by the state. Constitutional
+    rights provide important legal limits on government action.
+  </p>
+
+  <h3>4.5 Independent institutions</h3>
+
+  <p>
+    Courts and other constitutional institutions must be able
+    to perform their responsibilities without improper interference.
+    Independent institutions help ensure that constitutional
+    rules are respected.
+  </p>
+</section>
+
+<section class="lesson-section" id="elements">
+  <span class="tag">Topic 5</span>
+  <h2>5. Main Elements of Constitutionalism</h2>
+
+  <p>
+    Constitutionalism is supported by several connected principles.
+    No single principle is sufficient on its own. They work together
+    to ensure that public authority is exercised lawfully and responsibly.
+  </p>
+
+  <h3>5.1 Constitutional supremacy</h3>
+
+  <p>
+    Constitutional supremacy means that the Constitution is the
+    highest law of the state. Other laws and government actions
+    must conform to its provisions.
+  </p>
+
+  <p>
+    Where a law is inconsistent with the Constitution, the
+    constitutional rule prevails and the inconsistent law may
+    be declared invalid to the extent of the inconsistency.
+  </p>
+
+  <h3>5.2 The rule of law</h3>
+
+  <p>
+    The rule of law requires that government and individuals
+    are subject to the law. Public officials must exercise
+    their authority according to legal requirements.
+  </p>
+
+  <p>
+    It also supports equality before the law, fair procedures
+    and access to independent courts.
+  </p>
+
+  <h3>5.3 Separation of powers</h3>
+
+  <p>
+    Governmental authority is distributed among the Legislature,
+    Executive and Judiciary. Each institution performs
+    constitutionally assigned responsibilities.
+  </p>
+
+  <p>
+    The purpose is to reduce the concentration of public power
+    and create institutional safeguards against abuse.
+  </p>
+
+  <h3>5.4 Checks and balances</h3>
+
+  <p>
+    Checks and balances allow constitutional institutions to
+    supervise or limit certain actions of other institutions.
+    They help ensure that no institution exercises unlimited
+    authority.
+  </p>
+
+  <p>
+    Judicial review, parliamentary oversight and constitutional
+    procedures for public appointments are examples of mechanisms
+    that may contribute to checks and balances.
+  </p>
+
+  <h3>5.5 Protection of fundamental rights</h3>
+
+  <p>
+    Constitutionalism requires respect for the rights and freedoms
+    recognised by the Constitution. Government action must be
+    consistent with applicable constitutional protections.
+  </p>
+
+  <h3>5.6 Judicial independence</h3>
+
+  <p>
+    Courts must be able to decide disputes according to the
+    Constitution and the law, without improper pressure from
+    political leaders or other powerful persons.
+  </p>
+
+  <h3>5.7 Accountability and transparency</h3>
+
+  <p>
+    Public officials must be answerable for the exercise of
+    public authority. Transparency allows the public and
+    oversight institutions to examine government decisions
+    and conduct.
+  </p>
+
+  <h3>5.8 Constitutional democracy</h3>
+
+  <p>
+    Constitutionalism supports democratic government in which
+    political authority is exercised through lawful and
+    constitutionally recognised processes. Elections are
+    important, but elected leaders remain subject to
+    constitutional limits.
+  </p>
+
+  <h3>5.9 Constitutional amendment procedures</h3>
+
+  <p>
+    A constitution must provide lawful procedures for its
+    amendment. Constitutional change should take place through
+    the prescribed process rather than through unlawful
+    disregard of constitutional requirements.
+  </p>
+
+  <div class="callout">
+    <strong>Important:</strong> Constitutionalism does not mean
+    that government cannot act. It means that government must
+    act lawfully, within its constitutional authority and
+    subject to appropriate accountability.
+  </div>
+</section>
+
+<section class="lesson-section" id="limited-government">
+  <span class="tag">Topic 6</span>
+  <h2>6. Constitutionalism and Limited Government</h2>
+
+  <p>
+    Limited government is a central feature of constitutionalism.
+    It means that the powers of government are restricted by
+    constitutional and legal rules.
+  </p>
+
+  <p>
+    In a constitutional system, public institutions do not have
+    unlimited authority. Their powers must be traced to the
+    Constitution or another valid source of law.
+  </p>
+
+  <h3>6.1 Legal limits on public power</h3>
+
+  <p>
+    Public authorities must act within the powers granted to
+    them. An institution that acts beyond its lawful authority
+    may be challenged through appropriate legal procedures.
+  </p>
+
+  <h3>6.2 Procedural limits</h3>
+
+  <p>
+    Even where an institution has the power to make a decision,
+    it may be required to follow particular procedures. Failure
+    to follow mandatory procedures can make the decision unlawful.
+  </p>
+
+  <h3>6.3 Substantive limits</h3>
+
+  <p>
+    Government decisions must also comply with the substance
+    of constitutional and legal requirements. A decision may
+    be unlawful where its content violates a constitutional
+    right or exceeds the powers of the decision-maker.
+  </p>
+
+  <div class="example">
+    <strong>Example:</strong> If a public authority makes a decision
+    affecting an individual's constitutional rights, the authority
+    must have legal authority and must comply with the applicable
+    constitutional and statutory requirements.
+  </div>
+</section>
+
+<section class="lesson-section" id="accountability">
+  <span class="tag">Topic 7</span>
+  <h2>7. Accountability Under Constitutionalism</h2>
+
+  <p>
+    Accountability means that persons and institutions exercising
+    public authority must answer for their decisions and conduct.
+    They must be able to explain the legal basis for their actions
+    and face appropriate consequences where they act unlawfully.
+  </p>
+
+  <h3>7.1 Parliamentary accountability</h3>
+
+  <p>
+    Parliament performs legislative and oversight functions.
+    Through constitutional and parliamentary procedures, it
+    can scrutinise aspects of government activity and hold
+    relevant public officials accountable.
+  </p>
+
+  <h3>7.2 Judicial accountability and review</h3>
+
+  <p>
+    Courts determine legal disputes and may examine whether
+    public authorities have acted within their lawful powers.
+    Judicial review is an important mechanism for controlling
+    unlawful administrative action.
+  </p>
+
+  <h3>7.3 Public accountability</h3>
+
+  <p>
+    Citizens contribute to accountability through lawful
+    participation in public affairs, elections, public debate,
+    petitions and other constitutionally recognised processes.
+  </p>
+
+  <h3>7.4 Institutional accountability</h3>
+
+  <p>
+    Constitutional bodies and oversight institutions help
+    ensure that public responsibilities are performed
+    according to the law.
+  </p>
+</section>
+
+<section class="lesson-section" id="zambia">
+  <span class="tag">Zambian Constitutional Framework</span>
+  <h2>8. Constitutionalism in Zambia</h2>
+
+  <p>
+    Constitutionalism in Zambia is founded on the principle
+    that public authority must be exercised according to the
+    Constitution. The Constitution establishes legal limits
+    and provides values and principles that should guide
+    the governance of the Republic.
+  </p>
+
+  <h3>8.1 Article 1: Supremacy of the Constitution</h3>
+
+  <p>
+    Article 1(1) provides that the Constitution is the supreme
+    law of the Republic of Zambia. Written law, customary law
+    and customary practice that are inconsistent with its
+    provisions are void to the extent of the inconsistency.
+  </p>
+
+  <p>
+    Article 1(2) further provides that an act or omission
+    that contravenes the Constitution is illegal.
+  </p>
+
+  <p>
+    These provisions are important because they establish
+    that government institutions and other persons cannot
+    lawfully disregard constitutional requirements.
+  </p>
+
+  <h3>8.2 Article 2: Defence of the Constitution</h3>
+
+  <p>
+    Article 2 recognises that every person has a right and
+    duty to defend the Constitution and to resist or prevent
+    unlawful attempts to overthrow, suspend, abrogate or
+    unlawfully amend it.
+  </p>
+
+  <p>
+    This provision demonstrates that constitutionalism is
+    not only a responsibility of government institutions.
+    It also recognises a responsibility on the part of
+    individuals to defend constitutional government.
+  </p>
+
+  <h3>8.3 Article 8: National values and principles</h3>
+
+  <p>
+    Article 8 identifies national values and principles
+    including morality and ethics, patriotism and national
+    unity, democracy and constitutionalism, human dignity,
+    equity, social justice, equality and non-discrimination,
+    good governance and integrity.
+  </p>
+
+  <p>
+    The express recognition of democracy and constitutionalism
+    demonstrates their importance within Zambia's constitutional
+    framework.
+  </p>
+
+  <h3>8.4 Article 9: Application of national values and principles</h3>
+
+  <p>
+    Article 9 provides for the application of national values
+    and principles in governance and other areas identified
+    by the Constitution. It is important when considering
+    how constitutional values should influence public
+    institutions and decision-making.
+  </p>
+
+  <h3>8.5 Article 122: Independence of the Judiciary</h3>
+
+  <p>
+    Article 122 provides that, in exercising judicial authority,
+    the Judiciary is subject only to the Constitution and the
+    law and is not subject to the control or direction of
+    another person or authority.
+  </p>
+
+  <p>
+    It also prohibits interference with the performance of
+    judicial functions and places duties on persons and
+    public officers to protect the independence, dignity
+    and effectiveness of the Judiciary.
+  </p>
+
+  <h3>8.6 Article 128: Constitutional Court jurisdiction</h3>
+
+  <p>
+    Article 128 establishes the original and final jurisdiction
+    of the Constitutional Court in specified constitutional
+    matters, including matters concerning interpretation,
+    violation or contravention of the Constitution, subject
+    to the constitutional provisions.
+  </p>
+
+  <h3>8.7 Article 267: Constitutional interpretation</h3>
+
+  <p>
+    Article 267 requires the Constitution to be interpreted
+    in accordance with the Bill of Rights and in a manner
+    that promotes its purposes, values and principles,
+    permits the development of the law and contributes
+    to good governance.
+  </p>
+
+  <div class="callout">
+    <strong>Application to Zambia:</strong> Articles 1, 2, 8,
+    9, 122, 128 and 267 provide important constitutional
+    foundations for constitutionalism. They address supremacy,
+    defence of the Constitution, national values, judicial
+    independence, constitutional enforcement and interpretation.
+  </div>
+</section>
+
+<section class="lesson-section" id="cases">
+  <span class="tag">Case Law Is Essential</span>
+  <h2>9. Important Zambian Case Law on Constitutionalism</h2>
+
+  <p>
+    Judicial decisions are important in understanding how
+    constitutional principles operate in practice. The
+    following decisions demonstrate the relationship between
+    constitutional supremacy, the limitation of public power
+    and constitutional accountability.
+  </p>
+
+  <div class="case-card">
+    <div class="case-label">Case 1 • Constitutional supremacy</div>
+    <h3>Mulubisha v Attorney-General [2019] ZMCC 17</h3>
+
+    <p><strong>Background and facts:</strong> The case concerned
+    provisions of the Chiefs Act dealing with the recognition
+    of chiefs and the constitutional protection of customary
+    processes relating to chieftaincy.</p>
+
+    <p><strong>Legal issue:</strong> Whether the challenged
+    provisions of the Chiefs Act were consistent with the
+    constitutional protection relating to the institution
+    of chieftaincy under Article 165.</p>
+
+    <p><strong>Decision:</strong> The Constitutional Court
+    found sections 3 to 7 of the Chiefs Act inconsistent
+    with Article 165 and void to the extent of the
+    inconsistency.</p>
+
+    <p><strong>Legal principle:</strong> Ordinary legislation
+    must conform to the Constitution. Where statutory
+    provisions conflict with constitutional requirements,
+    constitutional supremacy prevails.</p>
+
+    <div class="case-principle">
+      <strong>Relevance to constitutionalism:</strong>
+      The case demonstrates that Parliament's law-making
+      authority is not unlimited. Legislation must respect
+      constitutional boundaries and cannot override
+      constitutional protections.
+    </div>
+
+    <p><strong>Study the judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/34126/source_file/mulubisha-v-attorney-general-2019-zmcc-17-27-november-2019.pdf"
+         target="_blank" rel="noopener">Read the full judgment on ZambiaLII.</a>
+    </p>
+  </div>
+
+  <div class="case-card">
+    <div class="case-label">Case 2 • Separation of powers and checks</div>
+    <h3>Kambwili v Attorney-General [2020] ZMCC 2</h3>
+
+    <p><strong>Background and facts:</strong> The proceedings
+    concerned the Speaker's handling of a parliamentary
+    matter involving the interpretation of constitutional
+    provisions relating to the vacation of a parliamentary
+    seat and the application of parliamentary procedure.</p>
+
+    <p><strong>Legal issue:</strong> The dispute raised
+    questions concerning the constitutional limits of
+    the Speaker's authority, the relationship between
+    parliamentary powers and judicial functions, and
+    the role of the courts in examining alleged
+    constitutional breaches.</p>
+
+    <p><strong>Judicial reasoning:</strong> The Constitutional
+    Court explained that the Legislature, Executive and
+    Judiciary are all creatures of the Constitution.
+    Each institution may exercise only the powers
+    conferred on it by the Constitution.</p>
+
+    <p><strong>Legal principle:</strong> Parliamentary
+    authority is not unlimited. The courts have a
+    constitutional role in scrutinising alleged
+    constitutional excesses, and checks and balances
+    are important to constitutional governance.</p>
+
+    <div class="case-principle">
+      <strong>Relevance to constitutionalism:</strong>
+      The case illustrates that no arm of government
+      is above the Constitution. Even institutions
+      with authority to regulate their internal
+      proceedings must remain within constitutional
+      boundaries.
+    </div>
+
+    <p><strong>Important qualification:</strong> The
+    petition was dismissed. Students should distinguish
+    the Court's reasoning on constitutional limits
+    from the final order made in the particular
+    proceedings.
+    </p>
+
+    <p><strong>Study the judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/34112/source_file/kambwili-v-attorney-general-2020-zmcc-2-18-february-2020.pdf"
+         target="_blank" rel="noopener">Read the full judgment on ZambiaLII.</a>
+    </p>
+  </div>
+
+  <div class="case-card">
+    <div class="case-label">Case 3 • Constitutional supremacy</div>
+    <h3>Zambia National Commercial Bank PLC v Martin Musonda and 58 Others [2018] ZMCC 13</h3>
+
+    <p><strong>Background:</strong> The matter involved
+    constitutional questions concerning the legal
+    authority of public institutions and the relationship
+    between statutory provisions and the Constitution.</p>
+
+    <p><strong>Legal issue:</strong> The Court considered
+    the effect of constitutional supremacy when
+    legislation is alleged to be inconsistent with
+    constitutional provisions.</p>
+
+    <p><strong>Legal principle:</strong> The Constitutional
+    Court reaffirmed that the Constitution ranks above
+    ordinary laws and that legislation inconsistent
+    with the Constitution is void to the extent of
+    the inconsistency.</p>
+
+    <div class="case-principle">
+      <strong>Relevance to constitutionalism:</strong>
+      Constitutional supremacy is not merely a statement
+      of principle. Courts can apply it when examining
+      the validity of laws and the exercise of public
+      authority.
+    </div>
+
+    <p><strong>Study the judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/34149/source_file/zambia-national-commercial-bank-plc-v-musonda-and-others-2018-zmcc-13-13-june-2018.pdf"
+         target="_blank" rel="noopener">Read the full judgment on ZambiaLII.</a>
+    </p>
+  </div>
+
+  <h3>9.1 How to use case law in an examination</h3>
+
+  <p>
+    When answering a question on constitutionalism, do not
+    merely mention the name of a case. Explain the principle
+    established and connect it to the question.
+  </p>
+
+  <p>
+    For example, when discussing constitutional supremacy,
+    refer to <em>Mulubisha v Attorney-General</em> [2019]
+    ZMCC 17 and explain how the Constitutional Court applied
+    Article 1 when examining legislation inconsistent
+    with the Constitution.
+  </p>
+
+  <p>
+    When discussing the limitation of institutional power,
+    refer to <em>Kambwili v Attorney-General</em> [2020]
+    ZMCC 2 and explain the Court's reasoning on the
+    constitutional boundaries of public institutions.
+  </p>
+
+  <div class="callout">
+    <strong>Legal research reminder:</strong> Always read the
+    judgment itself before relying on a case in an assignment
+    or examination. Distinguish the facts, issue, holding,
+    reasoning and final order.
+  </div>
+</section>
+
+<section class="lesson-section" id="challenges">
+  <span class="tag">Topic 10</span>
+  <h2>10. Challenges to Constitutionalism</h2>
+
+  <p>
+    Although constitutions establish rules for the exercise
+    of public authority, constitutionalism may face practical
+    challenges. These challenges can weaken the effectiveness
+    of constitutional government.
+  </p>
+
+  <h3>10.1 Abuse of public power</h3>
+  <p>
+    Constitutionalism is weakened where public officials
+    use their positions for personal, political or other
+    improper purposes instead of acting within the law.
+  </p>
+
+  <h3>10.2 Political interference with institutions</h3>
+  <p>
+    Improper interference with courts, oversight bodies
+    and other public institutions can prevent them from
+    performing their constitutional responsibilities
+    independently.
+  </p>
+
+  <h3>10.3 Weak accountability mechanisms</h3>
+  <p>
+    Where unlawful conduct is not properly investigated
+    or addressed, public officials may act without
+    effective consequences.
+  </p>
+
+  <h3>10.4 Lack of public awareness</h3>
+  <p>
+    Citizens who do not understand their constitutional
+    rights and responsibilities may find it difficult
+    to participate effectively in constitutional
+    governance or challenge unlawful conduct.
+  </p>
+
+  <h3>10.5 Disregard for court decisions</h3>
+  <p>
+    Constitutionalism is undermined when persons or
+    institutions disregard lawful court orders or
+    constitutional decisions.
+  </p>
+
+  <h3>10.6 Concentration of power</h3>
+  <p>
+    Excessive concentration of authority in one institution
+    may weaken checks and balances and increase the risk
+    of arbitrary government.
+  </p>
+
+  <h3>10.7 Constitutional manipulation</h3>
+  <p>
+    Attempts to use constitutional procedures for improper
+    purposes may weaken public confidence in constitutional
+    institutions and the legitimacy of government.
+  </p>
+</section>
+
+<section class="lesson-section" id="importance">
+  <span class="tag">Topic 11</span>
+  <h2>11. Importance of Constitutionalism</h2>
+
+  <h3>11.1 Prevents arbitrary government</h3>
+  <p>
+    Constitutionalism ensures that public officials exercise
+    authority according to legal rules instead of personal
+    preferences.
+  </p>
+
+  <h3>11.2 Protects individual rights</h3>
+  <p>
+    It provides a framework for protecting individuals
+    against unlawful interference by public authorities.
+  </p>
+
+  <h3>11.3 Promotes accountable government</h3>
+  <p>
+    It requires public institutions to justify their
+    decisions and accept appropriate scrutiny.
+  </p>
+
+  <h3>11.4 Strengthens democracy</h3>
+  <p>
+    It ensures that elected leaders remain subject to
+    constitutional requirements even after obtaining
+    political authority.
+  </p>
+
+  <h3>11.5 Promotes the rule of law</h3>
+  <p>
+    It supports a system in which government and citizens
+    are governed by recognised legal rules.
+  </p>
+
+  <h3>11.6 Promotes institutional stability</h3>
+  <p>
+    It encourages respect for constitutional institutions
+    and lawful procedures, helping government operate
+    in an orderly and predictable manner.
+  </p>
+
+  <h3>11.7 Builds public confidence</h3>
+  <p>
+    When institutions respect the Constitution and act
+    lawfully, public confidence in the legal and political
+    system is strengthened.
+  </p>
+</section>
+
+<section class="lesson-section" id="summary">
+  <span class="tag">Revision Summary</span>
+  <h2>12. Module Summary</h2>
+
+  <p>
+    Constitutionalism is the principle that government
+    must operate within constitutional and legal limits.
+    It requires respect for the Constitution in both
+    theory and practice.
+  </p>
+
+  <p>
+    A country may possess a written constitution without
+    practising effective constitutionalism. Constitutionalism
+    requires limited government, constitutional supremacy,
+    the rule of law, separation of powers, checks and
+    balances, accountability, judicial independence and
+    protection of fundamental rights.
+  </p>
+
+  <p>
+    In Zambia, Articles 1 and 2 provide important foundations
+    for constitutional supremacy and defence of the Constitution.
+    Articles 8 and 9 address national values and principles,
+    while Article 122 protects judicial independence.
+  </p>
+
+  <p>
+    Zambian decisions such as <em>Mulubisha v Attorney-General</em>,
+    <em>Kambwili v Attorney-General</em> and
+    <em>Zambia National Commercial Bank PLC v Martin Musonda
+    and 58 Others</em> demonstrate how courts apply
+    constitutional principles to public institutions
+    and legislation.
+  </p>
+
+  <div class="callout">
+    <strong>Remember:</strong> Constitutionalism is not simply
+    about having a Constitution. It is about ensuring that
+    the Constitution is respected, obeyed and enforced in
+    the actual exercise of public power.
+  </div>
+</section>
+
+<section class="lesson-section" id="revision">
+  <span class="tag">Independent Study</span>
+  <h2>13. Revision Questions</h2>
+
+  <ol>
+    <li>Define constitutionalism and explain its meaning in a constitutional democracy.</li>
+    <li>Distinguish between a constitution and constitutionalism.</li>
+    <li>Discuss the major elements of constitutionalism.</li>
+    <li>Explain the relationship between constitutionalism and limited government.</li>
+    <li>Discuss the importance of accountability and judicial independence in constitutional government.</li>
+    <li>Examine the constitutional provisions that support constitutionalism in Zambia.</li>
+    <li>Explain the principle of constitutional supremacy with reference to <em>Mulubisha v Attorney-General</em> [2019] ZMCC 17.</li>
+    <li>Discuss the relevance of <em>Kambwili v Attorney-General</em> [2020] ZMCC 2 to the doctrine of constitutionalism.</li>
+    <li>Identify and explain five challenges to constitutionalism.</li>
+    <li>Discuss the importance of constitutionalism in promoting democratic government.</li>
+  </ol>
+
+  <div class="example">
+    <strong>Examination guidance:</strong> A strong answer
+    should define constitutionalism, explain the relevant
+    principles, refer to applicable constitutional provisions
+    and support the discussion with judicial authorities.
+    Explain the legal principle established by each case
+    instead of simply listing case names.
+  </div>
+</section>
+
+<section class="lesson-section" id="quiz">
+  <span class="tag">Knowledge Check</span>
+  <h2>14. Test Your Understanding</h2>
+
+  <p>
+    Answer all six questions. Each question carries one mark.
+    Your result will be marked automatically and explanations
+    will be provided.
+  </p>
+
+  <form id="quizForm">
+
+    <div class="quiz-question">
+      <p>1. What is the central meaning of constitutionalism?</p>
+      <label class="option"><input type="radio" name="q1" value="a"> Government exercising unlimited power.</label>
+      <label class="option"><input type="radio" name="q1" value="b"> Government exercising power within constitutional and legal limits.</label>
+      <label class="option"><input type="radio" name="q1" value="c"> Government operating without courts.</label>
+      <label class="option"><input type="radio" name="q1" value="d"> Government replacing the Constitution with political decisions.</label>
+      <div class="feedback" id="feedback1"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>2. Which statement best distinguishes a constitution from constitutionalism?</p>
+      <label class="option"><input type="radio" name="q2" value="a"> They mean exactly the same thing.</label>
+      <label class="option"><input type="radio" name="q2" value="b"> A constitution is a political party document.</label>
+      <label class="option"><input type="radio" name="q2" value="c"> A constitution provides fundamental rules, while constitutionalism requires respect for those rules in practice.</label>
+      <label class="option"><input type="radio" name="q2" value="d"> Constitutionalism applies only during elections.</label>
+      <div class="feedback" id="feedback2"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>3. Which constitutional provision establishes the supremacy of the Constitution of Zambia?</p>
+      <label class="option"><input type="radio" name="q3" value="a"> Article 1</label>
+      <label class="option"><input type="radio" name="q3" value="b"> Article 8</label>
+      <label class="option"><input type="radio" name="q3" value="c"> Article 9</label>
+      <label class="option"><input type="radio" name="q3" value="d"> Article 122</label>
+      <div class="feedback" id="feedback3"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>4. What was an important principle established in Mulubisha v Attorney-General [2019] ZMCC 17?</p>
+      <label class="option"><input type="radio" name="q4" value="a"> Parliament has unlimited law-making authority.</label>
+      <label class="option"><input type="radio" name="q4" value="b"> Customary law always overrides the Constitution.</label>
+      <label class="option"><input type="radio" name="q4" value="c"> Courts cannot examine the validity of legislation.</label>
+      <label class="option"><input type="radio" name="q4" value="d"> Legislation inconsistent with the Constitution is void to the extent of the inconsistency.</label>
+      <div class="feedback" id="feedback4"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>5. Which Article of the Zambian Constitution protects the functional independence of the Judiciary?</p>
+      <label class="option"><input type="radio" name="q5" value="a"> Article 1</label>
+      <label class="option"><input type="radio" name="q5" value="b"> Article 2</label>
+      <label class="option"><input type="radio" name="q5" value="c"> Article 122</label>
+      <label class="option"><input type="radio" name="q5" value="d"> Article 267</label>
+      <div class="feedback" id="feedback5"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>6. What is the purpose of checks and balances?</p>
+      <label class="option"><input type="radio" name="q6" value="a"> To give one institution complete control.</label>
+      <label class="option"><input type="radio" name="q6" value="b"> To prevent concentration and abuse of public power.</label>
+      <label class="option"><input type="radio" name="q6" value="c"> To remove judicial independence.</label>
+      <label class="option"><input type="radio" name="q6" value="d"> To allow government to ignore constitutional procedures.</label>
+      <div class="feedback" id="feedback6"></div>
+    </div>
+
+    <button type="submit" class="action-button">Submit Answers</button>
+  </form>
+
+  <div class="result" id="quizResult">
+    <h3 id="resultHeading"></h3>
+    <p id="resultText"></p>
+    <button type="button" class="action-button" onclick="resetQuiz()">Try Again</button>
+  </div>
+</section>
+
+<div class="completion-area">
+  <h2>Module Completion</h2>
+  <p>
+    After studying the lesson and attempting the knowledge
+    check, mark this module as completed. Your progress
+    will be saved in this browser.
+  </p>
+  <button
+    type="button"
+    class="action-button complete-button"
+    id="completeButton"
+    onclick="completeModule()">
+    Mark Module as Completed ✓
+  </button>
+  <p id="completionMessage" style="margin-top:12px;font-weight:bold;"></p>
+</div>
+
+<div class="navigation">
+  <a href="constitutional-law-module-2.html">← Previous: Module 2</a>
+  <a href="constitutional-law-module-4.html">Next: Module 4 →</a>
+</div>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <p>© 2026 <span>LAWBRIDGE ZAMBIA</span>. Learn the Law. Understand Justice.</p>
+</footer>
+
+<script>
+const correctAnswers = {
+  q1: {
+    answer:"b",
+    explanation:"Constitutionalism requires government to exercise public authority within constitutional and legal limits."
+  },
+  q2: {
+    answer:"c",
+    explanation:"A constitution provides the fundamental rules of the state. Constitutionalism concerns respect for and enforcement of those rules in practice."
+  },
+  q3: {
+    answer:"a",
+    explanation:"Article 1 establishes the supremacy of the Constitution of Zambia."
+  },
+  q4: {
+    answer:"d",
+    explanation:"Mulubisha reaffirmed that legislation inconsistent with constitutional requirements is void to the extent of the inconsistency."
+  },
+  q5: {
+    answer:"c",
+    explanation:"Article 122 provides for the functional independence of the Judiciary."
+  },
+  q6: {
+    answer:"b",
+    explanation:"Checks and balances help prevent the concentration and abuse of public power by ensuring institutional accountability."
+  }
+};
+
+document.getElementById("quizForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  let score = 0;
+  let unanswered = [];
+
+  for (let i = 1; i <= 6; i++) {
+    const questionName = "q" + i;
+    const selected = document.querySelector(
+      'input[name="' + questionName + '"]:checked'
+    );
+    const feedback = document.getElementById("feedback" + i);
+
+    if (!selected) {
+      unanswered.push(i);
+      feedback.textContent = "Please answer this question.";
+      feedback.className = "feedback incorrect";
+      continue;
+    }
+
+    if (selected.value === correctAnswers[questionName].answer) {
+      score++;
+      feedback.textContent =
+        "Correct. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback correct";
+    } else {
+      feedback.textContent =
+        "Incorrect. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback incorrect";
+    }
+  }
+
+  const result = document.getElementById("quizResult");
+  result.style.display = "block";
+
+  if (unanswered.length > 0) {
+    document.getElementById("resultHeading").textContent =
+      "Some questions are unanswered.";
+    document.getElementById("resultText").textContent =
+      "Please answer all six questions before submitting again.";
+  } else {
+    const percentage = Math.round((score / 6) * 100);
+    document.getElementById("resultHeading").textContent =
+      "Your Score: " + score + " / 6 (" + percentage + "%)";
+
+    let message;
+
+    if (percentage >= 80) {
+      message = "Excellent work. You have demonstrated a strong understanding of constitutionalism.";
+    } else if (percentage >= 50) {
+      message = "Good effort. Review the explanations and strengthen the areas you missed.";
+    } else {
+      message = "Keep studying. Revisit the lecture notes and attempt the questions again.";
+    }
+
+    document.getElementById("resultText").textContent = message;
+  }
+
+  result.scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+function resetQuiz() {
+  document.getElementById("quizForm").reset();
+
+  for (let i = 1; i <= 6; i++) {
+    const feedback = document.getElementById("feedback" + i);
+    feedback.textContent = "";
+    feedback.className = "feedback";
+  }
+
+  document.getElementById("quizResult").style.display = "none";
+}
+
+function completeModule() {
+  let completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (!completed.includes(3)) {
+    completed.push(3);
+  }
+
+  localStorage.setItem(
+    "lawbridge_constitutional_done",
+    JSON.stringify(completed)
+  );
+
+  document.getElementById("completeButton").textContent =
+    "Module Completed ✓";
+
+  document.getElementById("completeButton").disabled = true;
+  document.getElementById("completeButton").style.opacity = "0.75";
+
+  document.getElementById("completionMessage").textContent =
+    "Your progress has been saved. Return to the course homepage to view your progress.";
+}
+
+(function checkCompletion() {
+  const completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (completed.includes(3)) {
+    document.getElementById("completeButton").textContent =
+      "Module Completed ✓";
+
+    document.getElementById("completeButton").disabled = true;
+    document.getElementById("completeButton").style.opacity = "0.75";
+
+    document.getElementById("completionMessage").textContent =
+      "You have already completed this module.";
+  }
+})();
+</script>
+
+</body>
+</html>

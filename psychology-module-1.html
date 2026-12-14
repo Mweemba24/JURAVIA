@@ -1,0 +1,1420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology Module 1 | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#10243a;
+  --navy2:#183751;
+  --gold:#d4a83f;
+  --light:#f4f6f9;
+  --text:#243447;
+  --muted:#66778a;
+  --white:#ffffff;
+  --border:#e0e6ed;
+  --green:#16794b;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:90px}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.75;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.brand {font-size:21px;font-weight:bold;letter-spacing:1px}
+.brand span {color:var(--gold)}
+header a {color:white;text-decoration:none;font-size:14px}
+.top {
+  background:#fff;
+  padding:13px 7%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  border-bottom:1px solid var(--border);
+}
+.top a {color:var(--navy);text-decoration:none;font-weight:bold;font-size:14px}
+.hero {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:65px 7%;
+}
+.tag {
+  display:inline-block;
+  background:rgba(212,168,63,.17);
+  color:#f2cd78;
+  padding:6px 13px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.hero h1 {font-size:36px;line-height:1.25;max-width:850px;margin:18px 0}
+.hero p {max-width:750px;color:#dce5ee;font-size:16px}
+.hero small {color:#e7c36e}
+.container {
+  max-width:1250px;
+  margin:35px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:28px;
+  align-items:start;
+}
+.sidebar {
+  background:white;
+  padding:22px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  position:sticky;
+  top:15px;
+}
+.sidebar h3 {margin-top:0;color:var(--navy);font-size:17px}
+.sidebar a {
+  display:block;
+  color:#43566b;
+  text-decoration:none;
+  padding:9px 10px;
+  border-radius:6px;
+  font-size:13px;
+  border-left:3px solid transparent;
+}
+.sidebar a:hover {
+  background:#f0f4f8;
+  border-left-color:var(--gold);
+}
+.progress-wrap {margin-top:22px}
+.progress-track {
+  background:#e8edf2;
+  height:9px;
+  border-radius:20px;
+  overflow:hidden;
+}
+.progress-fill {
+  height:100%;
+  width:0;
+  background:var(--green);
+  transition:.3s;
+}
+.progress-label {font-size:12px;color:var(--muted)}
+.content {min-width:0}
+.lesson {
+  background:white;
+  padding:30px;
+  margin-bottom:23px;
+  border-radius:12px;
+  border:1px solid var(--border);
+}
+.lesson h2 {
+  color:var(--navy);
+  font-size:24px;
+  margin-top:0;
+  border-bottom:2px solid var(--gold);
+  padding-bottom:12px;
+}
+.lesson h3 {color:var(--navy2);margin-top:27px}
+.lesson p {margin:12px 0}
+.lesson li {margin-bottom:9px}
+.definition {
+  background:#eef3f8;
+  border-left:4px solid var(--gold);
+  padding:17px 20px;
+  margin:20px 0;
+  border-radius:5px;
+}
+.example {
+  background:#f0f8f3;
+  border-left:4px solid var(--green);
+  padding:16px 20px;
+  margin:18px 0;
+  border-radius:5px;
+}
+.warning {
+  background:#fff8e9;
+  border-left:4px solid #d69c29;
+  padding:16px 20px;
+  margin:18px 0;
+  border-radius:5px;
+}
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:20px 0;
+  font-size:14px;
+}
+th,td {
+  padding:13px;
+  border:1px solid var(--border);
+  text-align:left;
+  vertical-align:top;
+}
+th {background:var(--navy);color:white}
+tr:nth-child(even) {background:#f7f9fb}
+.term {
+  display:inline-block;
+  background:#e9eef4;
+  padding:3px 8px;
+  border-radius:4px;
+  font-weight:bold;
+}
+.question {
+  padding:17px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  margin:15px 0;
+}
+.question label {
+  display:block;
+  padding:7px 10px;
+  margin:5px 0;
+  cursor:pointer;
+  border-radius:5px;
+}
+.question label:hover {background:#f0f4f8}
+.question input {margin-right:9px}
+.feedback {font-weight:bold;margin-top:8px}
+button {
+  background:var(--navy);
+  color:white;
+  border:0;
+  padding:12px 20px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  margin:8px 5px 8px 0;
+}
+button:hover {background:var(--navy2)}
+button:disabled {opacity:.55;cursor:not-allowed}
+.result {
+  display:none;
+  padding:18px;
+  background:#eef5f0;
+  border-radius:8px;
+  margin-top:15px;
+}
+.revision li {margin-bottom:14px}
+.completion {
+  text-align:center;
+  background:#f3f7f4;
+  border:1px solid #d4e6d9;
+  padding:25px;
+  border-radius:10px;
+}
+.navigation {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:25px 0;
+}
+.navigation a {
+  text-decoration:none;
+  background:var(--navy);
+  color:white;
+  padding:12px 18px;
+  border-radius:6px;
+  font-weight:bold;
+}
+footer {
+  background:var(--navy);
+  color:#dce5ee;
+  text-align:center;
+  padding:30px 15px;
+  margin-top:50px;
+  font-size:13px;
+}
+@media(max-width:850px) {
+  .container {grid-template-columns:1fr}
+  .sidebar {position:static}
+  .hero h1 {font-size:29px}
+}
+@media(max-width:550px) {
+  .lesson {padding:20px}
+  .hero {padding:45px 6%}
+  table {font-size:12px}
+  th,td {padding:8px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <a href="index.html">Home</a>
+</header>
+
+<div class="top">
+  <a href="psychology-home.html">← Psychology Homepage</a>
+  <a href="psychology-module-2.html">Module 2 →</a>
+</div>
+
+<section class="hero">
+  <span class="tag">PSYCHOLOGY · MODULE 1</span>
+  <h1>Introduction, Meaning and Historical Development of Psychology</h1>
+  <p>
+    An introduction to the scientific study of human and animal behaviour,
+    mental processes and the historical development of psychology as an
+    independent academic discipline.
+  </p>
+  <small>FIRST YEAR · LAWBRIDGE ZAMBIA</small>
+</section>
+
+<div class="container">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <a href="#objectives">Learning Objectives</a>
+  <a href="#lesson1">1. Meaning of Psychology</a>
+  <a href="#lesson2">2. Definitions of Psychology</a>
+  <a href="#lesson3">3. Nature and Characteristics</a>
+  <a href="#lesson4">4. Scope of Psychology</a>
+  <a href="#lesson5">5. Historical Origins</a>
+  <a href="#lesson6">6. Wilhelm Wundt</a>
+  <a href="#lesson7">7. Introspection</a>
+  <a href="#lesson8">8. Development of Psychology</a>
+  <a href="#summary">Module Summary</a>
+  <a href="#revision">Revision Questions</a>
+  <a href="#assessment">Knowledge Assessment</a>
+  <a href="#completion">Complete Module</a>
+
+  <div class="progress-wrap">
+    <strong style="font-size:13px">Module Progress</strong>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-label" id="progressLabel">0% completed</div>
+  </div>
+</aside>
+
+<main class="content">
+
+<section class="lesson" id="objectives">
+<h2>Learning Objectives</h2>
+
+<p>By the end of this module, students should be able to:</p>
+
+<ul>
+<li>Define psychology and explain its meaning.</li>
+<li>Distinguish between behaviour and mental processes.</li>
+<li>Explain the historical development of the definition of psychology.</li>
+<li>Discuss the contributions of important psychologists to its definition.</li>
+<li>Explain the nature and scientific characteristics of psychology.</li>
+<li>Identify the general scope of psychology.</li>
+<li>Explain the philosophical and physiological foundations of psychology.</li>
+<li>Discuss Wilhelm Wundt's contribution to the establishment of psychology.</li>
+<li>Explain introspection and its limitations.</li>
+</ul>
+</section>
+
+<section class="lesson" id="lesson1">
+<h2>LESSON 1: MEANING OF PSYCHOLOGY</h2>
+
+<h3>1.1 Introduction</h3>
+
+<p>
+Psychology is one of the academic disciplines concerned with understanding
+human behaviour and mental processes. It seeks to explain why individuals
+think, feel, learn and behave in particular ways.
+</p>
+
+<p>
+Human beings do not always behave in the same manner. An individual may
+respond differently to the same situation depending on personal experiences,
+emotions, knowledge, environment and other influencing factors.
+</p>
+
+<p>
+For example, two students may receive the same examination results.
+One may become excited and celebrate, while another may become disappointed.
+Psychology seeks to understand the mental and behavioural factors that
+contribute to such differences.
+</p>
+
+<div class="definition">
+<strong>Definition:</strong><br>
+Psychology is the scientific study of behaviour and mental processes.
+</div>
+
+<h3>1.2 Origin of the Word Psychology</h3>
+
+<p>
+The word psychology originates from two Greek words:
+</p>
+
+<ul>
+<li><strong>Psyche:</strong> Meaning soul.</li>
+<li><strong>Logos:</strong> Meaning study or knowledge.</li>
+</ul>
+
+<p>
+Therefore, the original literal meaning of psychology was the study of the
+soul.
+</p>
+
+<p>
+However, the meaning of psychology changed as scholars developed different
+ways of understanding and studying human experience. The soul was difficult
+to define and investigate through scientific methods. This led to other
+definitions focusing on the mind, consciousness and eventually behaviour.
+</p>
+
+<h3>1.3 Behaviour</h3>
+
+<p>
+Behaviour refers to observable actions and reactions displayed by an
+individual or animal. It includes the activities through which an organism
+responds to its environment.
+</p>
+
+<p>Examples include:</p>
+
+<ul>
+<li>Speaking and communicating.</li>
+<li>Walking and running.</li>
+<li>Smiling and crying.</li>
+<li>Facial expressions.</li>
+<li>Responding to questions.</li>
+<li>Displaying anger or excitement through observable actions.</li>
+</ul>
+
+<p>
+Behaviour can be studied by observing what an individual does and examining
+the circumstances in which the behaviour occurs.
+</p>
+
+<h3>1.4 Mental Processes</h3>
+
+<p>
+Mental processes refer to internal activities of the mind. Unlike ordinary
+observable behaviour, these processes cannot always be directly seen by
+another person.
+</p>
+
+<p>Examples include:</p>
+
+<ul>
+<li><strong>Thinking:</strong> The mental activity involved in considering
+ideas and information.</li>
+<li><strong>Remembering:</strong> The process of retaining and recalling
+information.</li>
+<li><strong>Feeling:</strong> Experiencing emotions such as happiness,
+sadness, fear and anger.</li>
+<li><strong>Perception:</strong> Interpreting information received through
+the senses.</li>
+<li><strong>Learning:</strong> Acquiring knowledge, skills or behaviour
+through experience.</li>
+</ul>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+A student is asked a difficult question in class. The student thinks about
+the answer, remembers information from previous lessons and eventually
+raises a hand to respond.
+
+The thinking and remembering are mental processes, while raising the hand
+and speaking are observable behaviours.
+</div>
+
+<h3>1.5 Difference Between Behaviour and Mental Processes</h3>
+
+<table>
+<tr>
+<th>Behaviour</th>
+<th>Mental Processes</th>
+</tr>
+<tr>
+<td>Refers to observable actions and reactions.</td>
+<td>Refers to internal mental activities.</td>
+</tr>
+<tr>
+<td>Can often be directly observed.</td>
+<td>Cannot usually be directly observed by another person.</td>
+</tr>
+<tr>
+<td>Examples include walking, speaking and smiling.</td>
+<td>Examples include thinking, remembering and perceiving.</td>
+</tr>
+<tr>
+<td>Can be recorded through observation.</td>
+<td>Can be investigated through methods such as experiments and carefully designed assessments.</td>
+</tr>
+</table>
+
+<p>
+Both behaviour and mental processes are important because an understanding
+of human beings requires attention to what people do as well as what happens
+within their minds.
+</p>
+</section>
+
+<section class="lesson" id="lesson2">
+<h2>LESSON 2: DEFINITIONS AND DEVELOPMENT OF PSYCHOLOGY</h2>
+
+<h3>2.1 Psychology as the Study of the Soul</h3>
+
+<p>
+The earliest definition of psychology described it as the study of the soul.
+Early philosophers were interested in understanding the nature of human
+existence and the relationship between the soul and the body.
+</p>
+
+<p>
+However, the soul was difficult to define and there was no clear scientific
+method for examining it. This created difficulties in treating psychology
+as an independent scientific discipline.
+</p>
+
+<h3>2.2 Psychology as the Study of the Mind</h3>
+
+<p>
+As scholars moved away from defining psychology exclusively in terms of
+the soul, some began to describe it as the study of the mind.
+</p>
+
+<p>
+The mind was considered responsible for activities such as thinking,
+remembering, reasoning and feeling.
+</p>
+
+<p>
+Although this definition was more developed, it also presented difficulties.
+The mind could not be directly observed, and scholars disagreed about its
+nature and how it could be scientifically investigated.
+</p>
+
+<h3>2.3 Psychology as the Study of Consciousness</h3>
+
+<p>
+Another historical definition described psychology as the study of
+consciousness.
+</p>
+
+<p>
+Consciousness refers to awareness of one's thoughts, feelings, sensations
+and surroundings.
+</p>
+
+<p>
+Under this definition, psychologists attempted to understand conscious
+experiences through introspection, which involved examining and reporting
+one's own inner experiences.
+</p>
+
+<p>
+This approach was associated with early experimental psychology, particularly
+the work of Wilhelm Wundt.
+</p>
+
+<h3>2.4 Psychology as the Study of Behaviour</h3>
+
+<p>
+The development of behaviourism brought greater attention to observable
+actions and reactions.
+</p>
+
+<p>
+Behaviourists argued that psychology should concentrate on behaviour that
+could be observed and studied systematically rather than relying entirely
+on private experiences.
+</p>
+
+<p>
+This approach helped strengthen the scientific investigation of behaviour.
+However, focusing only on observable behaviour could leave important mental
+processes unexplained.
+</p>
+
+<h3>2.5 The Modern Definition</h3>
+
+<div class="definition">
+<strong>Modern definition:</strong><br>
+Psychology is the scientific study of behaviour and mental processes.
+</div>
+
+<p>
+This definition combines the two important areas of psychological study.
+It recognises observable behaviour while also recognising internal
+activities such as thinking, feeling, remembering and learning.
+</p>
+
+<h3>2.6 Important Definitions by Psychologists</h3>
+
+<h3>William McDougall</h3>
+
+<p>
+William McDougall described psychology as a science that aims to provide
+better understanding and control of the behaviour of the organism as a
+whole.
+</p>
+
+<p><strong>Explanation:</strong> His definition emphasises the importance
+of understanding the entire organism rather than examining isolated
+actions. It also recognises that psychological knowledge can help explain
+and influence behaviour.
+</p>
+
+<h3>John B. Watson</h3>
+
+<p>
+John B. Watson defined psychology as the science of behaviour, taking into
+account both human and animal behaviour.
+</p>
+
+<p><strong>Explanation:</strong> Watson was an important figure in
+behaviourism. He emphasised observable behaviour and argued that psychology
+should use objective scientific methods.
+</p>
+
+<h3>N. L. Munn</h3>
+
+<p>
+N. L. Munn emphasised that psychology is a science and that a properly
+trained psychologist should use scientific methods and information
+obtained through scientific investigations.
+</p>
+
+<p><strong>Explanation:</strong> His definition highlights the importance
+of scientific training, research and evidence in psychological practice.
+</p>
+
+<table>
+<tr>
+<th>Psychologist</th>
+<th>Main emphasis</th>
+</tr>
+<tr>
+<td>William McDougall</td>
+<td>Understanding and control of the behaviour of the organism as a whole.</td>
+</tr>
+<tr>
+<td>John B. Watson</td>
+<td>Scientific study of observable behaviour in humans and animals.</td>
+</tr>
+<tr>
+<td>N. L. Munn</td>
+<td>Scientific methods and findings from research.</td>
+</tr>
+</table>
+
+<div class="warning">
+<strong>Important for examinations:</strong><br>
+Be able to explain the historical development of psychology from the study
+of the soul, to the mind, consciousness, behaviour and the modern study of
+behaviour and mental processes. Do not confuse these historical definitions
+with the modern definition.
+</div>
+</section>
+
+<section class="lesson" id="lesson3">
+<h2>LESSON 3: NATURE AND CHARACTERISTICS OF PSYCHOLOGY</h2>
+
+<h3>3.1 Psychology as a Science</h3>
+
+<p>
+Psychology is regarded as a science because it uses systematic methods of
+investigation to study behaviour and mental processes.
+</p>
+
+<p>
+Psychologists do not simply rely on personal opinions or assumptions.
+They use observation, experiments, research and the analysis of evidence
+to investigate psychological questions.
+</p>
+
+<h3>3.2 Major Characteristics</h3>
+
+<p><strong>1. Psychology is systematic.</strong></p>
+<p>
+Psychological investigations follow organised procedures. Researchers
+identify questions, collect information, analyse evidence and draw
+conclusions.
+</p>
+
+<p><strong>2. Psychology is concerned with behaviour.</strong></p>
+<p>
+It examines observable actions and reactions in both human beings and
+animals.
+</p>
+
+<p><strong>3. Psychology studies mental processes.</strong></p>
+<p>
+It investigates internal activities such as memory, thinking, perception,
+learning and emotions.
+</p>
+
+<p><strong>4. Psychology uses scientific methods.</strong></p>
+<p>
+Psychologists use research methods to investigate questions and develop
+evidence-based explanations.
+</p>
+
+<p><strong>5. Psychology studies individuals and their environment.</strong></p>
+<p>
+Human behaviour is influenced by experiences and environmental conditions.
+Psychologists therefore examine how individuals interact with their
+surroundings.
+</p>
+
+<p><strong>6. Psychology studies both humans and animals.</strong></p>
+<p>
+Psychological research has examined behaviour in humans and animals to
+understand learning and other behavioural processes.
+</p>
+
+<h3>3.3 Importance of Scientific Investigation</h3>
+
+<p>
+Scientific investigation helps psychologists distinguish evidence-based
+conclusions from assumptions. It also allows researchers to examine whether
+an explanation is supported by available evidence.
+</p>
+
+<div class="example">
+<strong>Example:</strong><br>
+A teacher observes that several learners are performing poorly in class.
+Instead of immediately concluding that the learners are lazy, a psychological
+investigation may examine their learning experiences, attention, memory,
+motivation and other relevant factors.
+</div>
+
+<h3>3.4 Is Psychology a Natural Science or a Social Science?</h3>
+
+<p>
+Psychology has connections with both natural and social sciences.
+</p>
+
+<p>
+Its relationship with natural sciences is demonstrated by its examination
+of the brain, nervous system and other biological processes. Its relationship
+with social sciences is demonstrated by its investigation of human behaviour
+and the influence of society and the environment.
+</p>
+
+<p>
+Therefore, psychology draws knowledge and research methods from different
+fields to understand behaviour and mental processes.
+</p>
+</section>
+
+<section class="lesson" id="lesson4">
+<h2>LESSON 4: SCOPE OF PSYCHOLOGY</h2>
+
+<h3>4.1 Meaning of Scope</h3>
+
+<p>
+The scope of psychology refers to the range of subjects, issues and areas
+that psychology investigates.
+</p>
+
+<p>
+Psychology covers a wide range of human and animal experiences. It examines
+behaviour and mental processes from different levels, including individual
+experiences, biological processes and social influences.
+</p>
+
+<h3>4.2 Major Areas Covered by Psychology</h3>
+
+<p><strong>1. Behaviour:</strong> The study of actions and reactions displayed
+by individuals and animals.</p>
+
+<p><strong>2. Mental processes:</strong> The investigation of thinking,
+memory, perception, learning and emotions.</p>
+
+<p><strong>3. Biological processes:</strong> The examination of how the
+brain, nervous system and other bodily processes influence behaviour.</p>
+
+<p><strong>4. Individual differences:</strong> The study of differences
+between people in their behaviour, experiences and responses.</p>
+
+<p><strong>5. Learning and development:</strong> The investigation of how
+individuals acquire knowledge, skills and behaviours over time.</p>
+
+<p><strong>6. Social influences:</strong> The examination of how other
+people, groups and social environments influence behaviour.</p>
+
+<h3>4.3 Psychology in Everyday Life</h3>
+
+<p>
+Psychological knowledge is relevant to ordinary activities and interactions.
+It can help people understand learning, communication, decision-making,
+motivation and relationships.
+</p>
+
+<div class="example">
+<strong>Example:</strong><br>
+In an educational environment, psychology can help a teacher understand
+why learners have different levels of attention and why some teaching
+methods are more effective for certain learners than others.
+</div>
+
+<p>
+The scope of psychology is broad because human behaviour is influenced by
+many interacting factors.
+</p>
+
+<div class="warning">
+The specific specialised branches of psychology will be developed further
+in later lessons and modules. This section introduces the general scope
+of the discipline.
+</div>
+</section>
+
+<section class="lesson" id="lesson5">
+<h2>LESSON 5: HISTORICAL ORIGINS OF PSYCHOLOGY</h2>
+
+<h3>5.1 Introduction to the History of Psychology</h3>
+
+<p>
+Psychology did not begin as an independent scientific discipline. Its
+earliest foundations can be traced to philosophical and physiological
+investigations into human existence, the mind and the body.
+</p>
+
+<p>
+For many centuries, thinkers attempted to understand questions concerning
+human thought, knowledge, consciousness and behaviour.
+</p>
+
+<p>
+The study of psychology gradually developed as scholars introduced more
+systematic ways of investigating these questions.
+</p>
+
+<h3>5.2 Early Philosophical Foundations</h3>
+
+<p>
+Ancient civilisations, including those of Egypt, Greece, China, Persia
+and India, contributed to early thinking about human existence and the
+mind.
+</p>
+
+<p>
+Philosophers asked questions such as:
+</p>
+
+<ul>
+<li>What is the nature of the human mind?</li>
+<li>How do human beings acquire knowledge?</li>
+<li>What is the relationship between the mind and body?</li>
+<li>Why do individuals behave differently?</li>
+<li>How do people understand the world around them?</li>
+</ul>
+
+<p>
+These questions formed part of the intellectual background from which
+psychology eventually developed.
+</p>
+
+<h3>5.3 René Descartes and Dualism</h3>
+
+<p>
+René Descartes was a French philosopher associated with the idea of
+dualism.
+</p>
+
+<p>
+Dualism is the view that the mind and body are two distinct entities
+that interact to form human experience.
+</p>
+
+<p>
+This idea contributed to philosophical discussions about the relationship
+between mental experience and physical processes.
+</p>
+
+<div class="example">
+<strong>Illustration:</strong><br>
+When an individual touches a hot object, the body responds physically,
+while the individual also experiences the sensation of pain. Questions
+about the relationship between bodily activity and conscious experience
+illustrate the type of issue explored in discussions of mind-body relations.
+</div>
+
+<h3>5.4 Contribution of Physiology</h3>
+
+<p>
+Physiology is concerned with the functioning of the body and its organs.
+Research into the brain, nervous system and bodily responses contributed
+to the scientific development of psychology.
+</p>
+
+<p>
+Physiological research helped demonstrate that mental experiences and
+behaviour are closely related to bodily processes.
+</p>
+
+<p>
+This provided a foundation for the investigation of psychological
+phenomena through scientific methods.
+</p>
+
+<h3>5.5 The Emergence of Psychology as an Independent Discipline</h3>
+
+<p>
+During the nineteenth century, scholars increasingly applied experimental
+methods to questions about human experience and behaviour.
+</p>
+
+<p>
+Psychology gradually became recognised as a separate scientific discipline
+rather than remaining entirely within philosophy and physiology.
+</p>
+
+<p>
+A major milestone in this development was the establishment of the first
+psychology laboratory by Wilhelm Wundt in 1879 at the University of Leipzig
+in Germany.
+</p>
+</section>
+
+<section class="lesson" id="lesson6">
+<h2>LESSON 6: WILHELM WUNDT AND THE ESTABLISHMENT OF SCIENTIFIC PSYCHOLOGY</h2>
+
+<h3>6.1 Who Was Wilhelm Wundt?</h3>
+
+<p>
+Wilhelm Wundt was a German physiologist and psychologist who played an
+important role in establishing psychology as an independent scientific
+discipline.
+</p>
+
+<p>
+He is widely associated with the beginning of experimental psychology.
+His work focused particularly on the scientific investigation of
+consciousness and human experience.
+</p>
+
+<h3>6.2 Establishment of the First Psychology Laboratory</h3>
+
+<p>
+In 1879, Wundt established the first psychology laboratory at the
+University of Leipzig in Germany.
+</p>
+
+<p>
+This event is commonly recognised as the beginning of psychology as a
+separate experimental scientific discipline.
+</p>
+
+<p>
+Before this development, many questions about the mind were investigated
+mainly through philosophical discussion. Wundt introduced a more
+systematic experimental approach.
+</p>
+
+<h3>6.3 Wundt's Contribution to Psychology</h3>
+
+<ul>
+<li>He established the first psychology laboratory in 1879.</li>
+<li>He promoted the experimental investigation of psychological processes.</li>
+<li>He studied human consciousness and experience.</li>
+<li>He developed systematic procedures for examining conscious experiences.</li>
+<li>His work contributed to the development of psychology as an independent discipline.</li>
+</ul>
+
+<h3>6.4 Why Wundt Is Important</h3>
+
+<p>
+Wundt's contribution was important because he helped move psychology
+towards experimental research. His laboratory provided a setting in
+which psychological questions could be investigated using organised
+scientific procedures.
+</p>
+
+<div class="definition">
+<strong>Key examination fact:</strong><br>
+Wilhelm Wundt established the first psychology laboratory at the
+University of Leipzig, Germany, in 1879.
+</div>
+
+<h3>6.5 The Importance of His Work</h3>
+
+<p>
+Wundt's work helped establish the idea that psychological experiences
+could be investigated systematically. It also influenced the later
+development of different schools and approaches to psychology.
+</p>
+
+<p>
+Although some of his methods were later criticised, his historical
+contribution to the establishment of experimental psychology remains
+significant.
+</p>
+</section>
+
+<section class="lesson" id="lesson7">
+<h2>LESSON 7: INTROSPECTION AND EARLY PSYCHOLOGICAL RESEARCH</h2>
+
+<h3>7.1 Meaning of Introspection</h3>
+
+<div class="definition">
+<strong>Introspection</strong> is the process of looking inward and
+examining one's own thoughts, feelings, sensations and conscious
+experiences.
+</div>
+
+<p>
+Introspection was an important method associated with early experimental
+psychology, particularly the work of Wilhelm Wundt.
+</p>
+
+<h3>7.2 How Introspection Worked</h3>
+
+<p>
+In introspective investigations, individuals were asked to examine and
+report their own conscious experiences under controlled conditions.
+</p>
+
+<p>
+For example, a researcher might present a particular stimulus to a
+participant and ask the participant to describe the sensations or
+experiences that followed.
+</p>
+
+<p>
+The purpose was to investigate conscious experience in a systematic
+manner.
+</p>
+
+<h3>7.3 Example of Introspection</h3>
+
+<div class="example">
+A researcher presents a participant with an object and asks the participant
+to describe the sensations experienced when viewing it.
+
+The participant may report its colour, shape and other conscious
+experiences.
+
+The researcher records and examines these reports as part of the
+investigation.
+</div>
+
+<h3>7.4 Limitations of Introspection</h3>
+
+<p>
+Although introspection contributed to the early development of psychology,
+it had several limitations.
+</p>
+
+<ul>
+<li><strong>Subjectivity:</strong> Individuals may describe the same
+experience differently.</li>
+<li><strong>Individual differences:</strong> People's experiences and
+interpretations may vary.</li>
+<li><strong>Limited verification:</strong> Another researcher may find it
+difficult to independently verify a person's private experience.</li>
+<li><strong>Reporting difficulties:</strong> Individuals may not always
+accurately describe their internal experiences.</li>
+</ul>
+
+<h3>7.5 Importance of Introspection in Psychology</h3>
+
+<p>
+Despite its limitations, introspection played an important historical
+role in the development of psychology. It encouraged systematic
+investigation of conscious experiences and contributed to early
+experimental research.
+</p>
+
+<p>
+The limitations of introspection also encouraged psychologists to
+develop and use other research methods.
+</p>
+</section>
+
+<section class="lesson" id="lesson8">
+<h2>LESSON 8: DEVELOPMENT OF PSYCHOLOGY AS A SCIENCE</h2>
+
+<h3>8.1 Changes in Psychological Investigation</h3>
+
+<p>
+As psychology developed, scholars disagreed about which aspects of human
+experience should be studied and which research methods were most
+appropriate.
+</p>
+
+<p>
+Some researchers concentrated on observable behaviour, while others
+continued investigating mental processes and consciousness.
+</p>
+
+<h3>8.2 Development of Behaviourism</h3>
+
+<p>
+Behaviourism emerged during the early twentieth century. It emphasised
+the scientific study of observable behaviour.
+</p>
+
+<p>
+Behaviourists criticised methods that depended heavily on subjective
+reports of internal experiences. They preferred observable and measurable
+behaviour.
+</p>
+
+<p>
+John B. Watson became an important figure in the development of this
+approach.
+</p>
+
+<h3>8.3 The Cognitive Revolution</h3>
+
+<p>
+During the 1960s, psychologists increasingly returned to the investigation
+of internal mental processes.
+</p>
+
+<p>
+The cognitive approach examined processes such as memory, attention,
+thinking, perception and problem-solving.
+</p>
+
+<p>
+Researchers used experiments to investigate these processes even though
+they could not always be directly observed.
+</p>
+
+<h3>8.4 Development of Biological Research</h3>
+
+<p>
+Advances in biological and technological research increased psychologists'
+ability to investigate the relationship between the brain and behaviour.
+</p>
+
+<p>
+Brain imaging and genetic research provided additional ways of examining
+biological influences on psychological processes.
+</p>
+
+<h3>8.5 Why Psychology Has Different Approaches</h3>
+
+<p>
+Human behaviour is complex. Individuals may behave differently even when
+they experience similar circumstances.
+</p>
+
+<p>
+No single method or explanation necessarily accounts for every aspect
+of human behaviour. This contributed to the development of different
+approaches and perspectives.
+</p>
+
+<p>
+These approaches will be examined in detail in Module 2 and Module 3.
+</p>
+</section>
+
+<section class="lesson" id="summary">
+<h2>MODULE 1: SUMMARY</h2>
+
+<p>
+This module introduced psychology as the scientific study of behaviour
+and mental processes. It examined the historical development of the
+discipline and the contributions of important early thinkers.
+</p>
+
+<h3>Key Points to Remember</h3>
+
+<ul>
+<li>Psychology is the scientific study of behaviour and mental processes.</li>
+<li>Psyche means soul, while logos means study.</li>
+<li>Behaviour refers to observable actions and reactions.</li>
+<li>Mental processes include thinking, feeling, remembering and perceiving.</li>
+<li>Historical definitions progressed from the study of the soul to the
+mind, consciousness and behaviour.</li>
+<li>William McDougall emphasised understanding and control of the behaviour
+of the organism as a whole.</li>
+<li>John B. Watson emphasised the science of behaviour.</li>
+<li>N. L. Munn emphasised scientific methods and research findings.</li>
+<li>Psychology has roots in philosophy and physiology.</li>
+<li>René Descartes is associated with dualism.</li>
+<li>Wilhelm Wundt established the first psychology laboratory in 1879
+at the University of Leipzig.</li>
+<li>Introspection involves examining one's own conscious experiences.</li>
+<li>Behaviourism and cognitive psychology represent important developments
+in the history of psychological investigation.</li>
+</ul>
+
+<div class="definition">
+<strong>Most important definition to memorise:</strong><br>
+Psychology is the scientific study of behaviour and mental processes.
+</div>
+</section>
+
+<section class="lesson revision" id="revision">
+<h2>REVISION QUESTIONS</h2>
+
+<p>Answer the following questions after studying the module.</p>
+
+<h3>Section A: Short Answer Questions</h3>
+
+<ol>
+<li>Define psychology.</li>
+<li>Explain the origin of the word psychology.</li>
+<li>Distinguish between behaviour and mental processes.</li>
+<li>Explain the historical development of the definition of psychology.</li>
+<li>What did William McDougall emphasise in his definition of psychology?</li>
+<li>Explain John B. Watson's contribution to the definition of psychology.</li>
+<li>What is the significance of N. L. Munn's definition?</li>
+<li>Explain why psychology is regarded as a science.</li>
+<li>What is meant by the scope of psychology?</li>
+<li>Explain the contribution of philosophy to the development of psychology.</li>
+<li>What is dualism, and who is associated with it?</li>
+<li>Who established the first psychology laboratory?</li>
+<li>In which year and at which university was the laboratory established?</li>
+<li>Define introspection and explain its limitations.</li>
+<li>Explain why psychology developed different approaches to the study
+of behaviour.</li>
+</ol>
+
+<h3>Section B: Essay Questions</h3>
+
+<ol>
+<li>
+Discuss the historical development of psychology from the study of
+the soul to the modern scientific study of behaviour and mental processes.
+</li>
+<li>
+Examine the contributions of Wilhelm Wundt to the establishment of
+psychology as an independent scientific discipline.
+</li>
+<li>
+Explain the nature and characteristics of psychology as a scientific
+discipline.
+</li>
+<li>
+Discuss the meaning of psychology and examine the definitions provided
+by William McDougall, John B. Watson and N. L. Munn.
+</li>
+<li>
+Explain the importance of introspection in early psychological research
+and discuss its limitations.
+</li>
+</ol>
+</section>
+
+<section class="lesson" id="assessment">
+<h2>MODULE 1: KNOWLEDGE ASSESSMENT</h2>
+
+<p>
+Test your understanding of this module. Select one answer for each
+question and submit your responses to see your result.
+</p>
+
+<div id="quiz">
+
+<div class="question" data-answer="b">
+<strong>1. Psychology is best defined as:</strong>
+<label><input type="radio" name="q1" value="a"> The study of the soul only</label>
+<label><input type="radio" name="q1" value="b"> The scientific study of behaviour and mental processes</label>
+<label><input type="radio" name="q1" value="c"> The study of society alone</label>
+<label><input type="radio" name="q1" value="d"> The study of the human body only</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="c">
+<strong>2. The Greek word psyche means:</strong>
+<label><input type="radio" name="q2" value="a"> Knowledge</label>
+<label><input type="radio" name="q2" value="b"> Study</label>
+<label><input type="radio" name="q2" value="c"> Soul</label>
+<label><input type="radio" name="q2" value="d"> Behaviour</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="a">
+<strong>3. Which psychologist established the first psychology laboratory?</strong>
+<label><input type="radio" name="q3" value="a"> Wilhelm Wundt</label>
+<label><input type="radio" name="q3" value="b"> Sigmund Freud</label>
+<label><input type="radio" name="q3" value="c"> John B. Watson</label>
+<label><input type="radio" name="q3" value="d"> William James</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="d">
+<strong>4. In which year was the first psychology laboratory established?</strong>
+<label><input type="radio" name="q4" value="a"> 1870</label>
+<label><input type="radio" name="q4" value="b"> 1889</label>
+<label><input type="radio" name="q4" value="c"> 1890</label>
+<label><input type="radio" name="q4" value="d"> 1879</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="b">
+<strong>5. Introspection refers to:</strong>
+<label><input type="radio" name="q5" value="a"> Observing another person's physical movements only</label>
+<label><input type="radio" name="q5" value="b"> Examining one's own conscious experiences</label>
+<label><input type="radio" name="q5" value="c"> Studying society and institutions</label>
+<label><input type="radio" name="q5" value="d"> Measuring body temperature</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="c">
+<strong>6. Who is associated with the concept of dualism?</strong>
+<label><input type="radio" name="q6" value="a"> N. L. Munn</label>
+<label><input type="radio" name="q6" value="b"> B. F. Skinner</label>
+<label><input type="radio" name="q6" value="c"> René Descartes</label>
+<label><input type="radio" name="q6" value="d"> Albert Bandura</label>
+<div class="feedback"></div>
+</div>
+
+<button type="button" id="submitQuiz" onclick="markQuiz()">Submit Assessment</button>
+<button type="button" onclick="resetQuiz()">Try Again</button>
+
+<div class="result" id="quizResult"></div>
+
+</div>
+</section>
+
+<section class="lesson" id="completion">
+<h2>MODULE COMPLETION</h2>
+
+<div class="completion">
+<h3 id="completionTitle">Have you completed Module 1?</h3>
+<p>
+Make sure you have studied all the lessons, attempted the revision
+questions and completed the knowledge assessment.
+</p>
+
+<button id="completeBtn" onclick="completeModule()">
+Mark Module 1 as Complete
+</button>
+
+<p id="completionMessage"></p>
+</div>
+
+<div class="navigation">
+<a href="psychology-home.html">← Course Homepage</a>
+<a href="psychology-module-2.html">Next: Module 2 →</a>
+</div>
+</section>
+
+</main>
+</div>
+
+<footer>
+<strong>LAWBRIDGE ZAMBIA</strong>
+<p>Learn the Law. Understand Justice.</p>
+<p>Psychology · Module 1</p>
+</footer>
+
+<script>
+const STORAGE_KEY = "lawbridge_psychology_done";
+const MODULE_NUMBER = 1;
+
+function getCompleted() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    return Array.isArray(saved) ? saved : [];
+  } catch {
+    return [];
+  }
+}
+
+function updateProgress() {
+  const completed = getCompleted();
+  const done = completed.includes(MODULE_NUMBER);
+  const fill = document.getElementById("progressFill");
+  const label = document.getElementById("progressLabel");
+
+  fill.style.width = done ? "100%" : "0%";
+  label.textContent = done ? "Module completed" : "0% completed";
+
+  const btn = document.getElementById("completeBtn");
+  const message = document.getElementById("completionMessage");
+
+  if (done) {
+    btn.textContent = "Module Completed ✓";
+    btn.disabled = true;
+    message.textContent = "Your completion has been saved on this device.";
+    document.getElementById("completionTitle").textContent =
+      "Module 1 Successfully Completed";
+  }
+}
+
+function completeModule() {
+  const completed = getCompleted();
+
+  if (!completed.includes(MODULE_NUMBER)) {
+    completed.push(MODULE_NUMBER);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(completed));
+  }
+
+  updateProgress();
+}
+
+function markQuiz() {
+  const questions = document.querySelectorAll(".question");
+  let score = 0;
+  let unanswered = 0;
+
+  questions.forEach((question, index) => {
+    const selected = question.querySelector("input:checked");
+    const correct = question.dataset.answer;
+    const feedback = question.querySelector(".feedback");
+
+    if (!selected) {
+      unanswered++;
+      feedback.textContent = "Not answered.";
+      feedback.style.color = "#a15c13";
+    } else if (selected.value === correct) {
+      score++;
+      feedback.textContent = "Correct!";
+      feedback.style.color = "#16794b";
+    } else {
+      feedback.textContent =
+        "Incorrect. Correct answer: " +
+        question.querySelector('input[value="' + correct + '"]').parentElement.textContent.trim();
+      feedback.style.color = "#b3261e";
+    }
+  });
+
+  const result = document.getElementById("quizResult");
+  result.style.display = "block";
+
+  const percentage = Math.round((score / questions.length) * 100);
+
+  result.innerHTML =
+    "<h3>Assessment Result</h3>" +
+    "<p><strong>Score:</strong> " + score + " / " + questions.length + "</p>" +
+    "<p><strong>Percentage:</strong> " + percentage + "%</p>" +
+    "<p><strong>Unanswered:</strong> " + unanswered + "</p>" +
+    "<p>" +
+    (percentage >= 50
+      ? "Good work! You have achieved the assessment pass mark."
+      : "Keep studying the module and try again.") +
+    "</p>";
+}
+
+function resetQuiz() {
+  document.querySelectorAll("#quiz input").forEach(input => {
+    input.checked = false;
+  });
+
+  document.querySelectorAll(".feedback").forEach(feedback => {
+    feedback.textContent = "";
+  });
+
+  document.getElementById("quizResult").style.display = "none";
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>
