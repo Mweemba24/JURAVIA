@@ -1,0 +1,2063 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology Module 2 | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+ --navy:#10243a;
+ --navy2:#183751;
+ --gold:#d4a83f;
+ --light:#f4f6f9;
+ --text:#243447;
+ --muted:#66778a;
+ --white:#fff;
+ --border:#e0e6ed;
+ --green:#16794b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{
+ margin:0;
+ font-family:Arial,Helvetica,sans-serif;
+ background:var(--light);
+ color:var(--text);
+ line-height:1.75;
+}
+header{
+ background:var(--navy);
+ color:white;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+}
+.brand{font-size:21px;font-weight:bold;letter-spacing:1px}
+.brand span{color:var(--gold)}
+header a,.top a{
+ color:white;text-decoration:none;font-size:14px
+}
+.top{
+ background:white;padding:13px 7%;
+ display:flex;justify-content:space-between;
+ flex-wrap:wrap;gap:12px;
+ border-bottom:1px solid var(--border)
+}
+.top a{color:var(--navy);font-weight:bold}
+.hero{
+ background:linear-gradient(120deg,var(--navy),var(--navy2));
+ color:white;padding:60px 7%
+}
+.tag{
+ display:inline-block;background:#35485c;
+ color:#f2cd78;padding:6px 13px;
+ border-radius:20px;font-size:12px;font-weight:bold;
+ letter-spacing:1px
+}
+.hero h1{font-size:36px;line-height:1.25;max-width:850px}
+.hero p{max-width:780px;color:#dce5ee}
+.hero small{color:#e7c36e}
+.container{
+ max-width:1250px;margin:35px auto;padding:0 20px;
+ display:grid;grid-template-columns:260px 1fr;
+ gap:28px;align-items:start
+}
+.sidebar{
+ background:white;padding:22px;border-radius:12px;
+ border:1px solid var(--border);
+ position:sticky;top:15px
+}
+.sidebar h3{margin-top:0;color:var(--navy);font-size:17px}
+.sidebar a{
+ display:block;color:#43566b;text-decoration:none;
+ padding:8px 10px;border-radius:6px;
+ font-size:13px;border-left:3px solid transparent
+}
+.sidebar a:hover{
+ background:#f0f4f8;border-left-color:var(--gold)
+}
+.progress-wrap{margin-top:22px}
+.progress-track{
+ background:#e8edf2;height:9px;border-radius:20px;overflow:hidden
+}
+.progress-fill{
+ height:100%;width:0;background:var(--green);transition:.3s
+}
+.progress-label{font-size:12px;color:var(--muted)}
+.content{min-width:0}
+.lesson{
+ background:white;padding:30px;margin-bottom:23px;
+ border-radius:12px;border:1px solid var(--border)
+}
+.lesson h2{
+ color:var(--navy);font-size:24px;margin-top:0;
+ border-bottom:2px solid var(--gold);padding-bottom:12px
+}
+.lesson h3{color:var(--navy2);margin-top:27px}
+.lesson p{margin:12px 0}
+.lesson li{margin-bottom:9px}
+.definition{
+ background:#eef3f8;border-left:4px solid var(--gold);
+ padding:17px 20px;margin:20px 0;border-radius:5px
+}
+.example{
+ background:#f0f8f3;border-left:4px solid var(--green);
+ padding:16px 20px;margin:18px 0;border-radius:5px
+}
+.warning{
+ background:#fff8e9;border-left:4px solid #d69c29;
+ padding:16px 20px;margin:18px 0;border-radius:5px
+}
+table{
+ width:100%;border-collapse:collapse;margin:20px 0;font-size:14px
+}
+th,td{
+ padding:13px;border:1px solid var(--border);
+ text-align:left;vertical-align:top
+}
+th{background:var(--navy);color:white}
+tr:nth-child(even){background:#f7f9fb}
+.school{
+ border:1px solid var(--border);
+ border-radius:8px;padding:17px;margin:18px 0
+}
+.school h3{margin-top:0}
+.question{
+ padding:17px;border:1px solid var(--border);
+ border-radius:8px;margin:15px 0
+}
+.question label{
+ display:block;padding:7px 10px;margin:5px 0;
+ cursor:pointer;border-radius:5px
+}
+.question label:hover{background:#f0f4f8}
+.question input{margin-right:9px}
+.feedback{font-weight:bold;margin-top:8px;font-size:13px}
+button{
+ background:var(--navy);color:white;border:0;
+ padding:12px 20px;border-radius:6px;
+ cursor:pointer;font-weight:bold;margin:8px 5px 8px 0
+}
+button:hover{background:var(--navy2)}
+button:disabled{opacity:.55;cursor:not-allowed}
+.result{
+ display:none;padding:18px;background:#eef5f0;
+ border-radius:8px;margin-top:15px
+}
+.completion{
+ text-align:center;background:#f3f7f4;
+ border:1px solid #d4e6d9;padding:25px;border-radius:10px
+}
+.navigation{
+ display:flex;justify-content:space-between;
+ gap:12px;flex-wrap:wrap;margin:25px 0
+}
+.navigation a{
+ text-decoration:none;background:var(--navy);
+ color:white;padding:12px 18px;border-radius:6px;font-weight:bold
+}
+footer{
+ background:var(--navy);color:#dce5ee;
+ text-align:center;padding:30px 15px;margin-top:50px;font-size:13px
+}
+@media(max-width:850px){
+ .container{grid-template-columns:1fr}
+ .sidebar{position:static}
+ .hero h1{font-size:29px}
+}
+@media(max-width:550px){
+ .lesson{padding:20px}
+ .hero{padding:45px 6%}
+ table{font-size:12px}
+ th,td{padding:8px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+ <a href="index.html">Home</a>
+</header>
+
+<div class="top">
+ <a href="psychology-module-1.html">← Module 1</a>
+ <a href="psychology-home.html">Psychology Homepage</a>
+ <a href="psychology-module-3.html">Module 3 →</a>
+</div>
+
+<section class="hero">
+ <span class="tag">PSYCHOLOGY · MODULE 2</span>
+ <h1>Schools of Psychology</h1>
+ <p>
+ Understand the major schools of thought that shaped psychology,
+ their founders, central arguments, contributions and limitations.
+ </p>
+ <small>FIRST YEAR · LAWBRIDGE ZAMBIA</small>
+</section>
+
+<div class="container">
+
+<aside class="sidebar">
+ <h3>Module Contents</h3>
+ <a href="#objectives">Learning Objectives</a>
+ <a href="#lesson1">1. Meaning of Schools</a>
+ <a href="#lesson2">2. Structuralism</a>
+ <a href="#lesson3">3. Functionalism</a>
+ <a href="#lesson4">4. Gestalt Psychology</a>
+ <a href="#lesson5">5. Behaviourism</a>
+ <a href="#lesson6">6. Psychoanalysis</a>
+ <a href="#lesson7">7. Humanism</a>
+ <a href="#lesson8">8. Cognitive Psychology</a>
+ <a href="#lesson9">9. Biological Psychology</a>
+ <a href="#lesson10">10. Comparison and Evaluation</a>
+ <a href="#summary">Module Summary</a>
+ <a href="#revision">Revision Questions</a>
+ <a href="#assessment">Knowledge Assessment</a>
+ <a href="#completion">Complete Module</a>
+
+ <div class="progress-wrap">
+  <strong style="font-size:13px">Module Progress</strong>
+  <div class="progress-track">
+   <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <div class="progress-label" id="progressLabel">0% completed</div>
+ </div>
+</aside>
+
+<main class="content">
+
+<section class="lesson" id="objectives">
+<h2>Learning Objectives</h2>
+
+<p>By the end of this module, students should be able to:</p>
+
+<ul>
+<li>Explain the meaning of schools of psychology.</li>
+<li>Distinguish between the major schools of psychological thought.</li>
+<li>Identify important psychologists associated with each school.</li>
+<li>Explain the central assumptions and arguments of each school.</li>
+<li>Discuss the contributions of the different schools to psychology.</li>
+<li>Identify the limitations and criticisms of each school.</li>
+<li>Apply psychological theories to practical situations.</li>
+<li>Compare and contrast different explanations of human behaviour.</li>
+</ul>
+</section>
+
+<section class="lesson" id="lesson1">
+<h2>LESSON 1: MEANING AND DEVELOPMENT OF SCHOOLS OF PSYCHOLOGY</h2>
+
+<h3>1.1 Introduction</h3>
+
+<p>
+Psychology developed through the contributions of different scholars
+who attempted to explain the human mind and behaviour. However,
+psychologists did not always agree on what should be studied or how
+psychological experiences should be explained.
+</p>
+
+<p>
+Some concentrated on the basic elements of consciousness, while others
+examined the purpose of mental processes, observable behaviour,
+unconscious influences, human potential and biological processes.
+</p>
+
+<p>
+These differences led to the development of different schools of
+psychological thought.
+</p>
+
+<div class="definition">
+<strong>Definition:</strong><br>
+Schools of psychology are major systems of thought or theoretical
+traditions that offer different explanations of human behaviour and
+mental processes.
+</div>
+
+<h3>1.2 Why Did Different Schools Develop?</h3>
+
+<p>
+Different schools developed because psychologists had different views
+about the nature of human beings and the best methods for studying
+behaviour and mental processes.
+</p>
+
+<p>The development of different schools was influenced by:</p>
+
+<ul>
+<li>Disagreements about the nature of the human mind.</li>
+<li>Different views about the causes of behaviour.</li>
+<li>Developments in scientific research.</li>
+<li>Limitations of earlier methods of psychological investigation.</li>
+<li>New discoveries in biology and other academic disciplines.</li>
+<li>The need to explain aspects of behaviour that earlier theories
+could not adequately address.</li>
+</ul>
+
+<h3>1.3 The Eight Major Schools</h3>
+
+<table>
+<tr><th>School</th><th>Main concern</th></tr>
+<tr><td>Structuralism</td><td>The basic elements of consciousness and mental experience.</td></tr>
+<tr><td>Functionalism</td><td>The purpose and functions of mental processes and behaviour.</td></tr>
+<tr><td>Gestalt psychology</td><td>How people experience things as organised wholes.</td></tr>
+<tr><td>Behaviourism</td><td>Observable behaviour and learning through environmental influences.</td></tr>
+<tr><td>Psychoanalysis</td><td>Unconscious processes and their influence on behaviour.</td></tr>
+<tr><td>Humanism</td><td>Free will, personal growth and human potential.</td></tr>
+<tr><td>Cognitive psychology</td><td>Thinking, memory, perception and other mental processes.</td></tr>
+<tr><td>Biological psychology</td><td>The influence of biological processes on behaviour and mental activity.</td></tr>
+</table>
+
+<p>
+Each school provides a different way of understanding psychological
+experiences. Some schools are mainly historical, while others continue
+to influence modern psychological research and practice.
+</p>
+
+<div class="warning">
+<strong>Important distinction:</strong><br>
+A school of psychology is a recognised tradition or system of thought.
+An approach is a broader way of explaining behaviour. The terms may
+overlap, but they should not automatically be treated as identical.
+</div>
+</section>
+
+<section class="lesson" id="lesson2">
+<h2>LESSON 2: STRUCTURALISM</h2>
+
+<h3>2.1 Meaning of Structuralism</h3>
+
+<div class="definition">
+Structuralism is a school of psychology that seeks to understand
+consciousness by breaking mental experiences into their most basic
+elements.
+</div>
+
+<p>
+Structuralism was widely regarded as the first major school of
+psychological thought. It emerged during the early development of
+experimental psychology.
+</p>
+
+<p>
+Structuralists believed that complex conscious experiences could be
+understood by identifying the smaller components that make them up.
+</p>
+
+<h3>2.2 Main Thinkers Associated with Structuralism</h3>
+
+<h3>Wilhelm Wundt</h3>
+
+<p>
+Wilhelm Wundt was a German physiologist and psychologist associated
+with the establishment of experimental psychology. His laboratory
+at the University of Leipzig, established in 1879, provided an
+important foundation for the development of psychological research.
+</p>
+
+<p>
+Wundt investigated conscious experiences through controlled
+experimental procedures. His work influenced the development of
+structuralist thinking.
+</p>
+
+<h3>Edward Titchener</h3>
+
+<p>
+Edward Titchener was a psychologist who studied under Wundt and
+became an important advocate of structuralism.
+</p>
+
+<p>
+Titchener helped develop and promote structuralism as a distinct
+school of psychological thought. He was particularly interested in
+analysing conscious experience into its basic elements.
+</p>
+
+<h3>2.3 Main Assumptions of Structuralism</h3>
+
+<p>Structuralism is based on the following central ideas:</p>
+
+<ol>
+<li>
+<strong>Conscious experience has basic elements.</strong>
+Structuralists believed that complex mental experiences could be
+examined by identifying their simpler components.
+</li>
+<li>
+<strong>Consciousness can be studied systematically.</strong>
+They believed that trained individuals could examine their conscious
+experiences under controlled conditions.
+</li>
+<li>
+<strong>Introspection is an important method.</strong>
+Individuals were asked to examine and report their own internal
+experiences.
+</li>
+<li>
+<strong>Mental experiences can be analysed.</strong>
+The purpose was to understand how different elements combine to form
+conscious experiences.
+</li>
+</ol>
+
+<h3>2.4 Introspection in Structuralism</h3>
+
+<p>
+Introspection involved examining one's own conscious experiences
+and reporting them to a researcher.
+</p>
+
+<p>
+For example, a participant might be presented with a particular
+object and asked to describe the sensations experienced when
+looking at it.
+</p>
+
+<p>
+The researcher would examine these descriptions to understand the
+basic components of the conscious experience.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+A person looks at a red flower. A structuralist would be interested
+in examining the basic elements of the person's conscious experience,
+such as the colour sensation, shape and other sensations associated
+with viewing the flower.
+</div>
+
+<h3>2.5 Contributions of Structuralism</h3>
+
+<ul>
+<li>It contributed to the development of psychology as an experimental
+discipline.</li>
+<li>It encouraged systematic investigation of consciousness.</li>
+<li>It promoted the use of controlled research procedures.</li>
+<li>It helped establish the early foundations of psychological
+laboratory research.</li>
+<li>It encouraged psychologists to examine the components of mental
+experience.</li>
+</ul>
+
+<h3>2.6 Limitations and Criticisms</h3>
+
+<ul>
+<li><strong>Subjectivity:</strong> Introspective reports depended on
+individual experiences and personal descriptions.</li>
+<li><strong>Verification:</strong> Researchers could find it difficult
+to independently verify another person's internal experiences.</li>
+<li><strong>Limited scope:</strong> Structuralism concentrated heavily
+on conscious experience and did not adequately explain all aspects
+of human behaviour.</li>
+<li><strong>Methodological difficulties:</strong> Not everyone could
+provide reliable descriptions of their internal experiences.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Structuralism asks: What are the basic elements that make up
+consciousness?
+</div>
+</section>
+
+<section class="lesson" id="lesson3">
+<h2>LESSON 3: FUNCTIONALISM</h2>
+
+<h3>3.1 Meaning of Functionalism</h3>
+
+<div class="definition">
+Functionalism is a school of psychology concerned with the functions
+and purposes of mental processes and behaviour, particularly how they
+help individuals adapt to their environment.
+</div>
+
+<p>
+Functionalism developed partly as a reaction to structuralism.
+Instead of concentrating on the basic components of consciousness,
+functionalists were interested in what mental processes actually do.
+</p>
+
+<p>
+They wanted to understand how thinking, memory, emotions and behaviour
+help individuals respond to their surroundings.
+</p>
+
+<h3>3.2 William James</h3>
+
+<p>
+William James was an American psychologist and philosopher whose
+work strongly influenced functionalism.
+</p>
+
+<p>
+James was interested in the practical functions of consciousness.
+He considered how mental activities help individuals adjust to
+different situations and deal with the demands of everyday life.
+</p>
+
+<p>
+He did not simply ask what consciousness was made of. He was
+interested in understanding why consciousness exists and how it
+helps people function.
+</p>
+
+<h3>3.3 Other Functionalist Thinkers</h3>
+
+<ul>
+<li><strong>John Dewey:</strong> Associated with functionalist thinking
+and the practical role of mental activity, particularly in learning
+and education.</li>
+<li><strong>James Rowland Angell:</strong> Helped develop and promote
+functional psychology.</li>
+<li><strong>Harvey Carr:</strong> Also associated with the functionalist
+tradition.</li>
+</ul>
+
+<p>
+Functionalism did not have one universally accepted central leader
+or a single formalised set of ideas.
+</p>
+
+<h3>3.4 Main Assumptions of Functionalism</h3>
+
+<ol>
+<li>Mental processes serve particular functions.</li>
+<li>Behaviour should be understood in relation to its purpose.</li>
+<li>Consciousness helps individuals adapt to their environment.</li>
+<li>Learning and experience are important in human adaptation.</li>
+<li>Psychology should investigate how individuals function in real
+situations.</li>
+</ol>
+
+<h3>3.5 Practical Application</h3>
+
+<div class="example">
+<strong>Example: Memory in education</strong><br>
+A student remembers information from a previous lesson and uses
+that knowledge to answer a new examination question.
+
+A functionalist would be interested in the purpose of memory and
+how remembering information helps the student solve problems and
+adapt to academic demands.
+</div>
+
+<h3>3.6 Contributions of Functionalism</h3>
+
+<ul>
+<li>It expanded psychology beyond the examination of the elements
+of consciousness.</li>
+<li>It encouraged the study of the practical functions of mental
+processes.</li>
+<li>It influenced educational psychology.</li>
+<li>It contributed to applied psychology.</li>
+<li>It encouraged the investigation of how individuals adapt to
+their environments.</li>
+</ul>
+
+<h3>3.7 Limitations and Criticisms</h3>
+
+<ul>
+<li>Functionalism did not have one clearly defined theoretical
+system accepted by all its thinkers.</li>
+<li>Its broad interest in the functions of behaviour sometimes made
+its central ideas difficult to define precisely.</li>
+<li>Concentrating on the purpose of mental activity does not always
+explain the detailed processes through which that activity occurs.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Functionalism asks: What purpose do mental processes and behaviour
+serve?
+</div>
+</section>
+
+<section class="lesson" id="lesson4">
+<h2>LESSON 4: GESTALT PSYCHOLOGY</h2>
+
+<h3>4.1 Meaning of Gestalt Psychology</h3>
+
+<div class="definition">
+Gestalt psychology is a school of psychology that emphasises that
+people experience objects and events as organised wholes rather
+than simply as separate individual parts.
+</div>
+
+<p>
+The word Gestalt is a German term referring to a form, pattern or
+organised whole.
+</p>
+
+<p>
+Gestalt psychology developed in Germany and Austria during the
+late nineteenth and early twentieth centuries. It emerged partly
+in response to approaches that attempted to break mental experiences
+into their smallest elements.
+</p>
+
+<h3>4.2 The Central Principle</h3>
+
+<div class="definition">
+<strong>The whole is greater than the sum of its parts.</strong>
+</div>
+
+<p>
+This principle means that an experience cannot always be fully
+understood by examining its individual components separately.
+The arrangement and relationship between the parts also influence
+how the entire experience is perceived.
+</p>
+
+<h3>4.3 Important Gestalt Psychologists</h3>
+
+<h3>Max Wertheimer</h3>
+
+<p>
+Max Wertheimer was one of the founders of Gestalt psychology.
+He investigated how people perceive movement and organised visual
+experiences.
+</p>
+
+<p>
+He is associated with the phi phenomenon, which demonstrates how
+separate stationary visual stimuli presented in succession can
+create the perception of movement.
+</p>
+
+<h3>Wolfgang Köhler</h3>
+
+<p>
+Wolfgang Köhler was an important Gestalt psychologist who
+contributed to the understanding of perception and problem-solving.
+His work also examined insight learning.
+</p>
+
+<h3>Kurt Koffka</h3>
+
+<p>
+Kurt Koffka helped develop and spread Gestalt psychology.
+He contributed to explanations of perception and psychological
+organisation.
+</p>
+
+<h3>4.4 Understanding the Whole</h3>
+
+<p>
+Gestalt psychologists argued that human beings naturally organise
+information into meaningful patterns.
+</p>
+
+<p>
+For example, when a person sees a picture, the individual does not
+necessarily experience every line and shape independently. The
+person often perceives the entire picture as one organised image.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+When looking at a familiar national flag, a person recognises the
+entire flag rather than consciously treating each colour and shape
+as an unrelated object.
+
+The arrangement of the different parts creates a meaningful whole.
+</div>
+
+<h3>4.5 The Phi Phenomenon</h3>
+
+<p>
+The phi phenomenon is the perception of apparent movement when
+separate stationary lights or images are presented in rapid
+succession.
+</p>
+
+<p>
+The individual perceives movement even though the separate
+stimuli are not themselves moving.
+</p>
+
+<p>
+This phenomenon demonstrates the importance of organisation in
+human perception.
+</p>
+
+<h3>4.6 Contributions of Gestalt Psychology</h3>
+
+<ul>
+<li>It expanded understanding of human perception.</li>
+<li>It demonstrated that the organisation of information matters.</li>
+<li>It challenged the idea that complex experiences can always be
+understood by studying isolated elements.</li>
+<li>It influenced research into problem-solving and learning.</li>
+<li>It contributed to modern studies of perception and cognitive
+processes.</li>
+</ul>
+
+<h3>4.7 Limitations and Criticisms</h3>
+
+<ul>
+<li>Its emphasis on organised wholes does not explain every aspect
+of human behaviour.</li>
+<li>Some Gestalt explanations can be difficult to translate into
+precise measurable processes.</li>
+<li>It may not adequately explain all the individual differences
+that influence perception.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Gestalt psychology asks: How do people organise individual parts
+into meaningful wholes?
+</div>
+</section>
+
+<section class="lesson" id="lesson5">
+<h2>LESSON 5: BEHAVIOURISM</h2>
+
+<h3>5.1 Meaning of Behaviourism</h3>
+
+<div class="definition">
+Behaviourism is a school of psychology that concentrates on
+observable behaviour and explains how behaviour is learned and
+influenced by environmental conditions.
+</div>
+
+<p>
+Behaviourism became a dominant school of psychological thought
+during the twentieth century.
+</p>
+
+<p>
+Behaviourists argued that psychology should focus on behaviour
+that can be observed and investigated through objective methods.
+They were critical of explanations that depended entirely on
+subjective descriptions of internal experiences.
+</p>
+
+<h3>5.2 Main Thinkers Associated with Behaviourism</h3>
+
+<h3>John B. Watson</h3>
+
+<p>
+John B. Watson was a major figure in the development of behaviourism.
+He argued that psychology should be concerned with observable
+behaviour rather than relying on introspection as its main method.
+</p>
+
+<p>
+Watson emphasised the importance of environmental influences
+in shaping behaviour.
+</p>
+
+<h3>Ivan Pavlov</h3>
+
+<p>
+Ivan Pavlov was a Russian physiologist whose research on digestion
+led to important findings about learning through association.
+</p>
+
+<p>
+His work contributed to the understanding of classical conditioning.
+</p>
+
+<h3>B. F. Skinner</h3>
+
+<p>
+B. F. Skinner was an influential behaviourist who developed
+important ideas concerning operant conditioning.
+</p>
+
+<p>
+He examined how consequences such as reinforcement and punishment
+influence the likelihood of behaviour occurring again.
+</p>
+
+<h3>5.3 Main Assumptions of Behaviourism</h3>
+
+<ul>
+<li>Observable behaviour is an important subject of psychological
+investigation.</li>
+<li>Environmental conditions influence behaviour.</li>
+<li>Learning occurs through experiences and associations.</li>
+<li>Consequences can influence whether behaviour is repeated.</li>
+<li>Behaviour can be studied using systematic and objective methods.</li>
+</ul>
+
+<h3>5.4 Classical Conditioning</h3>
+
+<div class="definition">
+Classical conditioning is a form of learning in which an organism
+learns to associate one stimulus with another stimulus that
+naturally produces a response.
+</div>
+
+<p>
+Pavlov demonstrated classical conditioning through experiments
+involving dogs.
+</p>
+
+<p>
+Food naturally caused the dogs to salivate. Pavlov repeatedly
+paired the presentation of food with a previously neutral sound.
+Eventually, the sound alone produced salivation.
+</p>
+
+<h3>Understanding the experiment</h3>
+
+<table>
+<tr><th>Stage</th><th>Explanation</th></tr>
+<tr><td>Before conditioning</td><td>Food naturally produces salivation. The sound alone does not produce the same learned response.</td></tr>
+<tr><td>During conditioning</td><td>The sound is repeatedly paired with food.</td></tr>
+<tr><td>After conditioning</td><td>The sound alone produces a learned salivation response.</td></tr>
+</table>
+
+<div class="example">
+<strong>Everyday example:</strong><br>
+A learner repeatedly hears a particular school bell immediately
+before lessons begin. Eventually, the sound of that bell may
+produce an expectation that lessons are about to start.
+</div>
+
+<h3>5.5 Operant Conditioning</h3>
+
+<div class="definition">
+Operant conditioning is a form of learning in which the consequences
+of behaviour influence the likelihood that the behaviour will
+occur again.
+</div>
+
+<p>
+Skinner explained that behaviour can be influenced by reinforcement
+and punishment.
+</p>
+
+<h3>Reinforcement</h3>
+
+<p>
+Reinforcement is a consequence that increases the likelihood of
+a behaviour occurring again.
+</p>
+
+<ul>
+<li><strong>Positive reinforcement:</strong> Adding a desirable
+consequence after a behaviour to increase that behaviour.</li>
+<li><strong>Negative reinforcement:</strong> Removing an unpleasant
+condition after a behaviour to increase that behaviour.</li>
+</ul>
+
+<h3>Punishment</h3>
+
+<p>
+Punishment is a consequence intended to reduce the likelihood
+of a behaviour occurring again.
+</p>
+
+<ul>
+<li><strong>Positive punishment:</strong> Adding an unpleasant
+consequence following a behaviour.</li>
+<li><strong>Negative punishment:</strong> Removing a desirable
+privilege or stimulus following a behaviour.</li>
+</ul>
+
+<div class="example">
+<strong>Practical educational example:</strong><br>
+A learner consistently completes assignments. The teacher praises
+the learner for doing so. The praise may encourage the learner
+to continue completing assignments.
+
+This illustrates positive reinforcement.
+</div>
+
+<h3>5.6 Contributions of Behaviourism</h3>
+
+<ul>
+<li>It encouraged objective and systematic study of behaviour.</li>
+<li>It contributed to understanding learning through conditioning.</li>
+<li>It influenced educational methods and classroom management.</li>
+<li>It contributed to behaviour modification techniques.</li>
+<li>It influenced psychological interventions and behavioural
+training.</li>
+</ul>
+
+<h3>5.7 Limitations and Criticisms</h3>
+
+<ul>
+<li>It can place too much emphasis on observable behaviour.</li>
+<li>It may give insufficient attention to internal mental processes.</li>
+<li>It can underestimate the importance of individual thought,
+interpretation and personal choice.</li>
+<li>Environmental explanations alone may not fully account for
+the complexity of human behaviour.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Behaviourism asks: How is behaviour learned and influenced by
+environmental conditions and consequences?
+</div>
+</section>
+
+<section class="lesson" id="lesson6">
+<h2>LESSON 6: PSYCHOANALYSIS</h2>
+
+<h3>6.1 Meaning of Psychoanalysis</h3>
+
+<div class="definition">
+Psychoanalysis is a school of psychology founded by Sigmund Freud
+that emphasises the influence of unconscious mental processes
+on human behaviour.
+</div>
+
+<p>
+Psychoanalysis developed from Freud's attempts to understand
+human behaviour, emotional difficulties and psychological
+problems.
+</p>
+
+<p>
+Freud argued that people are not always fully aware of the
+psychological forces influencing their actions.
+</p>
+
+<h3>6.2 Sigmund Freud</h3>
+
+<p>
+Sigmund Freud was an Austrian neurologist who founded
+psychoanalysis.
+</p>
+
+<p>
+He believed that unconscious desires, conflicts and early
+experiences could influence the way individuals think, feel
+and behave.
+</p>
+
+<p>
+His work had a major influence on psychology and the development
+of psychological treatment through discussion and self-examination.
+</p>
+
+<h3>6.3 Conscious and Unconscious Processes</h3>
+
+<p>
+Freud distinguished between different levels of mental awareness.
+</p>
+
+<ul>
+<li><strong>Conscious:</strong> Thoughts, feelings and experiences
+that an individual is currently aware of.</li>
+<li><strong>Unconscious:</strong> Mental processes and contents
+that are outside current conscious awareness but may influence
+behaviour.</li>
+</ul>
+
+<p>
+Psychoanalysis places particular emphasis on unconscious influences.
+</p>
+
+<h3>6.4 Freud's Structure of Personality</h3>
+
+<p>
+Freud proposed three major components of personality: the id,
+ego and superego.
+</p>
+
+<h3>The Id</h3>
+
+<p>
+The id represents basic instincts and primitive urges. It seeks
+immediate satisfaction of desires and operates according to
+the pleasure principle.
+</p>
+
+<p>
+It does not primarily consider social rules or the practical
+consequences of satisfying a desire.
+</p>
+
+<h3>The Ego</h3>
+
+<p>
+The ego deals with the demands of reality. It attempts to find
+realistic ways of satisfying the desires of the id while taking
+account of the external environment.
+</p>
+
+<p>
+It operates according to the reality principle.
+</p>
+
+<h3>The Superego</h3>
+
+<p>
+The superego represents internalised moral standards, ideals
+and values acquired through upbringing and culture.
+</p>
+
+<p>
+It evaluates behaviour in relation to what an individual
+considers right or wrong.
+</p>
+
+<h3>6.5 How the Three Components Interact</h3>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+A student sees another student's examination answers and is
+tempted to copy them.
+
+The id may seek immediate satisfaction by copying the answers.
+The superego may remind the student that cheating is morally
+wrong. The ego considers the situation and the possible
+consequences before making a decision.
+</div>
+
+<p>
+Freud believed that the interaction of the id, ego and superego
+contributed to human behaviour.
+</p>
+
+<h3>6.6 Other Important Psychoanalytic Thinkers</h3>
+
+<ul>
+<li><strong>Anna Freud:</strong> Contributed to the development
+of psychoanalysis, particularly work concerning children and
+defence mechanisms.</li>
+<li><strong>Alfred Adler:</strong> Developed individual psychology
+and emphasised the importance of social interests and feelings
+of inferiority.</li>
+<li><strong>Carl Jung:</strong> Developed analytical psychology,
+including ideas about the collective unconscious and archetypes.</li>
+<li><strong>Erik Erikson:</strong> Developed a theory of
+psychosocial development across the lifespan.</li>
+<li><strong>Karen Horney:</strong> Critically developed
+psychoanalytic ideas and emphasised social and cultural influences.</li>
+</ul>
+
+<h3>6.7 Contributions of Psychoanalysis</h3>
+
+<ul>
+<li>It increased attention to unconscious mental processes.</li>
+<li>It emphasised the possible influence of early childhood
+experiences.</li>
+<li>It contributed to the development of talking therapies.</li>
+<li>It encouraged examination of emotional conflicts.</li>
+<li>It influenced later psychological theories and therapeutic
+practices.</li>
+</ul>
+
+<h3>6.8 Limitations and Criticisms</h3>
+
+<ul>
+<li>Some of Freud's explanations are difficult to test scientifically.</li>
+<li>His theories have been criticised for relying heavily on
+clinical observations and interpretations.</li>
+<li>Some explanations place excessive emphasis on unconscious
+conflicts and early experiences.</li>
+<li>Not all behaviour can be explained through psychoanalytic
+theory.</li>
+</ul>
+
+<div class="warning">
+<strong>Academic caution:</strong><br>
+Freud's id, ego and superego are theoretical concepts within
+psychoanalytic theory. They should not be presented as three
+physically separate structures in the brain.
+</div>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Psychoanalysis asks: How do unconscious processes and early
+experiences influence behaviour?
+</div>
+</section>
+
+<section class="lesson" id="lesson7">
+<h2>LESSON 7: HUMANISTIC PSYCHOLOGY</h2>
+
+<h3>7.1 Meaning of Humanistic Psychology</h3>
+
+<div class="definition">
+Humanistic psychology is a school of psychology that emphasises
+human freedom, personal choice, individual growth and the ability
+of people to develop their potential.
+</div>
+
+<p>
+Humanistic psychology developed partly as a response to
+behaviourism and psychoanalysis.
+</p>
+
+<p>
+Humanistic psychologists believed that the study of human beings
+should not focus exclusively on observable behaviour, unconscious
+conflicts or psychological problems. They wanted greater attention
+to be given to positive human qualities and personal development.
+</p>
+
+<h3>7.2 Important Humanistic Psychologists</h3>
+
+<h3>Abraham Maslow</h3>
+
+<p>
+Abraham Maslow was an influential humanistic psychologist who
+developed the hierarchy of needs.
+</p>
+
+<p>
+He argued that human motivation involves different levels of
+needs, beginning with basic physical needs and extending towards
+personal fulfilment and self-actualisation.
+</p>
+
+<h3>Carl Rogers</h3>
+
+<p>
+Carl Rogers was an important humanistic psychologist who
+emphasised personal growth and the importance of supportive
+relationships.
+</p>
+
+<p>
+He developed the person-centred approach to therapy, which
+emphasises empathy, genuineness and unconditional positive regard.
+</p>
+
+<h3>Clark Moustakas</h3>
+
+<p>
+Clark Moustakas was another thinker associated with humanistic
+psychology. His work contributed to the development of
+humanistic ideas concerning personal experience and human
+potential.
+</p>
+
+<h3>7.3 Maslow's Hierarchy of Needs</h3>
+
+<p>
+Maslow proposed that human motivation can be understood through
+a hierarchy of needs.
+</p>
+
+<p>
+The traditional model contains five levels:
+</p>
+
+<table>
+<tr><th>Level</th><th>Need</th><th>Explanation</th></tr>
+<tr><td>1</td><td>Physiological needs</td><td>Basic survival requirements such as food, water and rest.</td></tr>
+<tr><td>2</td><td>Safety needs</td><td>Protection, security and stability.</td></tr>
+<tr><td>3</td><td>Love and belonging</td><td>Friendship, affection and social relationships.</td></tr>
+<tr><td>4</td><td>Esteem needs</td><td>Respect, confidence, achievement and recognition.</td></tr>
+<tr><td>5</td><td>Self-actualisation</td><td>Developing and achieving one's full potential.</td></tr>
+</table>
+
+<h3>Understanding the Hierarchy</h3>
+
+<p>
+Maslow argued that people are motivated by different needs.
+Basic physiological and safety needs are important foundations
+for development, while higher-level needs concern relationships,
+esteem and personal fulfilment.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+A student who has no reliable access to food or a safe place
+to study may find it difficult to concentrate on academic
+achievement.
+
+When basic needs become more secure, the student may be better
+placed to pursue educational goals, develop confidence and
+work towards personal potential.
+</div>
+
+<h3>7.4 Self-Actualisation</h3>
+
+<p>
+Self-actualisation refers to the process of developing and
+realising one's potential.
+</p>
+
+<p>
+It involves personal growth, meaningful goals, creativity and
+the development of individual abilities.
+</p>
+
+<h3>7.5 Free Will and Personal Choice</h3>
+
+<p>
+Humanistic psychologists emphasised that individuals have the
+capacity to make choices and influence the direction of their
+lives.
+</p>
+
+<p>
+This view gives importance to personal responsibility and the
+ability to pursue meaningful goals.
+</p>
+
+<h3>7.6 Contributions of Humanistic Psychology</h3>
+
+<ul>
+<li>It emphasised human dignity and individual worth.</li>
+<li>It encouraged the study of personal growth and potential.</li>
+<li>It influenced counselling and person-centred therapy.</li>
+<li>It contributed to understanding motivation.</li>
+<li>It promoted attention to positive human experiences.</li>
+</ul>
+
+<h3>7.7 Limitations and Criticisms</h3>
+
+<ul>
+<li>Some humanistic concepts are difficult to measure objectively.</li>
+<li>Its emphasis on personal choice may underestimate biological
+and environmental influences.</li>
+<li>Maslow's hierarchy does not always occur in the same order
+for every individual or culture.</li>
+<li>Its focus on positive human potential may not fully explain
+serious psychological difficulties.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Humanistic psychology asks: How can people exercise personal
+choice, grow and achieve their potential?
+</div>
+</section>
+
+<section class="lesson" id="lesson8">
+<h2>LESSON 8: COGNITIVE PSYCHOLOGY</h2>
+
+<h3>8.1 Meaning of Cognitive Psychology</h3>
+
+<div class="definition">
+Cognitive psychology is the school of psychology concerned with
+the study of mental processes, including thinking, perception,
+memory, attention, language and problem-solving.
+</div>
+
+<p>
+Cognitive psychology became particularly influential during
+the twentieth century, especially from the 1950s onwards.
+</p>
+
+<p>
+It developed partly in response to the limitations of behaviourism,
+which concentrated heavily on observable behaviour and did not
+adequately explain internal mental processes.
+</p>
+
+<h3>8.2 Main Assumptions of Cognitive Psychology</h3>
+
+<ul>
+<li>People actively process information from their environment.</li>
+<li>Mental processes influence behaviour.</li>
+<li>Memory, attention and perception are important in learning.</li>
+<li>People interpret information rather than simply reacting
+automatically to external stimuli.</li>
+<li>Mental processes can be investigated through systematic
+experiments and research.</li>
+</ul>
+
+<h3>8.3 Major Cognitive Processes</h3>
+
+<h3>Thinking</h3>
+<p>
+Thinking involves mental activities through which people consider
+ideas, analyse information and make decisions.
+</p>
+
+<h3>Memory</h3>
+<p>
+Memory involves the processes through which information is
+encoded, stored and retrieved.
+</p>
+
+<h3>Perception</h3>
+<p>
+Perception involves organising and interpreting information
+received through the senses.
+</p>
+
+<h3>Attention</h3>
+<p>
+Attention refers to the process of concentrating on particular
+information while other information may be ignored.
+</p>
+
+<h3>Problem-Solving</h3>
+<p>
+Problem-solving involves identifying difficulties and using
+mental processes to find appropriate solutions.
+</p>
+
+<h3>8.4 Jean Piaget and Cognitive Development</h3>
+
+<p>
+Jean Piaget was an influential psychologist associated with
+the study of cognitive development in children.
+</p>
+
+<p>
+He proposed that children pass through different stages of
+intellectual development as their ability to think and understand
+the world changes.
+</p>
+
+<p>
+His four commonly identified stages are:
+</p>
+
+<table>
+<tr><th>Stage</th><th>Approximate age</th><th>Main characteristics</th></tr>
+<tr><td>Sensorimotor</td><td>Birth to 2 years</td><td>Learning through senses and physical actions.</td></tr>
+<tr><td>Preoperational</td><td>2 to 7 years</td><td>Development of language and symbolic thinking.</td></tr>
+<tr><td>Concrete operational</td><td>7 to 11 years</td><td>Development of logical thinking about concrete situations.</td></tr>
+<tr><td>Formal operational</td><td>About 11 years onwards</td><td>Development of abstract and hypothetical reasoning.</td></tr>
+</table>
+
+<p>
+These ages are approximate, and individual development may vary.
+</p>
+
+<h3>8.5 Lev Vygotsky and Sociocultural Theory</h3>
+
+<p>
+Lev Vygotsky was a psychologist whose work emphasised the role
+of social interaction and culture in cognitive development.
+</p>
+
+<p>
+He argued that learning and intellectual development are
+influenced by interactions with other people and the cultural
+environment.
+</p>
+
+<p>
+His work demonstrated the importance of language, guidance
+and social experiences in learning.
+</p>
+
+<h3>8.6 Information Processing Theory</h3>
+
+<p>
+Information processing theory explains mental activity by
+examining how individuals receive, process, store and retrieve
+information.
+</p>
+
+<p>
+The human mind is sometimes compared to a computer because both
+receive information, process it and produce outputs. This is
+an explanatory comparison, not a claim that the human mind
+and a computer are identical.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong><br>
+A law student reads a constitutional provision, pays attention
+to its wording, stores important information in memory and
+later retrieves that information when answering an examination
+question.
+
+Cognitive psychology examines the mental processes involved
+in these activities.
+</div>
+
+<h3>8.7 Contributions of Cognitive Psychology</h3>
+
+<ul>
+<li>It increased understanding of memory and learning.</li>
+<li>It contributed to the study of intellectual development.</li>
+<li>It improved understanding of attention and perception.</li>
+<li>It influenced educational psychology.</li>
+<li>It contributed to cognitive behavioural therapy.</li>
+<li>It encouraged scientific investigation of internal mental
+processes.</li>
+</ul>
+
+<h3>8.8 Limitations and Criticisms</h3>
+
+<ul>
+<li>Some explanations use computer comparisons that may
+oversimplify human experience.</li>
+<li>Concentrating on information processing may give insufficient
+attention to emotions and social influences.</li>
+<li>Some internal mental processes are difficult to measure
+directly.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Cognitive psychology asks: How do people think, learn, remember,
+perceive and process information?
+</div>
+</section>
+
+<section class="lesson" id="lesson9">
+<h2>LESSON 9: BIOLOGICAL PSYCHOLOGY</h2>
+
+<h3>9.1 Meaning of Biological Psychology</h3>
+
+<div class="definition">
+Biological psychology, also known as biopsychology or behavioural
+neuroscience, is a school of psychology that examines how
+biological processes influence behaviour and mental processes.
+</div>
+
+<p>
+Biological psychology recognises that human behaviour is
+connected to the functioning of the body, particularly the
+brain and nervous system.
+</p>
+
+<p>
+It uses knowledge from psychology, biology and neuroscience
+to investigate the biological foundations of behaviour.
+</p>
+
+<h3>9.2 Main Areas of Investigation</h3>
+
+<h3>The Brain</h3>
+
+<p>
+The brain is an important organ involved in thought, memory,
+emotion, movement and other psychological processes.
+</p>
+
+<p>
+Biological psychologists examine how brain activity relates
+to behaviour and mental functioning.
+</p>
+
+<h3>The Nervous System</h3>
+
+<p>
+The nervous system receives and transmits information throughout
+the body. It plays an important role in sensation, movement
+and responses to the environment.
+</p>
+
+<h3>Genetics</h3>
+
+<p>
+Genetics examines hereditary information and how inherited
+factors may influence physical and psychological characteristics.
+</p>
+
+<h3>Hormones</h3>
+
+<p>
+Hormones are chemical substances produced by endocrine glands.
+They influence different bodily functions and can affect
+mood, development and behaviour.
+</p>
+
+<h3>Neurotransmitters</h3>
+
+<p>
+Neurotransmitters are chemical messengers involved in communication
+between nerve cells. They play important roles in brain activity
+and psychological functioning.
+</p>
+
+<h3>9.3 Main Assumptions</h3>
+
+<ul>
+<li>Biological processes influence human behaviour.</li>
+<li>The brain is important in mental functioning.</li>
+<li>Genetic factors may contribute to individual differences.</li>
+<li>Hormones and neurotransmitters influence bodily and
+psychological processes.</li>
+<li>Behaviour can be better understood by examining the
+interaction between biological and psychological factors.</li>
+</ul>
+
+<h3>9.4 Practical Application</h3>
+
+<div class="example">
+<strong>Example:</strong><br>
+A person's ability to concentrate may be influenced by sleep,
+brain functioning, physical health and other biological factors.
+
+A biological psychologist may investigate how these factors
+relate to attention and mental performance.
+</div>
+
+<h3>9.5 Biological Psychology and Mental Health</h3>
+
+<p>
+Biological psychology contributes to the investigation of
+mental health conditions by examining possible biological
+and neurological influences.
+</p>
+
+<p>
+For example, researchers may investigate how genetic factors,
+brain functioning and neurotransmitter systems relate to
+conditions such as depression and schizophrenia.
+</p>
+
+<p>
+This does not mean that all mental health conditions have
+one biological cause. Psychological and environmental factors
+may also be important.
+</p>
+
+<h3>9.6 Contributions of Biological Psychology</h3>
+
+<ul>
+<li>It improves understanding of the relationship between
+the brain and behaviour.</li>
+<li>It contributes to research into neurological processes.</li>
+<li>It helps explain the biological influences on emotions
+and mental activity.</li>
+<li>It contributes to the investigation of mental health conditions.</li>
+<li>It connects psychology with biology and neuroscience.</li>
+</ul>
+
+<h3>9.7 Limitations and Criticisms</h3>
+
+<ul>
+<li>Biological explanations alone may not fully explain complex
+human behaviour.</li>
+<li>Social, cultural and personal experiences may receive
+insufficient attention if the biological perspective is used
+in isolation.</li>
+<li>Biological relationships do not always establish that
+a particular biological factor directly causes a behaviour.</li>
+</ul>
+
+<div class="definition">
+<strong>Key point:</strong><br>
+Biological psychology asks: How do the brain, nervous system,
+genes and other biological processes influence behaviour?
+</div>
+</section>
+
+<section class="lesson" id="lesson10">
+<h2>LESSON 10: COMPARISON, CONTRIBUTIONS AND EVALUATION OF THE SCHOOLS</h2>
+
+<h3>10.1 Why Comparison Is Important</h3>
+
+<p>
+The schools of psychology do not all explain behaviour in the
+same way. A single situation may be interpreted differently
+depending on the school being applied.
+</p>
+
+<p>
+Comparing these schools helps students understand the different
+ways in which psychological knowledge has developed.
+</p>
+
+<h3>10.2 Comparative Table</h3>
+
+<table>
+<tr>
+<th>School</th>
+<th>Main question</th>
+<th>Associated thinkers</th>
+</tr>
+<tr>
+<td>Structuralism</td>
+<td>What are the basic elements of consciousness?</td>
+<td>Wundt and Titchener</td>
+</tr>
+<tr>
+<td>Functionalism</td>
+<td>What purpose do mental processes serve?</td>
+<td>William James, Dewey, Angell and Carr</td>
+</tr>
+<tr>
+<td>Gestalt</td>
+<td>How are experiences organised into wholes?</td>
+<td>Wertheimer, Köhler and Koffka</td>
+</tr>
+<tr>
+<td>Behaviourism</td>
+<td>How is behaviour learned and influenced?</td>
+<td>Watson, Pavlov and Skinner</td>
+</tr>
+<tr>
+<td>Psychoanalysis</td>
+<td>How do unconscious processes influence behaviour?</td>
+<td>Sigmund Freud</td>
+</tr>
+<tr>
+<td>Humanism</td>
+<td>How do people grow and achieve their potential?</td>
+<td>Maslow and Rogers</td>
+</tr>
+<tr>
+<td>Cognitive</td>
+<td>How do people think and process information?</td>
+<td>Jean Piaget and Lev Vygotsky</td>
+</tr>
+<tr>
+<td>Biological</td>
+<td>How do biological processes influence behaviour?</td>
+<td>Researchers in biopsychology and neuroscience</td>
+</tr>
+</table>
+
+<h3>10.3 Structuralism versus Functionalism</h3>
+
+<table>
+<tr><th>Structuralism</th><th>Functionalism</th></tr>
+<tr><td>Studies the basic elements of consciousness.</td><td>Studies the functions and purposes of mental processes.</td></tr>
+<tr><td>Concentrates on what makes up conscious experience.</td><td>Concentrates on what conscious experience does.</td></tr>
+<tr><td>Associated with Wundt and Titchener.</td><td>Strongly influenced by William James.</td></tr>
+<tr><td>Used introspection.</td><td>Emphasised practical functions and adaptation.</td></tr>
+</table>
+
+<h3>10.4 Behaviourism versus Psychoanalysis</h3>
+
+<table>
+<tr><th>Behaviourism</th><th>Psychoanalysis</th></tr>
+<tr><td>Focuses on observable behaviour.</td><td>Emphasises unconscious processes.</td></tr>
+<tr><td>Emphasises environmental learning.</td><td>Emphasises unconscious conflicts and early experiences.</td></tr>
+<tr><td>Associated with Watson, Pavlov and Skinner.</td><td>Founded by Sigmund Freud.</td></tr>
+<tr><td>Uses objective behavioural investigation.</td><td>Historically used methods such as free association and interpretation.</td></tr>
+</table>
+
+<h3>10.5 Humanism versus Behaviourism</h3>
+
+<table>
+<tr><th>Humanism</th><th>Behaviourism</th></tr>
+<tr><td>Emphasises free will and personal choice.</td><td>Emphasises observable behaviour and environmental influences.</td></tr>
+<tr><td>Focuses on personal growth and potential.</td><td>Focuses on learning and behavioural change.</td></tr>
+<tr><td>Associated with Maslow and Rogers.</td><td>Associated with Watson and Skinner.</td></tr>
+</table>
+
+<h3>10.6 Applying Different Schools to One Situation</h3>
+
+<p>
+Consider a student who repeatedly performs poorly in examinations.
+The different schools may explain this situation in different ways.
+</p>
+
+<table>
+<tr><th>School</th><th>Possible explanation</th></tr>
+<tr><td>Structuralism</td><td>Examines the basic elements of the student's conscious experience when studying or taking examinations.</td></tr>
+<tr><td>Functionalism</td><td>Examines whether the student's mental processes and study habits help the student adapt to academic demands.</td></tr>
+<tr><td>Gestalt</td><td>Examines how the student organises and understands information as a meaningful whole.</td></tr>
+<tr><td>Behaviourism</td><td>Examines learning habits, reinforcement and environmental conditions.</td></tr>
+<tr><td>Psychoanalysis</td><td>May investigate unconscious conflicts and emotional experiences that could influence the student's behaviour.</td></tr>
+<tr><td>Humanism</td><td>Examines motivation, personal goals, self-confidence and opportunities for growth.</td></tr>
+<tr><td>Cognitive</td><td>Investigates memory, attention, understanding and problem-solving.</td></tr>
+<tr><td>Biological</td><td>Investigates possible biological influences on attention, sleep and mental functioning.</td></tr>
+</table>
+
+<p>
+This comparison demonstrates that the same behaviour may have
+different possible explanations. Each school highlights particular
+factors that may be relevant to understanding the situation.
+</p>
+
+<h3>10.7 The Modern Position: Eclectic Psychology</h3>
+
+<p>
+Modern psychologists do not always rely on one school of thought.
+Many draw on ideas from different psychological perspectives.
+This is commonly described as an eclectic approach.
+</p>
+
+<p>
+An eclectic approach recognises that different theories may provide
+useful explanations for different aspects of behaviour.
+</p>
+
+<div class="example">
+<strong>Example:</strong><br>
+When examining a learner's academic difficulties, a psychologist
+may consider biological factors, learning experiences, cognitive
+processes, motivation and social circumstances.
+
+Using more than one perspective may provide a fuller understanding
+than relying on a single explanation.
+</div>
+
+<h3>10.8 Overall Evaluation</h3>
+
+<p>
+Each school has made a contribution to the development of psychology.
+Structuralism encouraged the systematic study of consciousness.
+Functionalism highlighted adaptation and practical mental functions.
+Gestalt psychology improved understanding of perception.
+Behaviourism promoted objective research into learning.
+Psychoanalysis emphasised unconscious influences. Humanism highlighted
+personal growth. Cognitive psychology advanced the study of mental
+processes, while biological psychology strengthened understanding
+of the relationship between the brain and behaviour.
+</p>
+
+<p>
+However, each school also has limitations. No single school provides
+a complete explanation of every aspect of human behaviour.
+</p>
+
+<p>
+The continuing value of these schools lies in the different
+perspectives they provide for investigating human experience.
+</p>
+</section>
+
+<section class="lesson" id="summary">
+<h2>MODULE 2: SUMMARY</h2>
+
+<p>
+This module examined eight major schools of psychological thought
+and their contributions to the development of psychology.
+</p>
+
+<ul>
+<li><strong>Structuralism:</strong> Studies the basic elements
+of consciousness.</li>
+<li><strong>Functionalism:</strong> Examines the functions of
+mental processes and adaptation.</li>
+<li><strong>Gestalt psychology:</strong> Emphasises organised
+wholes and meaningful patterns.</li>
+<li><strong>Behaviourism:</strong> Focuses on observable behaviour
+and learning.</li>
+<li><strong>Psychoanalysis:</strong> Examines unconscious
+influences on behaviour.</li>
+<li><strong>Humanism:</strong> Emphasises personal choice,
+growth and human potential.</li>
+<li><strong>Cognitive psychology:</strong> Studies thinking,
+memory, perception and information processing.</li>
+<li><strong>Biological psychology:</strong> Investigates the
+relationship between biological processes and behaviour.</li>
+</ul>
+
+<div class="definition">
+<strong>Essential examination knowledge:</strong><br>
+Know the name of each school, its central argument, its associated
+psychologists, its contributions and its limitations.
+</div>
+</section>
+
+<section class="lesson" id="revision">
+<h2>REVISION QUESTIONS</h2>
+
+<h3>Section A: Short Answer Questions</h3>
+
+<ol>
+<li>Define the term schools of psychology.</li>
+<li>Explain why different schools of psychological thought developed.</li>
+<li>What is structuralism?</li>
+<li>Identify two psychologists associated with structuralism.</li>
+<li>Explain the role of introspection in structuralism.</li>
+<li>What is the central concern of functionalism?</li>
+<li>Discuss the contribution of William James to functionalism.</li>
+<li>Explain the meaning of Gestalt psychology.</li>
+<li>What is meant by the statement that the whole is greater than
+the sum of its parts?</li>
+<li>Explain the phi phenomenon.</li>
+<li>Define behaviourism and identify three associated psychologists.</li>
+<li>Distinguish between classical conditioning and operant conditioning.</li>
+<li>Explain positive and negative reinforcement.</li>
+<li>What is psychoanalysis?</li>
+<li>Explain the id, ego and superego.</li>
+<li>Define humanistic psychology.</li>
+<li>Explain Maslow's hierarchy of needs.</li>
+<li>What is self-actualisation?</li>
+<li>Explain the contribution of Carl Rogers to humanistic psychology.</li>
+<li>Define cognitive psychology.</li>
+<li>Discuss the contribution of Jean Piaget to cognitive psychology.</li>
+<li>Explain Vygotsky's sociocultural contribution to cognitive development.</li>
+<li>What is information processing theory?</li>
+<li>Define biological psychology.</li>
+<li>Identify four biological factors studied by biological psychologists.</li>
+</ol>
+
+<h3>Section B: Essay Questions</h3>
+
+<ol>
+<li>
+Discuss the eight major schools of psychology, explaining their
+central arguments and contributions to the development of psychology.
+</li>
+<li>
+Compare and contrast structuralism and functionalism.
+</li>
+<li>
+Examine the contributions of John B. Watson, Ivan Pavlov and
+B. F. Skinner to behaviourism.
+</li>
+<li>
+Discuss Freud's psychoanalytic theory, paying particular attention
+to the id, ego and superego.
+</li>
+<li>
+Explain Maslow's hierarchy of needs and assess its relevance
+to human motivation.
+</li>
+<li>
+Discuss the contributions of cognitive psychology to the
+understanding of learning and memory.
+</li>
+<li>
+Explain how Gestalt psychology differs from structuralism.
+</li>
+<li>
+Evaluate the argument that no single school of psychology
+can fully explain human behaviour.
+</li>
+</ol>
+</section>
+
+<section class="lesson" id="assessment">
+<h2>MODULE 2: KNOWLEDGE ASSESSMENT</h2>
+
+<p>
+Answer all ten questions. Select one correct answer for each
+question. Each question carries one mark. The pass mark is 50%.
+</p>
+
+<div id="quiz">
+
+<div class="question" data-answer="b">
+<strong>1. Structuralism is mainly concerned with:</strong>
+<label><input type="radio" name="q1" value="a"> The purpose of behaviour</label>
+<label><input type="radio" name="q1" value="b"> The basic elements of consciousness</label>
+<label><input type="radio" name="q1" value="c"> Biological inheritance only</label>
+<label><input type="radio" name="q1" value="d"> Social institutions</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="c">
+<strong>2. Which psychologist is strongly associated with functionalism?</strong>
+<label><input type="radio" name="q2" value="a"> Sigmund Freud</label>
+<label><input type="radio" name="q2" value="b"> John B. Watson</label>
+<label><input type="radio" name="q2" value="c"> William James</label>
+<label><input type="radio" name="q2" value="d"> Edward Titchener</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="a">
+<strong>3. The statement "the whole is greater than the sum of its parts" is associated with:</strong>
+<label><input type="radio" name="q3" value="a"> Gestalt psychology</label>
+<label><input type="radio" name="q3" value="b"> Behaviourism</label>
+<label><input type="radio" name="q3" value="c"> Psychoanalysis</label>
+<label><input type="radio" name="q3" value="d"> Structuralism</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="d">
+<strong>4. Classical conditioning is associated with:</strong>
+<label><input type="radio" name="q4" value="a"> Abraham Maslow</label>
+<label><input type="radio" name="q4" value="b"> Carl Rogers</label>
+<label><input type="radio" name="q4" value="c"> Jean Piaget</label>
+<label><input type="radio" name="q4" value="d"> Ivan Pavlov</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="b">
+<strong>5. Who founded psychoanalysis?</strong>
+<label><input type="radio" name="q5" value="a"> B. F. Skinner</label>
+<label><input type="radio" name="q5" value="b"> Sigmund Freud</label>
+<label><input type="radio" name="q5" value="c"> William James</label>
+<label><input type="radio" name="q5" value="d"> Max Wertheimer</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="c">
+<strong>6. Self-actualisation is mainly associated with:</strong>
+<label><input type="radio" name="q6" value="a"> John B. Watson</label>
+<label><input type="radio" name="q6" value="b"> Edward Titchener</label>
+<label><input type="radio" name="q6" value="c"> Abraham Maslow</label>
+<label><input type="radio" name="q6" value="d"> Ivan Pavlov</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="a">
+<strong>7. Cognitive psychology primarily studies:</strong>
+<label><input type="radio" name="q7" value="a"> Thinking, memory and perception</label>
+<label><input type="radio" name="q7" value="b"> Unconscious conflicts only</label>
+<label><input type="radio" name="q7" value="c"> Physical strength</label>
+<label><input type="radio" name="q7" value="d"> Social institutions only</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="d">
+<strong>8. Biological psychology examines:</strong>
+<label><input type="radio" name="q8" value="a"> Personal choice alone</label>
+<label><input type="radio" name="q8" value="b"> The basic elements of consciousness only</label>
+<label><input type="radio" name="q8" value="c"> Social relationships alone</label>
+<label><input type="radio" name="q8" value="d"> The influence of biological processes on behaviour</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="b">
+<strong>9. Which psychologist is associated with cognitive development and stages of intellectual development?</strong>
+<label><input type="radio" name="q9" value="a"> Carl Rogers</label>
+<label><input type="radio" name="q9" value="b"> Jean Piaget</label>
+<label><input type="radio" name="q9" value="c"> Sigmund Freud</label>
+<label><input type="radio" name="q9" value="d"> B. F. Skinner</label>
+<div class="feedback"></div>
+</div>
+
+<div class="question" data-answer="c">
+<strong>10. An eclectic approach to psychology means:</strong>
+<label><input type="radio" name="q10" value="a"> Using structuralism only</label>
+<label><input type="radio" name="q10" value="b"> Rejecting all psychological theories</label>
+<label><input type="radio" name="q10" value="c"> Drawing on ideas from different psychological perspectives</label>
+<label><input type="radio" name="q10" value="d"> Studying observable behaviour only</label>
+<div class="feedback"></div>
+</div>
+
+<button type="button" id="submitQuiz" onclick="markQuiz()">Submit Assessment</button>
+<button type="button" onclick="resetQuiz()">Try Again</button>
+
+<div class="result" id="quizResult"></div>
+
+</div>
+</section>
+
+<section class="lesson" id="completion">
+<h2>MODULE COMPLETION</h2>
+
+<div class="completion">
+<h3 id="completionTitle">Have you completed Module 2?</h3>
+<p>
+Ensure that you have studied all eight schools, attempted
+the revision questions and completed the knowledge assessment.
+</p>
+
+<button id="completeBtn" onclick="completeModule()">
+Mark Module 2 as Complete
+</button>
+
+<p id="completionMessage"></p>
+</div>
+
+<div class="navigation">
+<a href="psychology-module-1.html">← Module 1</a>
+<a href="psychology-home.html">Course Homepage</a>
+<a href="psychology-module-3.html">Next: Module 3 →</a>
+</div>
+</section>
+
+</main>
+</div>
+
+<footer>
+<strong>LAWBRIDGE ZAMBIA</strong>
+<p>Learn the Law. Understand Justice.</p>
+<p>Psychology · Module 2</p>
+</footer>
+
+<script>
+const STORAGE_KEY = "lawbridge_psychology_done";
+const MODULE_NUMBER = 2;
+
+function getCompleted(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");
+  return Array.isArray(saved)?saved:[];
+ }catch{
+  return [];
+ }
+}
+
+function updateProgress(){
+ const completed=getCompleted();
+ const done=completed.includes(MODULE_NUMBER);
+
+ document.getElementById("progressFill").style.width=
+  done?"100%":"0%";
+
+ document.getElementById("progressLabel").textContent=
+  done?"Module completed":"0% completed";
+
+ const btn=document.getElementById("completeBtn");
+ const message=document.getElementById("completionMessage");
+
+ if(done){
+  btn.textContent="Module Completed ✓";
+  btn.disabled=true;
+  message.textContent="Your completion has been saved on this device.";
+  document.getElementById("completionTitle").textContent=
+   "Module 2 Successfully Completed";
+ }
+}
+
+function markQuiz(){
+ const questions=document.querySelectorAll(".question");
+ let score=0;
+ let unanswered=0;
+
+ questions.forEach(question=>{
+  const selected=question.querySelector("input:checked");
+  const correct=question.dataset.answer;
+  const feedback=question.querySelector(".feedback");
+
+  if(!selected){
+   unanswered++;
+   feedback.textContent="Not answered.";
+   feedback.style.color="#a15c13";
+  }else if(selected.value===correct){
+   score++;
+   feedback.textContent="Correct!";
+   feedback.style.color="#16794b";
+  }else{
+   const correctLabel=question.querySelector(
+    'input[value="'+correct+'"]'
+   ).parentElement.textContent.trim();
+
+   feedback.textContent="Incorrect. Correct answer: "+correctLabel;
+   feedback.style.color="#b3261e";
+  }
+ });
+
+ const result=document.getElementById("quizResult");
+ const percentage=Math.round((score/questions.length)*100);
+
+ result.style.display="block";
+ result.innerHTML=
+  "<h3>Assessment Result</h3>"+
+  "<p><strong>Score:</strong> "+score+" / "+questions.length+"</p>"+
+  "<p><strong>Percentage:</strong> "+percentage+"%</p>"+
+  "<p><strong>Unanswered:</strong> "+unanswered+"</p>"+
+  "<p>"+(percentage>=50?
+   "Congratulations! You have achieved the assessment pass mark.":
+   "Continue studying and try again. You need at least 50% to pass.")+
+  "</p>";
+}
+
+function resetQuiz(){
+ document.querySelectorAll("#quiz input").forEach(input=>{
+  input.checked=false;
+ });
+
+ document.querySelectorAll(".feedback").forEach(feedback=>{
+  feedback.textContent="";
+ });
+
+ document.getElementById("quizResult").style.display="none";
+}
+
+function completeModule(){
+ const completed=getCompleted();
+
+ if(!completed.includes(MODULE_NUMBER)){
+  completed.push(MODULE_NUMBER);
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(completed));
+ }
+
+ updateProgress();
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>

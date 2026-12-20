@@ -1,0 +1,903 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Module 2: Classification and Sources of Constitutions | LAWBRIDGE Zambia</title>
+
+<style>
+:root{
+--navy:#101b35;
+--navy2:#192b4c;
+--gold:#d6ad55;
+--paper:#f4f6fa;
+--white:#fff;
+--ink:#202b3c;
+--muted:#68758a;
+--border:#e2e7ef;
+--green:#23845b;
+--red:#b83c3c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75}
+header{background:var(--navy);color:white;padding:17px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{font-size:19px;font-weight:bold;letter-spacing:1px}
+.brand span{color:var(--gold)}
+header a{color:white;text-decoration:none;font-size:13px}
+header a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:white;padding:48px 7%}
+.hero-inner{max-width:900px;margin:auto}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+.hero h1{font-size:clamp(29px,5vw,42px);line-height:1.2;margin:12px 0}
+.hero p{color:#dce3ef;max-width:750px}
+.container{width:88%;max-width:1050px;margin:35px auto 60px}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:25px;align-items:start}
+.sidebar{background:white;border:1px solid var(--border);border-radius:10px;padding:20px;position:sticky;top:20px}
+.sidebar h3{color:var(--navy);font-size:15px;margin-bottom:12px}
+.sidebar a{display:block;color:var(--muted);font-size:13px;text-decoration:none;padding:8px 0;border-bottom:1px solid #f0f2f6}
+.sidebar a:hover{color:#a47b2c}
+.lesson{min-width:0}
+.lesson-section{background:white;border:1px solid var(--border);border-radius:10px;padding:27px;margin-bottom:20px;scroll-margin-top:20px}
+.lesson-section h2{color:var(--navy);font-size:22px;margin-bottom:14px;line-height:1.35}
+.lesson-section h3{color:var(--navy2);font-size:17px;margin:20px 0 8px}
+.lesson-section p{margin-bottom:13px;font-size:14px}
+.lesson-section ul,.lesson-section ol{padding-left:23px;margin:10px 0 16px}
+.lesson-section li{font-size:14px;margin-bottom:8px}
+.tag{display:inline-block;color:#8a6826;background:#fbf3df;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin-bottom:10px}
+.callout{background:#f8f4e9;border-left:4px solid var(--gold);padding:17px;border-radius:5px;margin:18px 0;font-size:14px}
+.example{background:#f0f4fa;border-left:4px solid var(--navy2);padding:17px;border-radius:5px;margin:18px 0;font-size:14px}
+.case-box{background:#f5f7fb;border:1px solid #dce3ef;border-left:4px solid var(--navy);padding:19px;border-radius:7px;margin:18px 0}
+.case-box h3{margin-top:0}
+.case-box p{font-size:14px}
+.case-label{font-size:11px;font-weight:bold;color:#9a762d;text-transform:uppercase;letter-spacing:1px}
+.case-box a,.lesson-section a{color:#244d83;font-weight:bold}
+.definition{background:#f6f7fa;padding:16px;border-radius:7px;margin:15px 0;font-size:14px}
+.table-wrap{overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:480px}
+th,td{border:1px solid var(--border);padding:11px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:white}
+tr:nth-child(even){background:#f7f8fb}
+.objectives{background:#f3f7f5;border:1px solid #dcebe2;padding:18px;border-radius:8px}
+.objectives h3{margin-top:0;color:var(--green)}
+.quiz-question{padding:18px 0;border-bottom:1px solid var(--border)}
+.quiz-question:last-child{border-bottom:none}
+.quiz-question p{font-weight:bold;margin-bottom:10px}
+.option{display:block;padding:8px 10px;margin:6px 0;background:#f7f8fb;border:1px solid var(--border);border-radius:6px;cursor:pointer;font-size:14px}
+.option:hover{border-color:var(--gold)}
+.option input{margin-right:8px}
+.feedback{font-size:13px;margin-top:8px;font-weight:bold}
+.correct{color:var(--green)}
+.incorrect{color:var(--red)}
+.action-button{border:none;background:var(--navy);color:white;padding:12px 20px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:14px;margin-top:12px}
+.action-button:hover{background:var(--navy2)}
+.complete-button{background:var(--green)}
+.complete-button:hover{background:#176b48}
+.result{display:none;background:#f0f7f2;border:1px solid #cfe5d5;border-radius:8px;padding:17px;margin-top:18px}
+.navigation{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:25px}
+.navigation a{display:inline-block;text-decoration:none;background:var(--navy);color:white;padding:11px 17px;border-radius:6px;font-size:13px;font-weight:bold}
+.completion-area{background:white;border:1px solid var(--border);border-radius:10px;padding:25px;text-align:center;margin-top:20px}
+.completion-area h2{color:var(--navy);margin-bottom:8px}
+.completion-area p{color:var(--muted);font-size:14px}
+footer{background:var(--navy);color:#dce3ef;text-align:center;padding:25px;font-size:13px}
+footer span{color:var(--gold)}
+@media(max-width:800px){
+.layout{grid-template-columns:1fr}
+.sidebar{position:static}
+.sidebar nav{display:grid;grid-template-columns:repeat(2,1fr);gap:0 15px}
+.container{width:92%}
+.lesson-section{padding:21px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+<a href="constitutional-law-home.html">← Back to Course</a>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="eyebrow">Constitutional Law • First Year</div>
+<h1>Module 2: Classification and Sources of Constitutions</h1>
+<p>Explore the different forms of constitutions, their advantages and disadvantages, and the sources from which constitutional rules develop.</p>
+</div>
+</section>
+
+<main class="container">
+<div class="layout">
+
+<aside class="sidebar">
+<h3>Module Contents</h3>
+<nav>
+<a href="#objectives">Learning Objectives</a>
+<a href="#introduction">Introduction</a>
+<a href="#written">Written and Unwritten</a>
+<a href="#rigid">Rigid and Flexible</a>
+<a href="#unitary">Unitary and Federal</a>
+<a href="#government">Systems of Government</a>
+<a href="#sources">Sources of Constitutions</a>
+<a href="#zambia">Zambian Constitution</a>
+<a href="#cases">Important Case Law</a>
+<a href="#comparison">Comparative Summary</a>
+<a href="#summary">Module Summary</a>
+<a href="#revision">Revision Questions</a>
+<a href="#quiz">Knowledge Check</a>
+</nav>
+</aside>
+
+<div class="lesson">
+
+<section class="lesson-section" id="objectives">
+<span class="tag">Start Here</span>
+<h2>Learning Objectives</h2>
+<div class="objectives">
+<h3>By the end of this module, you should be able to:</h3>
+<ul>
+<li>Explain why constitutions are classified into different categories.</li>
+<li>Distinguish between written and unwritten constitutions.</li>
+<li>Explain the difference between rigid and flexible constitutions.</li>
+<li>Distinguish between unitary and federal constitutional arrangements.</li>
+<li>Explain presidential and parliamentary systems of government.</li>
+<li>Identify and discuss the sources of constitutional law.</li>
+<li>Explain how Zambian courts apply constitutional supremacy.</li>
+<li>Discuss important Zambian cases concerning constitutional law.</li>
+</ul>
+</div>
+</section>
+
+<section class="lesson-section" id="introduction">
+<span class="tag">Topic 1</span>
+<h2>1. Introduction to the Classification of Constitutions</h2>
+
+<p>Constitutions are not identical. Different countries organise their governments according to their political history, social conditions, legal traditions and constitutional choices.</p>
+
+<p>Some countries have a single written constitutional document, while others rely on several legal documents, judicial decisions, conventions and historical practices. Some constitutions are difficult to amend, while others can be changed through ordinary legislative procedures.</p>
+
+<p>Constitutional scholars therefore classify constitutions according to their form, amendment procedures, distribution of governmental power and systems of government.</p>
+
+<div class="callout">
+<strong>Important:</strong> These classifications are tools for understanding constitutions. A country may fall into several categories at the same time. For example, Zambia has a written constitution and a unitary system of government.
+</div>
+</section>
+
+<section class="lesson-section" id="written">
+<span class="tag">Topic 2</span>
+<h2>2. Written and Unwritten Constitutions</h2>
+
+<h3>2.1 Written Constitutions</h3>
+
+<p>A written constitution is one in which the principal constitutional rules are formally recorded in an authoritative written document or a collection of constitutional documents.</p>
+
+<p>It provides an identifiable legal text containing fundamental rules about the structure of government, distribution of powers, rights and constitutional procedures.</p>
+
+<p><strong>Examples:</strong> Zambia, South Africa and the United States of America have written constitutions.</p>
+
+<h3>Advantages of a written constitution</h3>
+<ul>
+<li><strong>Clarity:</strong> Fundamental constitutional rules can be found in an identifiable text.</li>
+<li><strong>Certainty:</strong> Public institutions and citizens can refer to the written provisions.</li>
+<li><strong>Protection against arbitrary government:</strong> Government powers and restrictions can be clearly expressed.</li>
+<li><strong>Accessibility:</strong> Citizens and courts can consult the constitutional document.</li>
+<li><strong>Constitutional supremacy:</strong> Where the constitution is supreme, it provides a standard against which other laws can be tested.</li>
+</ul>
+
+<h3>Disadvantages of a written constitution</h3>
+<ul>
+<li>Its amendment procedures may make necessary changes difficult.</li>
+<li>Disputes may arise over the interpretation of particular provisions.</li>
+<li>Its language may become outdated as society changes.</li>
+<li>A written document alone cannot guarantee that political leaders will respect constitutional principles.</li>
+</ul>
+
+<h3>2.2 Unwritten Constitutions</h3>
+
+<p>An unwritten constitution is a constitutional system in which the fundamental rules are not contained in one single authoritative constitutional document. Instead, they are drawn from different sources.</p>
+
+<p>These sources may include statutes, judicial decisions, constitutional conventions, historical practices and established constitutional principles.</p>
+
+<p>The United Kingdom is commonly used as an example of a country with an uncodified constitution.</p>
+
+<div class="callout">
+<strong>Clarification:</strong> An unwritten constitution does not mean that the country has no written laws. It means that its constitutional rules are not collected into one single supreme constitutional document.
+</div>
+
+<h3>Advantages of an unwritten constitution</h3>
+<ul>
+<li><strong>Flexibility:</strong> Constitutional arrangements may develop through legislation and established practices.</li>
+<li><strong>Adaptability:</strong> The system may respond to political and social developments without always requiring a special amendment procedure.</li>
+<li><strong>Historical development:</strong> It can reflect established institutions and constitutional traditions.</li>
+</ul>
+
+<h3>Disadvantages of an unwritten constitution</h3>
+<ul>
+<li>Constitutional rules may be scattered across different sources.</li>
+<li>It may be difficult for ordinary citizens to identify all constitutional rules.</li>
+<li>Some conventions may lack direct legal enforceability.</li>
+<li>Uncertainty may arise where constitutional practices are disputed.</li>
+</ul>
+
+</section>
+
+<section class="lesson-section" id="rigid">
+<span class="tag">Topic 3</span>
+<h2>3. Rigid and Flexible Constitutions</h2>
+
+<h3>3.1 Rigid Constitutions</h3>
+
+<p>A rigid constitution is one that requires a special procedure for amendment. The procedure is usually more demanding than the procedure used to pass ordinary legislation.</p>
+
+<p>Special amendment requirements may include a qualified majority in Parliament, a referendum, approval by particular institutions or a combination of these requirements.</p>
+
+<p>The purpose is to protect fundamental constitutional arrangements from being changed too easily by a temporary political majority.</p>
+
+<h3>Advantages of rigid constitutions</h3>
+<ul>
+<li>They promote constitutional stability.</li>
+<li>They protect fundamental constitutional principles.</li>
+<li>They may prevent a temporary majority from easily changing important constitutional arrangements.</li>
+<li>They encourage careful consideration before constitutional amendments are made.</li>
+</ul>
+
+<h3>Disadvantages of rigid constitutions</h3>
+<ul>
+<li>Necessary constitutional reforms may become difficult.</li>
+<li>Political disagreement may prevent amendments even when reform is desirable.</li>
+<li>Outdated provisions may remain in force for long periods.</li>
+</ul>
+
+<h3>3.2 Flexible Constitutions</h3>
+
+<p>A flexible constitution is one whose constitutional rules can be changed through procedures that are not substantially more difficult than ordinary law-making procedures.</p>
+
+<p>This allows constitutional arrangements to respond more easily to changing political and social conditions.</p>
+
+<h3>Advantages of flexible constitutions</h3>
+<ul>
+<li>They allow quicker constitutional adaptation.</li>
+<li>They can make institutional reforms easier.</li>
+<li>They reduce procedural obstacles to change.</li>
+</ul>
+
+<h3>Disadvantages of flexible constitutions</h3>
+<ul>
+<li>Fundamental constitutional arrangements may be more vulnerable to political changes.</li>
+<li>Frequent changes may reduce constitutional stability.</li>
+<li>A government with a strong legislative majority may have greater ability to alter constitutional arrangements.</li>
+</ul>
+
+<h3>3.3 Zambia's constitutional amendment arrangements</h3>
+
+<p>Zambia has a written constitution containing special procedures for constitutional amendments. Article 79 of the Constitution provides the framework for altering the Constitution.</p>
+
+<p>The required procedure depends on the constitutional provisions being amended. Certain provisions require approval through a referendum as well as the prescribed parliamentary procedure.</p>
+
+<p>Students should therefore avoid assuming that every constitutional amendment follows exactly the same procedure. The relevant provisions of Article 79 must be examined.</p>
+
+<div class="example">
+<strong>Example:</strong> An ordinary Act of Parliament cannot simply be used to bypass the constitutional procedure for amending the Constitution. The constitutional amendment requirements must be respected.
+</div>
+</section>
+
+<section class="lesson-section" id="unitary">
+<span class="tag">Topic 4</span>
+<h2>4. Unitary and Federal Constitutions</h2>
+
+<h3>4.1 Unitary Constitution</h3>
+
+<p>A unitary constitutional arrangement is one in which ultimate constitutional authority is concentrated in the central government, although powers may be delegated to local authorities or other public institutions.</p>
+
+<p>Local authorities may perform important functions, but their powers generally exist within the national constitutional and legal framework.</p>
+
+<p><strong>Examples:</strong> Zambia and the United Kingdom are commonly classified as unitary states.</p>
+
+<h3>Advantages of a unitary system</h3>
+<ul>
+<li>It promotes national unity and a common legal framework.</li>
+<li>It may reduce duplication of governmental structures.</li>
+<li>National policies can be coordinated centrally.</li>
+<li>It may be less expensive to administer than a federal system.</li>
+</ul>
+
+<h3>Disadvantages of a unitary system</h3>
+<ul>
+<li>Central government may become overloaded with responsibilities.</li>
+<li>Local needs may receive insufficient attention.</li>
+<li>Excessive centralisation may weaken local participation.</li>
+<li>Regional differences may not always receive adequate recognition.</li>
+</ul>
+
+<h3>4.2 Federal Constitution</h3>
+
+<p>A federal constitution divides constitutional powers between a central government and regional governments, such as states or provinces.</p>
+
+<p>Each level of government has powers protected by the constitution. Neither level is simply a subordinate administrative department of the other within its constitutionally assigned functions.</p>
+
+<p><strong>Examples:</strong> The United States of America, Germany and South Africa have federal constitutional arrangements.</p>
+
+<h3>Advantages of a federal system</h3>
+<ul>
+<li>It allows regional governments to address local needs.</li>
+<li>It distributes governmental power between different levels.</li>
+<li>It can accommodate regional, cultural and linguistic diversity.</li>
+<li>It may reduce excessive concentration of power at the centre.</li>
+</ul>
+
+<h3>Disadvantages of a federal system</h3>
+<ul>
+<li>Disputes may arise over the division of powers.</li>
+<li>Different levels of government may duplicate services.</li>
+<li>Administration may be expensive.</li>
+<li>Different regional policies may create inconsistencies.</li>
+</ul>
+
+<div class="callout">
+<strong>Important distinction:</strong> A unitary state may decentralise administrative functions without becoming a federal state. Decentralisation and federalism are not the same thing.
+</div>
+</section>
+
+<section class="lesson-section" id="government">
+<span class="tag">Topic 5</span>
+<h2>5. Presidential and Parliamentary Systems</h2>
+
+<h3>5.1 Presidential System</h3>
+
+<p>A presidential system is a system of government in which the President is both the head of state and the head of government, and the Executive is institutionally distinct from the Legislature.</p>
+
+<p>The President ordinarily obtains a separate electoral mandate from the Legislature. The President and members of the Legislature therefore have distinct constitutional positions.</p>
+
+<p><strong>Examples:</strong> Zambia and the United States of America operate presidential systems, although their constitutional arrangements are not identical.</p>
+
+<h3>Characteristics of a presidential system</h3>
+<ul>
+<li>The President serves as head of state and head of government.</li>
+<li>The Executive is institutionally separate from the Legislature.</li>
+<li>The President normally serves for a constitutionally prescribed term.</li>
+<li>The Legislature performs law-making and oversight functions.</li>
+<li>Constitutional mechanisms provide for accountability between institutions.</li>
+</ul>
+
+<h3>Advantages</h3>
+<ul>
+<li>It can provide stability through a fixed presidential term.</li>
+<li>It establishes a distinct executive leadership structure.</li>
+<li>It can promote institutional checks and balances.</li>
+</ul>
+
+<h3>Disadvantages</h3>
+<ul>
+<li>Disagreements between the Executive and Legislature may cause institutional deadlock.</li>
+<li>Concentrating executive leadership in one elected office may create risks of excessive power.</li>
+<li>Political conflict may affect cooperation between institutions.</li>
+</ul>
+
+<h3>5.2 Parliamentary System</h3>
+
+<p>A parliamentary system is one in which the Executive is drawn from and politically accountable to Parliament. The Prime Minister is generally the head of government, while the head of state may be a monarch or a separately elected or appointed President.</p>
+
+<p><strong>Example:</strong> The United Kingdom is a commonly used example of a parliamentary system.</p>
+
+<h3>Characteristics of a parliamentary system</h3>
+<ul>
+<li>The Prime Minister leads the government.</li>
+<li>The Executive is normally formed from the governing party or coalition in Parliament.</li>
+<li>The government remains politically accountable to Parliament.</li>
+<li>A government may be required to resign after losing the confidence of Parliament, subject to the applicable constitutional arrangements.</li>
+</ul>
+
+<h3>Advantages</h3>
+<ul>
+<li>It promotes accountability of the Executive to Parliament.</li>
+<li>It may encourage cooperation between the Executive and Legislature.</li>
+<li>It can allow changes in government leadership without necessarily requiring a general election.</li>
+</ul>
+
+<h3>Disadvantages</h3>
+<ul>
+<li>A government with a strong parliamentary majority may dominate Parliament.</li>
+<li>Coalition disagreements may produce political instability.</li>
+<li>Government leadership may change frequently where parliamentary support is weak.</li>
+</ul>
+</section>
+
+<section class="lesson-section" id="sources">
+<span class="tag">Topic 6</span>
+<h2>6. Sources of Constitutional Law</h2>
+
+<p>Sources of Constitutional Law are the materials, rules and recognised practices from which constitutional principles and legal obligations are derived.</p>
+
+<p>They help explain the content of constitutional rules and how those rules are interpreted and applied.</p>
+
+<h3>6.1 The Constitution</h3>
+
+<p>The Constitution is the primary source of constitutional rules in a country with a written and supreme constitution.</p>
+
+<p>It establishes government institutions, distributes powers, recognises rights and provides rules governing public authority.</p>
+
+<p>In Zambia, the Constitution is the supreme law under Article 1.</p>
+
+<h3>6.2 Legislation</h3>
+
+<p>Legislation refers to laws enacted by Parliament or made by authorised bodies under powers given by legislation.</p>
+
+<p>Some statutes regulate constitutional institutions, elections, public offices, courts and the exercise of public authority.</p>
+
+<p>However, ordinary legislation must remain consistent with the Constitution. It cannot validly override a constitutional provision merely because Parliament has enacted it.</p>
+
+<h3>6.3 Judicial Precedents and Case Law</h3>
+
+<p>Judicial precedent refers to legal principles established through decisions of courts. Courts interpret constitutional provisions, resolve constitutional disputes and explain how constitutional rules apply to particular circumstances.</p>
+
+<p>Decisions of higher courts may bind lower courts according to the applicable rules of precedent. Decisions from other jurisdictions may be persuasive where they assist in interpreting constitutional principles, but they do not automatically bind Zambian courts.</p>
+
+<div class="case-box">
+<div class="case-label">Important Zambian Authority</div>
+<h3>Mulubisha v Attorney-General [2019] ZMCC 17</h3>
+<p><strong>Legal issue:</strong> The case concerned provisions of the Chiefs Act and their consistency with the constitutional protection of chieftaincy under Article 165.</p>
+<p><strong>Decision:</strong> The Constitutional Court held that the impugned statutory provisions were inconsistent with Article 165 and were void to the extent of the inconsistency.</p>
+<p><strong>Legal principle:</strong> Ordinary legislation must conform to the Constitution. Courts can examine legislation and determine whether it is constitutionally valid.</p>
+<p><strong>Importance:</strong> This case demonstrates how judicial decisions explain and apply constitutional supremacy.</p>
+<a href="https://zambialii.org/judgments/ZMCC/2019/11/" target="_blank" rel="noopener">Read the judgment through ZambiaLII</a>
+</div>
+
+<h3>6.4 Constitutional Conventions</h3>
+
+<p>Constitutional conventions are established political practices or understandings that guide how constitutional institutions operate.</p>
+
+<p>They are generally not enforceable as ordinary legal rules by courts, although they may have considerable political and constitutional importance.</p>
+
+<p>Conventions may regulate matters such as the conduct of ministers, relations between political institutions and established procedures for exercising constitutional responsibilities.</p>
+
+<p>In a parliamentary system, for example, conventions may guide the appointment and conduct of the Prime Minister and Cabinet.</p>
+
+<h3>6.5 Customary Law and Constitutional Practice</h3>
+
+<p>Customary rules and practices may influence constitutional arrangements, particularly where the Constitution recognises traditional institutions or customary systems.</p>
+
+<p>However, customary law and customary practice must remain consistent with the Constitution. Article 1 of the Zambian Constitution expressly provides for this principle.</p>
+
+<h3>6.6 International Law</h3>
+
+<p>International law includes treaties, conventions and other recognised international legal principles. These may influence constitutional interpretation, human rights protection and the development of domestic law.</p>
+
+<p>International instruments do not automatically become enforceable domestic law in Zambia merely because Zambia has agreed to them. Their domestic application depends on the applicable constitutional and legal framework.</p>
+
+<h3>6.7 Authoritative Constitutional Writings</h3>
+
+<p>Academic books, journal articles and scholarly opinions help explain constitutional principles and identify debates in constitutional law.</p>
+
+<p>They are useful research materials, but they do not have the same binding force as legislation or binding judicial decisions.</p>
+
+<div class="callout">
+<strong>Remember:</strong> Always distinguish between a binding legal source, a persuasive authority and an academic explanation. They do not carry equal legal weight.
+</div>
+</section>
+
+<section class="lesson-section" id="zambia">
+<span class="tag">Zambian Application</span>
+<h2>7. Classification and Sources of the Zambian Constitution</h2>
+
+<p>The Zambian constitutional system can be understood through the classifications discussed in this module.</p>
+
+<h3>7.1 Zambia has a written constitution</h3>
+
+<p>Zambia has a formally recorded constitutional document. The constitutional rules are contained in an identifiable legal text rather than being scattered entirely across conventions and historical practices.</p>
+
+<h3>7.2 Zambia has a unitary system</h3>
+
+<p>Zambia is constitutionally organised as a unitary state. The country has a national system of government, although local government and decentralised administration also operate within the national legal framework.</p>
+
+<h3>7.3 Zambia has a presidential system</h3>
+
+<p>The Constitution provides for a President who serves as head of state and head of government. The Executive and Legislature have separate constitutional responsibilities.</p>
+
+<h3>7.4 Zambia has special constitutional amendment procedures</h3>
+
+<p>Article 79 provides procedures for constitutional amendment. These procedures distinguish constitutional amendments from ordinary legislation.</p>
+
+<h3>7.5 Constitutional supremacy</h3>
+
+<p>Article 1 establishes that the Constitution is the supreme law of the Republic of Zambia. Other written law, customary law and customary practice that are inconsistent with its provisions are void to the extent of the inconsistency.</p>
+
+<div class="example">
+<strong>Application:</strong> If an Act of Parliament conflicts with a constitutional provision, the constitutional provision prevails. The court may determine the inconsistency and its legal consequences.
+</div>
+
+</section>
+
+<section class="lesson-section" id="cases">
+<span class="tag">Case Law Focus</span>
+<h2>8. Important Zambian Constitutional Cases</h2>
+
+<p>Case law is essential to understanding how constitutional principles operate in practice. The following decisions illustrate constitutional supremacy, constitutional amendment and interpretation.</p>
+
+<div class="case-box">
+<div class="case-label">Case 1 • Constitutional Supremacy and Amendment</div>
+<h3>In Re: Implied Amendment of the Constitution; In Re: Corrupt Practices Act [1984] ZMHC 4</h3>
+
+<p><strong>Background:</strong> The case concerned a provision of the Corrupt Practices Act that required a person to give evidence under oath. The requirement was challenged because it conflicted with the constitutional protection against being compelled to give evidence.</p>
+
+<p><strong>Legal issue:</strong> Could an ordinary statutory provision operate inconsistently with the Constitution on the assumption that the Constitution had been impliedly amended?</p>
+
+<p><strong>Decision:</strong> The court rejected the idea that the Constitution could be treated as having been impliedly amended in that manner. The conflicting statutory provision was held invalid.</p>
+
+<p><strong>Legal principle:</strong> A constitutional amendment must comply with the prescribed constitutional amendment procedure. Ordinary legislation cannot indirectly amend the Constitution by implication.</p>
+
+<p><strong>Importance:</strong> The case demonstrates that the Constitution occupies a superior legal position and that constitutional amendment procedures must be respected.</p>
+
+<a href="https://zambialii.org/judgments/all/1984/" target="_blank" rel="noopener">Find the decision through ZambiaLII</a>
+</div>
+
+<div class="case-box">
+<div class="case-label">Case 2 • Constitutional Supremacy and Customary Law</div>
+<h3>Mulubisha v Attorney-General [2019] ZMCC 17</h3>
+
+<p><strong>Background:</strong> The case concerned provisions of the Chiefs Act dealing with the recognition and withdrawal of recognition of chiefs.</p>
+
+<p><strong>Legal issue:</strong> Whether the challenged statutory provisions were consistent with Article 165 of the Constitution, which protects the recognition of chieftaincy according to culture, custom and tradition.</p>
+
+<p><strong>Decision:</strong> The Constitutional Court found the challenged provisions inconsistent with Article 165 and void to the extent of the inconsistency.</p>
+
+<p><strong>Legal principle:</strong> Legislation cannot override constitutional protection. Customary institutions must also be understood within the constitutional framework.</p>
+
+<p><strong>Importance:</strong> The case demonstrates the relationship between legislation, customary institutions and constitutional supremacy.</p>
+
+<a href="https://zambialii.org/judgments/ZMCC/2019/11/" target="_blank" rel="noopener">Read the judgment through ZambiaLII</a>
+</div>
+
+<div class="case-box">
+<div class="case-label">Case 3 • Constitutional Interpretation</div>
+<h3>Shah and Another v Attorney-General [2022] ZMCC 3</h3>
+
+<p><strong>Legal issue:</strong> The Constitutional Court considered principles governing the interpretation of constitutional provisions.</p>
+
+<p><strong>Judicial approach:</strong> The Court emphasised that constitutional provisions should not be interpreted in isolation. Relevant provisions must be considered together and the Constitution should be interpreted in a manner that gives effect to its purposes, values and principles.</p>
+
+<p><strong>Legal principle:</strong> Constitutional interpretation requires a holistic approach. A provision should be read within the wider constitutional framework rather than separated from related provisions.</p>
+
+<p><strong>Importance:</strong> The case is useful when explaining why constitutional interpretation requires attention to the text, context, values and objectives of the Constitution.</p>
+
+<a href="https://sheriahub.com/cases/zm/caselaw/shah-and-anor-v-the-attorney-general-ccz-17-of-2021-2022-zmcc-3-25-january-2022.pdf" target="_blank" rel="noopener">Read the judgment</a>
+</div>
+
+<div class="case-box">
+<div class="case-label">Case 4 • Supremacy of the Constitution</div>
+<h3>Zambia National Commercial Bank PLC v Musonda and Others [2018] ZMCC 13</h3>
+
+<p><strong>Legal issue:</strong> The case involved constitutional consistency and the legal position of legislation under the Constitution.</p>
+
+<p><strong>Judicial principle:</strong> The Constitutional Court referred to the established principle that the Constitution is supreme and that laws inconsistent with it are void to the extent of the inconsistency.</p>
+
+<p><strong>Importance:</strong> This decision provides a useful illustration of the application of constitutional supremacy by the Constitutional Court.</p>
+
+<a href="https://media.zambialii.org/media/judgment/34149/source_file/zambia-national-commercial-bank-plc-v-musonda-and-others-2018-zmcc-13-13-june-2018.pdf" target="_blank" rel="noopener">Read the judgment</a>
+</div>
+
+<div class="callout">
+<strong>Case-reading technique:</strong> When studying a judgment, identify the material facts, legal issue, court's decision, reasoning and legal principle. Do not confuse the arguments made by the parties with the final decision of the court.
+</div>
+</section>
+
+<section class="lesson-section" id="comparison">
+<span class="tag">Quick Comparison</span>
+<h2>9. Comparative Summary of Constitutional Classifications</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>First category</th>
+<th>Second category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Form</td>
+<td>Written: principal rules are formally recorded.</td>
+<td>Unwritten or uncodified: rules come from several sources.</td>
+</tr>
+<tr>
+<td>Amendment</td>
+<td>Rigid: special amendment procedure.</td>
+<td>Flexible: amendment is comparatively easier.</td>
+</tr>
+<tr>
+<td>Distribution of power</td>
+<td>Unitary: ultimate authority is concentrated nationally.</td>
+<td>Federal: constitutional power is divided between levels of government.</td>
+</tr>
+<tr>
+<td>Government system</td>
+<td>Presidential: separate executive electoral mandate.</td>
+<td>Parliamentary: executive is politically accountable to Parliament.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>These classifications are not mutually exclusive. A country may have a written, rigid, unitary constitution and a presidential system at the same time.</p>
+</section>
+
+<section class="lesson-section" id="summary">
+<span class="tag">Revision Summary</span>
+<h2>10. Module Summary</h2>
+
+<p>Constitutions are classified according to their form, amendment procedures, distribution of power and systems of government.</p>
+
+<p>Written constitutions contain formally recorded constitutional rules, while uncodified constitutions draw their rules from several sources. Rigid constitutions require special amendment procedures, whereas flexible constitutions allow comparatively easier changes.</p>
+
+<p>Unitary systems concentrate ultimate constitutional authority at the national level, while federal systems divide constitutional powers between different levels of government. Presidential and parliamentary systems describe different arrangements for organising the Executive and its relationship with the Legislature.</p>
+
+<p>The sources of Constitutional Law include the Constitution, legislation, judicial precedents, constitutional conventions, customary law, international law and authoritative academic writings.</p>
+
+<p>Zambian case law demonstrates that the Constitution is supreme and that ordinary legislation must comply with constitutional requirements.</p>
+
+<div class="callout">
+<strong>Key authorities to remember:</strong>
+<ul>
+<li>Article 1 – Supremacy of the Constitution.</li>
+<li>Article 79 – Constitutional amendment procedure.</li>
+<li>Article 165 – Protection of chieftaincy according to culture, custom and tradition.</li>
+<li><em>In Re: Implied Amendment of the Constitution</em> [1984] ZMHC 4.</li>
+<li><em>Mulubisha v Attorney-General</em> [2019] ZMCC 17.</li>
+<li><em>Shah and Another v Attorney-General</em> [2022] ZMCC 3.</li>
+</ul>
+</div>
+</section>
+
+<section class="lesson-section" id="revision">
+<span class="tag">Independent Study</span>
+<h2>11. Revision Questions</h2>
+<ol>
+<li>Explain the meaning of a written constitution and discuss its advantages and disadvantages.</li>
+<li>Distinguish between written and unwritten constitutions.</li>
+<li>Discuss the differences between rigid and flexible constitutions.</li>
+<li>Explain the distinction between unitary and federal constitutional arrangements.</li>
+<li>Compare presidential and parliamentary systems of government.</li>
+<li>Identify and explain six sources of Constitutional Law.</li>
+<li>Discuss the importance of judicial precedent as a source of Constitutional Law.</li>
+<li>Explain the principle established in <em>In Re: Implied Amendment of the Constitution</em> [1984] ZMHC 4.</li>
+<li>Discuss the constitutional significance of <em>Mulubisha v Attorney-General</em> [2019] ZMCC 17.</li>
+<li>Explain why constitutional provisions should be interpreted as a whole, with reference to <em>Shah and Another v Attorney-General</em> [2022] ZMCC 3.</li>
+</ol>
+</section>
+
+<section class="lesson-section" id="quiz">
+<span class="tag">Knowledge Check</span>
+<h2>12. Test Your Understanding</h2>
+<p>Answer all eight questions. Each question carries one mark.</p>
+
+<form id="quizForm">
+
+<div class="quiz-question">
+<p>1. Which country is commonly used as an example of an uncodified constitution?</p>
+<label class="option"><input type="radio" name="q1" value="a"> Zambia</label>
+<label class="option"><input type="radio" name="q1" value="b"> United States of America</label>
+<label class="option"><input type="radio" name="q1" value="c"> United Kingdom</label>
+<label class="option"><input type="radio" name="q1" value="d"> South Africa</label>
+<div class="feedback" id="feedback1"></div>
+</div>
+
+<div class="quiz-question">
+<p>2. A rigid constitution is one that:</p>
+<label class="option"><input type="radio" name="q2" value="a"> Cannot ever be amended.</label>
+<label class="option"><input type="radio" name="q2" value="b"> Requires a special procedure for amendment.</label>
+<label class="option"><input type="radio" name="q2" value="c"> Contains no written provisions.</label>
+<label class="option"><input type="radio" name="q2" value="d"> Is amended only by the Judiciary.</label>
+<div class="feedback" id="feedback2"></div>
+</div>
+
+<div class="quiz-question">
+<p>3. Which of the following best describes a federal system?</p>
+<label class="option"><input type="radio" name="q3" value="a"> All authority is exercised by local councils.</label>
+<label class="option"><input type="radio" name="q3" value="b"> Government has no constitutional limits.</label>
+<label class="option"><input type="radio" name="q3" value="c"> Constitutional powers are divided between central and regional governments.</label>
+<label class="option"><input type="radio" name="q3" value="d"> The Judiciary makes all government policy.</label>
+<div class="feedback" id="feedback3"></div>
+</div>
+
+<div class="quiz-question">
+<p>4. Which article of the Zambian Constitution provides for constitutional amendment?</p>
+<label class="option"><input type="radio" name="q4" value="a"> Article 1</label>
+<label class="option"><input type="radio" name="q4" value="b"> Article 2</label>
+<label class="option"><input type="radio" name="q4" value="c"> Article 165</label>
+<label class="option"><input type="radio" name="q4" value="d"> Article 79</label>
+<div class="feedback" id="feedback4"></div>
+</div>
+
+<div class="quiz-question">
+<p>5. Which of the following is an example of a constitutional convention?</p>
+<label class="option"><input type="radio" name="q5" value="a"> A written constitutional article.</label>
+<label class="option"><input type="radio" name="q5" value="b"> An established political practice guiding constitutional institutions.</label>
+<label class="option"><input type="radio" name="q5" value="c"> A criminal sentence imposed by a court.</label>
+<label class="option"><input type="radio" name="q5" value="d"> A private commercial contract.</label>
+<div class="feedback" id="feedback5"></div>
+</div>
+
+<div class="quiz-question">
+<p>6. What principle is illustrated by <em>Mulubisha v Attorney-General</em> [2019] ZMCC 17?</p>
+<label class="option"><input type="radio" name="q6" value="a"> Parliament has unlimited authority.</label>
+<label class="option"><input type="radio" name="q6" value="b"> Customary law always overrides the Constitution.</label>
+<label class="option"><input type="radio" name="q6" value="c"> Legislation inconsistent with the Constitution is void to the extent of the inconsistency.</label>
+<label class="option"><input type="radio" name="q6" value="d"> Courts cannot examine legislation.</label>
+<div class="feedback" id="feedback6"></div>
+</div>
+
+<div class="quiz-question">
+<p>7. What principle was established in <em>In Re: Implied Amendment of the Constitution</em> [1984] ZMHC 4?</p>
+<label class="option"><input type="radio" name="q7" value="a"> The Constitution can be amended by implication through ordinary legislation.</label>
+<label class="option"><input type="radio" name="q7" value="b"> Constitutional amendments must follow the prescribed procedure.</label>
+<label class="option"><input type="radio" name="q7" value="c"> Parliament cannot enact legislation.</label>
+<label class="option"><input type="radio" name="q7" value="d"> All customary law is unconstitutional.</label>
+<div class="feedback" id="feedback7"></div>
+</div>
+
+<div class="quiz-question">
+<p>8. According to <em>Shah and Another v Attorney-General</em> [2022] ZMCC 3, constitutional provisions should generally be:</p>
+<label class="option"><input type="radio" name="q8" value="a"> Read in isolation.</label>
+<label class="option"><input type="radio" name="q8" value="b"> Ignored where they are difficult to interpret.</label>
+<label class="option"><input type="radio" name="q8" value="c"> Read together as part of the wider constitutional framework.</label>
+<label class="option"><input type="radio" name="q8" value="d"> Interpreted only through political opinions.</label>
+<div class="feedback" id="feedback8"></div>
+</div>
+
+<button type="submit" class="action-button">Submit Answers</button>
+</form>
+
+<div class="result" id="quizResult">
+<h3 id="resultHeading"></h3>
+<p id="resultText"></p>
+<button type="button" class="action-button" onclick="resetQuiz()">Try Again</button>
+</div>
+</section>
+
+<div class="completion-area">
+<h2>Module Completion</h2>
+<p>After studying the notes and attempting the knowledge check, mark this module as completed.</p>
+<button type="button" class="action-button complete-button" id="completeButton" onclick="completeModule()">Mark Module as Completed ✓</button>
+<p id="completionMessage" style="margin-top:12px;font-weight:bold"></p>
+</div>
+
+<div class="navigation">
+<a href="constitutional-law-module-1.html">← Previous: Module 1</a>
+<a href="constitutional-law-module-3.html">Next: Module 3 →</a>
+</div>
+
+</div>
+</div>
+</main>
+
+<footer>
+<p>© 2026 <span>LAWBRIDGE ZAMBIA</span>. Learn the Law. Understand Justice.</p>
+</footer>
+
+<script>
+const correctAnswers = {
+q1:{
+answer:"c",
+explanation:"The United Kingdom is commonly classified as having an uncodified constitution."
+},
+q2:{
+answer:"b",
+explanation:"A rigid constitution requires a special amendment procedure."
+},
+q3:{
+answer:"c",
+explanation:"Federalism divides constitutionally protected powers between central and regional governments."
+},
+q4:{
+answer:"d",
+explanation:"Article 79 provides the constitutional amendment procedure in Zambia."
+},
+q5:{
+answer:"b",
+explanation:"Constitutional conventions are established political practices guiding constitutional institutions."
+},
+q6:{
+answer:"c",
+explanation:"The Court applied constitutional supremacy and found the challenged statutory provisions inconsistent with Article 165."
+},
+q7:{
+answer:"b",
+explanation:"The case demonstrates that constitutional amendment must follow the prescribed constitutional procedure."
+},
+q8:{
+answer:"c",
+explanation:"The Court emphasised holistic interpretation, considering relevant provisions together and giving effect to constitutional purposes and values."
+}
+};
+
+document.getElementById("quizForm").addEventListener("submit",function(event){
+event.preventDefault();
+
+let score=0;
+let unanswered=[];
+
+for(let i=1;i<=8;i++){
+const name="q"+i;
+const selected=document.querySelector('input[name="'+name+'"]:checked');
+const feedback=document.getElementById("feedback"+i);
+
+if(!selected){
+unanswered.push(i);
+feedback.textContent="Please answer this question.";
+feedback.className="feedback incorrect";
+continue;
+}
+
+if(selected.value===correctAnswers[name].answer){
+score++;
+feedback.textContent="Correct. "+correctAnswers[name].explanation;
+feedback.className="feedback correct";
+}else{
+feedback.textContent="Incorrect. "+correctAnswers[name].explanation;
+feedback.className="feedback incorrect";
+}
+}
+
+document.getElementById("quizResult").style.display="block";
+
+if(unanswered.length>0){
+document.getElementById("resultHeading").textContent="Some questions are unanswered.";
+document.getElementById("resultText").textContent="Please answer all eight questions before submitting again.";
+}else{
+const percentage=Math.round(score/8*100);
+document.getElementById("resultHeading").textContent="Your Score: "+score+" / 8 ("+percentage+"%)";
+
+if(percentage>=80){
+document.getElementById("resultText").textContent="Excellent work. You have demonstrated a strong understanding of this module.";
+}else if(percentage>=50){
+document.getElementById("resultText").textContent="Good effort. Review the explanations and strengthen the areas you missed.";
+}else{
+document.getElementById("resultText").textContent="Keep studying. Revisit the lesson and attempt the assessment again.";
+}
+}
+
+document.getElementById("quizResult").scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+function resetQuiz(){
+document.getElementById("quizForm").reset();
+
+for(let i=1;i<=8;i++){
+const feedback=document.getElementById("feedback"+i);
+feedback.textContent="";
+feedback.className="feedback";
+}
+
+document.getElementById("quizResult").style.display="none";
+}
+
+function completeModule(){
+let completed=JSON.parse(localStorage.getItem("lawbridge_constitutional_done")||"[]");
+
+if(!completed.includes(2)){
+completed.push(2);
+}
+
+localStorage.setItem("lawbridge_constitutional_done",JSON.stringify(completed));
+
+document.getElementById("completeButton").textContent="Module Completed ✓";
+document.getElementById("completionMessage").textContent="Your progress has been saved. Return to the course homepage to view your progress.";
+document.getElementById("completeButton").disabled=true;
+document.getElementById("completeButton").style.opacity="0.75";
+}
+
+(function checkCompletion(){
+const completed=JSON.parse(localStorage.getItem("lawbridge_constitutional_done")||"[]");
+
+if(completed.includes(2)){
+document.getElementById("completeButton").textContent="Module Completed ✓";
+document.getElementById("completeButton").disabled=true;
+document.getElementById("completeButton").style.opacity="0.75";
+document.getElementById("completionMessage").textContent="You have already completed this module.";
+}
+})();
+</script>
+
+</body>
+</html>

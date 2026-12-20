@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<meta name="description" content="JURAVIA Criminal Law II Module 1: comprehensive Zambian legal learning on attempts, procurement, conspiracy, participation, common purpose and accessories after the fact.">
+<title>Criminal Law II – Module 1 | JURAVIA</title>
+
+<style>
+:root{
+  --navy:#101b35;
+  --navy2:#172747;
+  --gold:#d6ad55;
+  --paper:#f5f7fb;
+  --ink:#172033;
+  --muted:#667085;
+  --line:#e3e8f0;
+  --white:#fff;
+  --green:#147d55;
+  --red:#b42318;
+  --blue:#175cd3;
+  --purple:#6941c6;
+  --teal:#087e8b;
+  --shadow:0 12px 35px rgba(16,27,53,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,Arial,sans-serif;
+  line-height:1.7;
+}
+header{
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:24px max(20px,calc((100% - 1180px)/2));
+}
+.topline{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.brand{
+  font-weight:900;
+  letter-spacing:2px;
+  color:var(--gold);
+  font-size:17px;
+}
+.brand small{
+  display:block;
+  color:#d6deed;
+  font-size:9px;
+  letter-spacing:2.5px;
+  font-weight:600;
+}
+.back{
+  color:#fff;
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,.3);
+  padding:8px 13px;
+  border-radius:9px;
+  font-size:13px;
+}
+.back:hover{background:rgba(255,255,255,.1)}
+.hero{
+  padding:32px 0 18px;
+  max-width:900px;
+}
+.eyebrow{
+  color:var(--gold);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+}
+h1{
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.1;
+  margin:10px 0;
+}
+.hero p{color:#d6deed;margin:0;max-width:760px}
+.wrap{
+  max-width:1180px;
+  margin:26px auto;
+  padding:0 18px;
+  display:grid;
+  grid-template-columns:310px minmax(0,1fr);
+  gap:22px;
+}
+aside,.content{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow:var(--shadow);
+}
+aside{
+  padding:18px;
+  height:max-content;
+  position:sticky;
+  top:16px;
+}
+.side-title{
+  font-size:13px;
+  font-weight:800;
+  color:var(--navy);
+  margin:0 0 12px;
+}
+.progress-label{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:var(--muted);
+  margin:12px 0 6px;
+}
+.progress{
+  height:8px;
+  background:#edf0f5;
+  border-radius:99px;
+  overflow:hidden;
+}
+.progress span{
+  display:block;
+  height:100%;
+  width:0;
+  background:var(--gold);
+  transition:width .25s;
+}
+#topiclist{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  margin-top:16px;
+}
+.module-link{
+  display:block;
+  margin-top:18px;
+  padding:12px 13px;
+  border-radius:10px;
+  background:#f3ead5;
+  color:#14213d;
+  text-decoration:none;
+  font-weight:700;
+  font-size:13px;
+  line-height:1.45;
+  border:1px solid #dfc98f;
+}
+.module-link:hover{background:#ead9b2}
+.topic-btn{
+  width:100%;
+  text-align:left;
+  background:#fff;
+  border:1px solid transparent;
+  border-radius:10px;
+  padding:11px 12px;
+  cursor:pointer;
+  color:#344054;
+  font-size:13px;
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+}
+.topic-btn:hover{background:#f7f8fb}
+.topic-btn.active{
+  background:#fff8e8;
+  border-color:#ead7a8;
+  color:var(--navy);
+  font-weight:700;
+}
+.topic-num{color:#a17a2d;font-weight:800;min-width:20px}
+.content{
+  padding:clamp(20px,4vw,38px);
+  min-height:600px;
+}
+.content-top{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.pill{
+  background:#f2f4f7;
+  color:#475467;
+  padding:5px 10px;
+  border-radius:99px;
+  font-size:11px;
+  font-weight:700;
+}
+h2{
+  font-size:clamp(24px,3vw,32px);
+  line-height:1.2;
+  color:var(--navy);
+  margin:15px 0 8px;
+}
+h3{
+  font-size:18px;
+  color:var(--navy);
+  margin:27px 0 8px;
+}
+h4{
+  color:var(--navy);
+  margin:0 0 7px;
+  font-size:15px;
+}
+p{margin:10px 0}
+ul,ol{padding-left:22px}
+li{margin:7px 0}
+a{color:#174d70}
+a:hover{text-decoration:none}
+.callout{
+  background:#fff9eb;
+  border-left:4px solid var(--gold);
+  padding:15px 17px;
+  border-radius:8px;
+  margin:20px 0;
+}
+.lawbox{
+  background:#f4f7fb;
+  border:1px solid var(--line);
+  padding:15px 17px;
+  border-radius:10px;
+  margin:18px 0;
+}
+.lawbox strong{color:var(--navy)}
+.example{
+  background:#f0f8f4;
+  border-left:4px solid var(--green);
+  padding:15px 17px;
+  border-radius:8px;
+  margin:18px 0;
+}
+.warning{
+  background:#fff2f0;
+  border-left:4px solid var(--red);
+  padding:15px 17px;
+  border-radius:8px;
+  margin:18px 0;
+}
+.think{
+  background:#f4f0ff;
+  border-left:4px solid var(--purple);
+  padding:15px 17px;
+  border-radius:8px;
+  margin:18px 0;
+}
+.scenario{
+  background:#edf8fb;
+  border-left:4px solid var(--teal);
+  padding:15px 17px;
+  border-radius:8px;
+  margin:18px 0;
+}
+.case-study{
+  background:#eaf0fb;
+  border:2px solid #29466f;
+  border-radius:15px;
+  padding:18px;
+  margin:24px 0;
+  box-shadow:0 8px 22px rgba(16,27,53,.08);
+}
+.case-heading{
+  background:linear-gradient(120deg,#101b35,#29466f);
+  color:#fff;
+  border-radius:10px;
+  padding:15px 17px;
+  margin-bottom:15px;
+}
+.case-heading h3{
+  color:#fff;
+  margin:0 0 5px;
+  font-size:18px;
+}
+.case-heading p{
+  color:#e1e9f5;
+  font-size:13px;
+  margin:0;
+}
+.case-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
+}
+.case-part{
+  border-radius:10px;
+  padding:14px;
+  border:1px solid rgba(16,27,53,.12);
+  min-width:0;
+}
+.case-part p:last-child{margin-bottom:0}
+.case-part ul,.case-part ol{margin-bottom:0}
+.case-part.facts{background:#fff3df;border-color:#e8c98d}
+.case-part.issue{background:#eaf2ff;border-color:#a9c5f0}
+.case-part.holding{background:#e8f7ef;border-color:#9bd2b3}
+.case-part.reasoning{background:#f2edff;border-color:#c9b8f2}
+.case-part.principle{background:#e5f7f8;border-color:#9dd5d9}
+.case-part.application{background:#fff0f0;border-color:#eab4b4}
+.case-part h4{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  font-size:14px;
+}
+.case-part h4 span{
+  width:25px;
+  height:25px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:7px;
+  background:rgba(16,27,53,.09);
+  font-size:12px;
+}
+.case-note{
+  font-size:12px;
+  color:#475467;
+  margin-top:12px;
+  padding-top:10px;
+  border-top:1px solid rgba(16,27,53,.13);
+}
+.muted{color:var(--muted);font-size:13px}
+.small-note{font-size:12px;color:var(--muted)}
+.actions{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  margin-top:34px;
+  padding-top:20px;
+  border-top:1px solid var(--line);
+}
+button.primary,button.secondary{
+  border:0;
+  border-radius:9px;
+  padding:11px 17px;
+  font-weight:700;
+  cursor:pointer;
+}
+button.primary{background:var(--navy);color:#fff}
+button.primary:hover{background:#24385f}
+button.secondary{background:#eef1f6;color:var(--navy)}
+button:disabled{opacity:.4;cursor:not-allowed}
+.quiz{
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:16px;
+  margin:18px 0;
+}
+.quiz-question{font-weight:700;color:var(--navy);margin-bottom:12px}
+.option{
+  display:block;
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:10px 12px;
+  margin:7px 0;
+  cursor:pointer;
+}
+.option:hover{background:#f7f8fb}
+.option input{margin-right:8px}
+.feedback{font-size:13px;margin-top:10px;font-weight:700}
+.correct{color:var(--green)}
+.incorrect{color:var(--red)}
+.completion{
+  display:none;
+  background:#edf8f2;
+  border:1px solid #b7e0c9;
+  color:#145c3d;
+  padding:14px 16px;
+  border-radius:10px;
+  margin-top:20px;
+}
+.revision-table{
+  width:100%;
+  border-collapse:collapse;
+  margin:17px 0;
+  font-size:13px;
+}
+.revision-table th,.revision-table td{
+  border:1px solid var(--line);
+  padding:10px;
+  text-align:left;
+  vertical-align:top;
+}
+.revision-table th{
+  background:#edf1f7;
+  color:var(--navy);
+}
+.footer{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 18px 30px;
+  color:var(--muted);
+  font-size:12px;
+}
+@media(max-width:800px){
+  .wrap{grid-template-columns:1fr}
+  aside{position:static}
+  #topiclist{display:grid;grid-template-columns:1fr 1fr}
+  .content{min-height:0}
+}
+@media(max-width:560px){
+  .case-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  #topiclist{grid-template-columns:1fr}
+  .actions button{flex:1}
+  .case-study{padding:12px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="topline">
+    <div class="brand">
+      JURAVIA
+      <small>LEARN THE LAW. UNDERSTAND JUSTICE.</small>
+    </div>
+    <a class="back" href="criminal-law-ii-home.html">← Back to Course</a>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">LLB Learning Resources · Criminal Law II</div>
+    <h1>Inchoate and Participatory Offences</h1>
+    <p>
+      Explore when criminal responsibility arises before an intended offence
+      is completed, and how Zambian law treats people who assist, encourage,
+      organise or conceal criminal conduct.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <aside>
+    <p class="side-title">MODULE 1 CONTENT</p>
+
+    <div class="progress-label">
+      <span>Lesson progress</span>
+      <strong id="progressText">0%</strong>
+    </div>
+
+    <div class="progress" role="progressbar"
+      aria-label="Module progress"
+      aria-valuemin="0" aria-valuemax="100"
+      aria-valuenow="0" id="progressContainer">
+      <span id="progressBar"></span>
+    </div>
+
+    <nav id="topiclist" aria-label="Lesson topics"></nav>
+
+    <a class="module-link" href="criminal-law-ii-module-2.html">
+      Continue to Module 2: Offences Against the Person →
+    </a>
+
+    <p class="muted" style="margin-top:16px">
+      Your progress is saved in this browser on this device.
+    </p>
+  </aside>
+
+  <section class="content">
+    <div class="content-top">
+      <span class="pill" id="topicCount">TOPIC 1 OF 7</span>
+      <span class="pill">CRIMINAL LAW II</span>
+    </div>
+
+    <article id="lessonContent" aria-live="polite"></article>
+
+    <div class="completion" id="completionMessage">
+      <strong>Module 1 completed.</strong>
+      You have reached the end of this module. You can continue to Module 2
+      or revisit any topic using the topic list.
+    </div>
+
+    <div class="actions">
+      <button class="secondary" id="prevBtn" type="button">← Previous</button>
+      <button class="primary" id="nextBtn" type="button">Next topic →</button>
+    </div>
+  </section>
+</main>
+
+<div class="footer">
+  <p>
+    <strong>Study note:</strong> This learning material is an educational aid,
+    not legal advice. Consult the current revised legislation and full
+    judgments before relying on a legal proposition.
+  </p>
+  <p>JURAVIA · Criminal Law II · Module 1</p>
+</div>
+
+<script>
+"use strict";
+
+/* =========================================================
+   JURAVIA – CRIMINAL LAW II
+   MODULE 1: INCHOATE AND PARTICIPATORY OFFENCES
+
+   Existing progress key retained:
+   lawbridge_crim2_done
+========================================================= */
+
+const STORAGE_KEY = "lawbridge_crim2_done";
+
+const caseStudy = (name, citation, facts, issue, holding, reasoning, principle, application, link, note="") => `
+<div class="case-study">
+  <div class="case-heading">
+    <h3>${name}</h3>
+    <p>${citation}</p>
+  </div>
+
+  <div class="case-grid">
+    <section class="case-part facts">
+      <h4><span>01</span> Facts of the Case</h4>
+      <p>${facts}</p>
+    </section>
+
+    <section class="case-part issue">
+      <h4><span>02</span> Legal Issue</h4>
+      <p>${issue}</p>
+    </section>
+
+    <section class="case-part holding">
+      <h4><span>03</span> Holding / Decision</h4>
+      <p>${holding}</p>
+    </section>
+
+    <section class="case-part reasoning">
+      <h4><span>04</span> Court's Legal Reasoning</h4>
+      <p>${reasoning}</p>
+    </section>
+
+    <section class="case-part principle">
+      <h4><span>05</span> Legal Principle</h4>
+      <p>${principle}</p>
+    </section>
+
+    <section class="case-part application">
+      <h4><span>06</span> Practical Application</h4>
+      <p>${application}</p>
+    </section>
+  </div>
+
+  ${link ? `<p class="case-note"><strong>Primary source:</strong> <a href="${link}" target="_blank" rel="noopener">Read the judgment</a></p>` : ""}
+  ${note ? `<p class="case-note">${note}</p>` : ""}
+</div>`;
+
+const course = [
+
+/* =========================================================
+   TOPIC 1
+========================================================= */
+{
+ title:"Introduction to inchoate offences",
+ html:`
+ <h2>Introduction to Inchoate and Participatory Offences</h2>
+
+ <h3>1.1 Learning outcomes</h3>
+ <p>By the end of this topic, you should be able to:</p>
+ <ul>
+   <li>Explain the meaning of an inchoate offence.</li>
+   <li>Distinguish intention, preparation, attempt and a completed offence.</li>
+   <li>Explain why criminal law recognises liability for certain incomplete offences.</li>
+   <li>Distinguish inchoate offences from forms of participation in crime.</li>
+   <li>Identify the principal provisions of the Zambian Penal Code relevant to this module.</li>
+ </ul>
+
+ <h3>1.2 What is an inchoate offence?</h3>
+ <p>The word <em>inchoate</em> describes something that has begun but has not reached completion. In criminal law, an inchoate offence is conduct which is criminal even though the intended substantive offence has not necessarily been completed.</p>
+
+ <p>For example, a person may intend to break into a shop and steal property. The person may be arrested after beginning to force open the shop's door, before taking anything. Depending on the evidence, the person may be liable for an attempted offence even though the intended theft was not completed.</p>
+
+ <p>Inchoate offences are important because the law does not always have to wait until the intended harm has occurred. However, the law must also protect people from being punished merely because they have criminal thoughts or suspicious intentions.</p>
+
+ <div class="example">
+   <strong>Everyday illustration:</strong> Imagine a student who thinks about stealing a lecturer's laptop. The student discusses the idea privately but does nothing. The student has a dishonest thought, but the thought alone does not establish an attempt to steal. Criminal liability requires the elements of a recognised offence.
+ </div>
+
+ <h3>1.3 The difference between intention, preparation and attempt</h3>
+ <p>These stages must not be confused.</p>
+
+ <div class="lawbox">
+   <p><strong>Intention:</strong> A person's decision or purpose to bring about a particular result.</p>
+   <p><strong>Preparation:</strong> Steps taken to make the intended offence possible. Examples may include acquiring equipment, studying a location or arranging transport.</p>
+   <p><strong>Attempt:</strong> Conduct that has crossed the statutory threshold in section 389 by beginning to put the intention into execution through means adapted to its fulfilment and manifesting it through an overt act.</p>
+   <p><strong>Completed offence:</strong> The prosecution proves all the elements of the substantive offence itself.</p>
+ </div>
+
+ <p>Preparation is not automatically criminal merely because it is connected to an unlawful plan. Some preparatory conduct may independently constitute an offence under a specific statutory provision, but the prosecution must identify that provision and prove its elements.</p>
+
+ <div class="scenario">
+   <strong>Think through these stages:</strong>
+   <ol>
+     <li>A decides to steal a motor vehicle.</li>
+     <li>A searches online for information about the vehicle.</li>
+     <li>A purchases equipment that may be used to break into it.</li>
+     <li>A approaches the vehicle, uses the equipment to force its lock and is interrupted.</li>
+     <li>A successfully takes the vehicle with the required dishonest intention.</li>
+   </ol>
+   The legal analysis changes as the conduct develops. Stage four may satisfy the requirements of an attempt; stage five may disclose a completed theft.
+ </div>
+
+ <h3>1.4 Why does criminal law punish incomplete offences?</h3>
+ <p>There are several reasons for recognising inchoate liability:</p>
+ <ul>
+   <li><strong>Prevention:</strong> The law may intervene before serious harm is completed.</li>
+   <li><strong>Public protection:</strong> Certain conduct demonstrates a real movement towards criminal activity.</li>
+   <li><strong>Responsibility:</strong> A person who deliberately moves beyond thought and undertakes legally prohibited conduct may be held responsible.</li>
+   <li><strong>Protection of the justice system:</strong> Agreements and assistance connected with crime may threaten the administration of justice even before the intended offence is completed.</li>
+ </ul>
+
+ <h3>1.5 Why should the law not punish thoughts alone?</h3>
+ <p>Criminal law is concerned with legally prohibited conduct, not simply unpopular thoughts or private wishes. A person may think about committing an offence and later abandon the idea without taking any criminal step.</p>
+
+ <p>If the law punished thoughts alone, it would be difficult to distinguish criminal intention from fantasy, anger, frustration, jokes or ordinary private reflection. It would also create a serious danger of punishing people without proof of conduct recognised by law as criminal.</p>
+
+ <div class="think">
+   <strong>Think Like a Lawyer:</strong>
+   A person tells a friend, "One day I will steal that car." The friend reports the statement to the police. Is that statement, without further conduct, enough to prove attempted theft? Explain why intention and the statutory conduct requirement must be considered separately.
+ </div>
+
+ <h3>1.6 Actus reus and mens rea</h3>
+ <p><em>Actus reus</em> refers to the external elements of an offence. It may consist of a prohibited act, an omission where the law imposes a duty, or other conduct specified by legislation.</p>
+
+ <p><em>Mens rea</em> refers to the mental element required by the particular offence. Depending on the offence, this may involve intention, knowledge, dishonesty or another legally recognised state of mind.</p>
+
+ <p>In an attempt prosecution, the prosecution must establish the intention to commit the particular substantive offence and the conduct required by section 389. The mental element must be considered in light of the offence that was allegedly attempted.</p>
+
+ <div class="lawbox">
+   <strong>Remember this distinction:</strong>
+   <p>Actus reus and mens rea are separate questions. Evidence that a person intended to commit an offence does not automatically prove that the person performed the conduct required for an attempt.</p>
+ </div>
+
+ <h3>1.7 Inchoate offences and participation are not identical</h3>
+ <p>Inchoate offences and participation in crime are related because both extend criminal responsibility beyond the completed offence committed by one physical actor. Nevertheless, they answer different legal questions.</p>
+
+ <ul>
+   <li><strong>Inchoate offences:</strong> Ask whether conduct such as an attempt, conspiracy or attempted procurement is itself criminal even though the intended substantive offence may not have been completed.</li>
+   <li><strong>Participation:</strong> Asks whether a person who assists, encourages, counsels, procures or joins another person in committing an offence is legally responsible for that offence.</li>
+   <li><strong>Accessory after the fact:</strong> Concerns assistance given after another person has committed an offence, for the purpose of helping that person escape punishment.</li>
+ </ul>
+
+ <h3>1.8 Main Zambian statutory provisions</h3>
+ <table class="revision-table">
+   <thead><tr><th>Provision</th><th>Subject</th></tr></thead>
+   <tbody>
+     <tr><td>Section 21</td><td>Principal offenders, including aiding, abetting, counselling and procuring.</td></tr>
+     <tr><td>Section 22</td><td>Offences committed by joint offenders in prosecution of a common purpose.</td></tr>
+     <tr><td>Section 23</td><td>Counselling another person to commit an offence where an offence follows.</td></tr>
+     <tr><td>Section 389</td><td>Definition of attempt.</td></tr>
+     <tr><td>Sections 390–391</td><td>Punishment for attempts.</td></tr>
+     <tr><td>Section 392</td><td>Attempts to procure the commission of criminal acts.</td></tr>
+     <tr><td>Section 393</td><td>Neglect to prevent the commission of a felony.</td></tr>
+     <tr><td>Sections 394–396</td><td>Conspiracy.</td></tr>
+     <tr><td>Sections 397–399</td><td>Accessories after the fact and their punishment.</td></tr>
+   </tbody>
+ </table>
+
+ <h3>1.9 A foundational case on incomplete offences</h3>
+ ${caseStudy(
+   "Yanyongo v The People",
+   "(1974) ZR 149 (SC) — attempted murder and the required intention",
+   "The appellant was charged with attempting to cause death after a struggle with police officers during which shots were fired and an officer was seriously injured. The trial court found an intention to cause grievous bodily harm but did not find an actual intention to kill.",
+   "Was an intention to cause grievous bodily harm sufficient to sustain a conviction for attempted murder?",
+   "The Supreme Court held that an actual intention to kill had to be proved for attempted murder. The conviction for attempted murder could not stand. The Court substituted a conviction for causing grievous harm with intent to prevent arrest under the applicable provision.",
+   "The Court distinguished the mental element for completed murder from the mental element for attempted murder. The statutory definition of malice aforethought applicable to a completed killing could not simply be transferred to an attempted-murder charge where the required actual intention to kill had not been established.",
+   "The prosecution must prove the specific intention required for the particular offence alleged to have been attempted. The mental element for a completed offence should not automatically be substituted for the mental element required for an attempt.",
+   "Where a person fires at another person but the evidence establishes only an intention to cause grievous bodily harm, a court must not automatically infer the specific intention to kill required for attempted murder.",
+   "https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf",
+   "This judgment concerned the former statutory numbering applicable at the time. Its discussion of the mental element for attempted murder remains useful, but students must identify the current offence provision when analysing a modern charge."
+ )}
+
+ <h3>1.10 Common misconceptions</h3>
+ <ul>
+   <li><strong>Misconception:</strong> Every criminal intention is an attempt. <strong>Correction:</strong> Section 389 requires the specified conduct as well as intention.</li>
+   <li><strong>Misconception:</strong> A person must complete most of the intended offence before an attempt can exist. <strong>Correction:</strong> The statutory test must be applied to the actual conduct; there is no universal percentage-of-completion test.</li>
+   <li><strong>Misconception:</strong> Inchoate offences and participation mean the same thing. <strong>Correction:</strong> They involve different legal questions and statutory requirements.</li>
+   <li><strong>Misconception:</strong> Everyone who knows about a crime is automatically a participant. <strong>Correction:</strong> The prosecution must prove the relevant form of participation and the required mental element.</li>
+ </ul>
+
+ <div class="callout">
+   <strong>Topic summary:</strong> Criminal law may punish certain conduct before the intended substantive offence is completed. However, intention alone is not enough. Always identify the precise statutory offence and prove each element.
+ </div>
+
+ <h3>1.11 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 21–23 and 389–399.</li>
+   <li><em>Yanyongo v The People</em> (1974) ZR 149 (SC).</li>
+   <li>Olaide Abass Gbadamosi and Halimat Adeniran, "Justification for the Law of Attempt" (2022) 3(2) Kampala International University Law Journal 229–254.</li>
+   <li>Arnold N Enker, "Mens Rea and Criminal Attempt" (1977) 2(4) American Bar Foundation Research Journal 845–879.</li>
+ </ul>
+ <p><a href="https://zambialii.org/akn/zm/act/1930/42/eng%402023-12-26" target="_blank" rel="noopener">Consult the Zambian Penal Code</a></p>
+ <p><a href="https://journals.kiu.ac.ug/kiulj/article/0dd83b61f5/justification-for-the-law-of-attempt" target="_blank" rel="noopener">Read the article on the justification for attempt liability</a></p>
+ `
+},
+
+/* =========================================================
+   TOPIC 2
+========================================================= */
+{
+ title:"Attempt to commit an offence",
+ html:`
+ <h2>Attempt to Commit an Offence</h2>
+
+ <h3>2.1 Meaning of an attempt</h3>
+ <p>Attempt is one of the most important inchoate offences. It arises when a person intends to commit an offence and begins to put that intention into execution through conduct adapted to its fulfilment, but does not complete the intended offence.</p>
+
+ <p>The principal statutory provision is <strong>section 389(1) of the Penal Code, Chapter 87</strong>.</p>
+
+ <div class="lawbox">
+   <strong>Section 389(1): Definition of attempt</strong>
+   <p>The section provides that where a person intends to commit an offence, begins to put that intention into execution by means adapted to its fulfilment, manifests the intention by an overt act, but does not fulfil the intention to the extent of committing the offence, the person is deemed to have attempted the offence.</p>
+   <p class="small-note">This is a teaching summary of the statutory wording, not a complete verbatim quotation.</p>
+ </div>
+
+ <h3>2.2 Elements of an attempt</h3>
+ <p>A proper analysis of section 389 requires attention to the following elements.</p>
+
+ <p><strong>First: Intention to commit a particular offence.</strong></p>
+ <p>The prosecution must identify the substantive offence which the accused allegedly intended to commit. The accused's intention must relate to that offence and its required elements.</p>
+
+ <p><strong>Second: Commencement of execution.</strong></p>
+ <p>The accused must begin putting the intention into execution. This is the point at which conduct moves beyond a private decision or ordinary preparation and enters the execution of the criminal plan.</p>
+
+ <p><strong>Third: Means adapted to fulfilment.</strong></p>
+ <p>The conduct must be directed towards carrying out the intended offence. The court considers the nature of the act and its relationship to the intended crime.</p>
+
+ <p><strong>Fourth: An overt act manifesting the intention.</strong></p>
+ <p>An overt act is an external act demonstrating the accused's intention. The prosecution must establish actual conduct, not merely a suspicion about what the accused might have intended.</p>
+
+ <p><strong>Fifth: Failure to complete the intended offence.</strong></p>
+ <p>The intended offence must not have been completed to the extent that all its elements are established. If the substantive offence has been completed, the court must consider the completed offence rather than automatically treating the case as an attempt.</p>
+
+ <h3>2.3 Preparation compared with execution</h3>
+ <p>The distinction between preparation and attempt is one of the most difficult questions in this area of criminal law.</p>
+
+ <p>Preparation makes an offence possible. Execution begins to carry out the offence itself. The distinction is not determined merely by how close the accused was to the intended victim or property. The court must examine the conduct in the context of the intended offence and the words of section 389.</p>
+
+ <div class="example">
+   <strong>Example – intended burglary:</strong>
+   <p>A buys a crowbar because A intends to break into a shop. The purchase alone may be preparation. Later, A goes to the shop at night, inserts the crowbar into the door and begins forcing it open to steal goods. The second set of acts may cross the line into attempted burglary or another relevant attempted offence, depending on the evidence and the elements of the substantive offence.</p>
+ </div>
+
+ <div class="think">
+   <strong>Think Like a Lawyer:</strong>
+   A is arrested while walking towards a bank carrying a bag. A has previously discussed robbing the bank. Does this prove attempted robbery? Identify the missing evidence and explain why suspicious circumstances must not replace proof of the statutory elements.
+ </div>
+
+ <h3>2.4 The intended offence must be identified</h3>
+ <p>A court cannot properly analyse an attempt without identifying the substantive offence allegedly intended. The prosecution must establish the mental element and the relevant conduct associated with that offence.</p>
+
+ <p>For example, attempted theft requires proof of the intention associated with theft. Attempted murder requires proof of the specific intention to kill. It is not enough to show that the accused intended to cause some form of harm if the offence charged requires a more specific mental element.</p>
+
+ <h3>2.5 Attempted murder and the required intention</h3>
+ ${caseStudy(
+   "Yanyongo v The People",
+   "(1974) ZR 149 (SC)",
+   "The appellant was involved in a struggle with police officers. Shots were fired and one officer suffered a serious injury. The trial judge found that the appellant intended to cause grievous bodily harm, but did not make a finding that the appellant intended to kill.",
+   "Could the appellant be convicted of attempted murder when the trial court had found an intention to cause grievous bodily harm but had not found an actual intention to kill?",
+   "The Supreme Court quashed the attempted-murder conviction. It held that an actual intention to kill was necessary. The Court substituted a conviction under the applicable provision for causing grievous harm with intent to prevent arrest.",
+   "The Court explained that the definition of malice aforethought for completed murder could not be used to avoid the requirement of actual intention to kill in an attempted-murder charge. The court had to examine the mental element of the offence actually charged.",
+   "For attempted murder, the prosecution must prove an actual intention to kill. An intention to cause grievous bodily harm, without more, is insufficient.",
+   "When answering a problem question involving a shooting or stabbing where the victim survives, do not assume that the conduct automatically establishes attempted murder. Examine the evidence of intention to kill and distinguish it from an intention to injure.",
+   "https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf"
+ )}
+
+ <h3>2.6 Voluntary abandonment</h3>
+ <p>Section 389(2) is important where the accused voluntarily stops pursuing the criminal intention.</p>
+
+ <p>The subsection provides that it is immaterial, except so far as punishment is concerned, whether the offender has done everything necessary on their part to complete the offence, whether completion is prevented by circumstances independent of their will, or whether the offender voluntarily desists from further pursuing the intention.</p>
+
+ <p>The practical effect is that voluntarily stopping does not automatically erase an attempt once the statutory requirements have already been satisfied.</p>
+
+ <div class="example">
+   <strong>Example:</strong> A begins forcing open a shop door intending to steal goods. After hearing a noise, A runs away. If A's conduct had already crossed the statutory threshold for attempt, the decision to stop does not automatically remove criminal responsibility.
+ </div>
+
+ <h3>2.7 Impossibility</h3>
+ <p>Section 389(3) deals with factual impossibility caused by circumstances unknown to the offender.</p>
+
+ <p>For example, A reaches into B's pocket intending to steal a wallet, but the pocket is empty. The fact that there was no wallet does not automatically prevent an attempt charge. The court must still consider whether A intended to steal and whether the conduct satisfied the statutory test.</p>
+
+ <p>This is different from a situation where the intended conduct would not constitute an offence even if completed. Section 389(3) does not convert legally innocent conduct into a crime.</p>
+
+ <h3>2.8 Attempt by omission</h3>
+ <p>Attempt must be analysed with reference to the substantive offence. Where an offence can be committed by an omission, the court must consider whether the accused owed a legal duty to act and whether the conduct satisfies the requirements for attempt.</p>
+
+ <p>The student must not assume that every failure to act is an attempt. The legal duty, intention and statutory elements must be established.</p>
+
+ <h3>2.9 Punishment of attempts</h3>
+ <ul>
+   <li><strong>Section 390:</strong> provides for attempts to commit felonies or misdemeanours, subject to the applicable statutory provisions.</li>
+   <li><strong>Section 391:</strong> addresses attempts to commit certain serious felonies. It must be read in its amended form.</li>
+ </ul>
+
+ <p>Section 391 was amended by section 17 of the Penal Code (Amendment) Act No. 23 of 2022. Students should consult the amended text rather than rely on outdated printed notes.</p>
+
+ <h3>2.10 Courtroom scenario</h3>
+ <div class="scenario">
+   <strong>Scenario:</strong> The prosecution alleges that B attempted to steal a motor vehicle. B was found sitting inside the vehicle with a screwdriver. The vehicle had not been moved.</p>
+   <p><strong>Questions for counsel:</strong></p>
+   <ol>
+     <li>What evidence proves that B intended to steal the vehicle?</li>
+     <li>What was B doing with the screwdriver?</li>
+     <li>Was B merely preparing, or had B begun putting the intention into execution?</li>
+     <li>What evidence connects the conduct to the intended theft?</li>
+     <li>Has the prosecution proved every element beyond reasonable doubt?</li>
+   </ol>
+ </div>
+
+ <h3>2.11 How to answer an attempt problem question</h3>
+ <ol>
+   <li>Identify the intended substantive offence.</li>
+   <li>State the requirements of section 389.</li>
+   <li>Explain the mental element of the intended offence.</li>
+   <li>Identify the accused's actual conduct.</li>
+   <li>Distinguish preparation from commencement of execution.</li>
+   <li>Consider abandonment or factual impossibility where relevant.</li>
+   <li>Reach a conclusion based on the evidence.</li>
+ </ol>
+
+ <div class="callout">
+   <strong>Examination principle:</strong> Never conclude that an accused attempted an offence simply because the accused intended to commit it. The prosecution must prove both the required intention and the statutory conduct.
+ </div>
+
+ <h3>2.12 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 389–391.</li>
+   <li>Penal Code (Amendment) Act No. 23 of 2022, section 17.</li>
+   <li><em>Yanyongo v The People</em> (1974) ZR 149 (SC).</li>
+   <li>Christopher M Clarkson, "Attempt: The Conduct Requirement" (2009) 29(1) Oxford Journal of Legal Studies 25–41.</li>
+   <li>Kenneth J Arenson, "The Pitfalls in the Law of Attempt: A New Perspective" (2005) 69(2) Journal of Criminal Law 146–167.</li>
+ </ul>
+ <p><a href="https://academic.oup.com/ojls/article-abstract/29/1/25/1445212" target="_blank" rel="noopener">Read Clarkson's article</a></p>
+ <p><a href="https://journals.sagepub.com/doi/10.1350/jcla.69.2.146.63528" target="_blank" rel="noopener">Read Arenson's article</a></p>
+ `
+},
+
+/* =========================================================
+   TOPIC 3
+========================================================= */
+{
+ title:"Solicitation, counselling and procurement",
+ html:`
+ <h2>Solicitation, Counselling and Procurement</h2>
+
+ <h3>3.1 Introduction</h3>
+ <p>A person does not always have to carry out a criminal act personally. A person may encourage another person, provide assistance, arrange the means of committing an offence or persuade someone to carry out unlawful conduct.</p>
+
+ <p>In this topic, it is important to distinguish three statutory situations:</p>
+ <ul>
+   <li>Participation through counselling or procuring under section 21.</li>
+   <li>Counselling followed by the commission of an offence under section 23.</li>
+   <li>Attempting to procure a criminal act under section 392.</li>
+ </ul>
+
+ <p>The word <em>solicitation</em> is often used in criminal law discussions to describe asking or encouraging another person to commit an offence. However, it should not automatically be treated as a separate general statutory offence under the Penal Code. The correct provision must be identified from the facts.</p>
+
+ <h3>3.2 Counselling and procuring under section 21</h3>
+ <p>Section 21(1)(d) provides that a person who counsels or procures another person to commit an offence is deemed to have taken part in committing that offence when the offence is committed.</p>
+
+ <p>The provision is significant because a person may be legally responsible even if another person performs the physical act.</p>
+
+ <p><strong>Counselling</strong> generally involves advising, encouraging, persuading or instructing another person to commit an offence.</p>
+
+ <p><strong>Procuring</strong> generally involves bringing about or securing the commission of an offence through one's involvement. The exact conduct must be examined in the context of the statutory provision and the evidence.</p>
+
+ <h3>3.3 Aiding and abetting</h3>
+ <p>Section 21 also recognises persons who assist or encourage the commission of an offence.</p>
+
+ <ul>
+   <li><strong>Aiding:</strong> Providing assistance that enables or facilitates the commission of the offence.</li>
+   <li><strong>Abetting:</strong> Encouraging, supporting or instigating the commission of the offence.</li>
+ </ul>
+
+ <p>Examples of possible assistance include providing transport for a planned robbery, supplying information about security arrangements or deliberately helping to disable an alarm system.</p>
+
+ <p>However, mere presence at the scene or mere knowledge that another person intends to commit an offence does not automatically establish aiding or abetting. The prosecution must prove the conduct and the required mental element.</p>
+
+ <h3>3.4 Section 23: counselling followed by an offence</h3>
+ <p>Section 23 applies where a person counsels another to commit an offence and an offence is actually committed after that counsel by the person who received it.</p>
+
+ <p>The offence actually committed may be different from the offence counselled, or may be committed in a different way. However, the facts constituting the actual offence must have been a probable consequence of carrying out the counsel.</p>
+
+ <p>This is an important limitation. A person is not automatically responsible for every independent offence another person later chooses to commit.</p>
+
+ <div class="example">
+   <strong>Example:</strong> A advises B to attack C and cause serious injury. B carries out the attack and, during the incident, commits another offence. Section 23 may become relevant if the facts constituting the additional offence were a probable consequence of carrying out the counsel. The prosecution must prove that connection.
+ </div>
+
+ <h3>3.5 Section 392: attempting to procure a criminal act</h3>
+ <p>Section 392 deals with a different situation. It provides for liability where a person attempts to procure another person to do an act or make an omission which, if the first person performed it, would amount to an offence.</p>
+
+ <p>The important feature is that the person approached does not have to carry out the intended act for section 392 to become relevant. The prosecution must nevertheless prove that the accused attempted to procure conduct which would amount to an offence if performed by the accused.</p>
+
+ <div class="lawbox">
+   <strong>Section 392 – central idea</strong>
+   <p>A person who attempts to procure another person to perform a criminal act or omission may be treated as having attempted to commit that offence.</p>
+   <p>Subsection (2) also addresses specified conduct involving an act or omission proposed to take place outside Zambia, where the statutory conditions concerning illegality in Zambia and at the proposed place are met.</p>
+ </div>
+
+ <h3>3.6 The difference between sections 21, 23 and 392</h3>
+ <table class="revision-table">
+   <thead>
+     <tr><th>Provision</th><th>What it addresses</th><th>Key question</th></tr>
+   </thead>
+   <tbody>
+     <tr>
+       <td>Section 21</td>
+       <td>Participation in an offence through aiding, abetting, counselling or procuring.</td>
+       <td>Did the accused participate in an offence that was committed?</td>
+     </tr>
+     <tr>
+       <td>Section 23</td>
+       <td>Counselling followed by an offence which is a probable consequence of carrying out the counsel.</td>
+       <td>Was the offence committed after the counsel and was it a probable consequence?</td>
+     </tr>
+     <tr>
+       <td>Section 392</td>
+       <td>Attempting to procure another person to perform a criminal act or omission.</td>
+       <td>Did the accused attempt to procure criminal conduct even though it was not carried out?</td>
+     </tr>
+   </tbody>
+ </table>
+
+ <h3>3.7 Elements to examine in a problem question</h3>
+ <ol>
+   <li>Identify what the accused said, did, supplied or arranged.</li>
+   <li>Determine whether the conduct amounts to assistance, encouragement, counselling or procurement.</li>
+   <li>Identify the offence the accused allegedly intended to bring about.</li>
+   <li>Establish whether the offence was actually committed.</li>
+   <li>If an offence followed the counsel, examine the probable-consequence requirement in section 23.</li>
+   <li>If the other person refused or did not act, consider section 392.</li>
+   <li>Do not confuse an agreement with counselling: conspiracy has its own requirements.</li>
+ </ol>
+
+ <h3>3.8 Zambian case study: participation under section 21</h3>
+ ${caseStudy(
+   "The People v Ng'andu",
+   "(2016) ZMHC 131 — section 21 and participation in an aggravated robbery",
+   "The accused was charged with aggravated robbery after a group of men robbed a construction company. The evidence included the use of a vehicle associated with the robbery and identification evidence concerning the accused's presence near the premises. The court considered the evidence and the provisions of section 21 dealing with persons who aid, abet, counsel or procure an offence.",
+   "What must be established before a person who did not personally carry out the taking of property can be treated as a participant in the robbery?",
+   "The High Court considered section 21 and the evidence linking the accused to the group and the alleged common criminal purpose. The judgment demonstrates the need to examine the accused's participation and the evidence connecting the accused with the offence.",
+   "The Court referred to the statutory categories in section 21, including a person who acts for the purpose of enabling or aiding another person and a person who aids or abets the commission of an offence. The case must be read in the context of the actual evidence and the court's findings, not as a rule that mere association establishes guilt.",
+   "Section 21 recognises different forms of participation. Criminal responsibility must be based on proof of the accused's role and the relevant statutory requirements; it is not established merely by being acquainted with the principal offender.",
+   "Where a person provides a getaway vehicle knowing its intended criminal use, the prosecution may investigate whether the conduct amounts to aiding or another recognised form of participation. It must still prove the accused's knowledge, intention and actual contribution.",
+   "https://media.zambialii.org/media/judgment/17682/source_file/people-v-ngandu-2016-zmhc-131-8-june-2016.pdf",
+   "The judgment is a High Court decision. Its value here is its treatment of section 21 in a concrete criminal prosecution; it should not be represented as a Supreme Court decision on every form of counselling or procurement."
+ )}
+
+ <h3>3.9 Is there a separate Zambian authority for every form of solicitation?</h3>
+ <p>The statutory text is clear that sections 21, 23 and 392 address different forms of conduct. In the authorities reviewed for this lesson, I have not identified a sufficiently verified Zambian appellate judgment that provides a comprehensive interpretation of every possible form of solicitation or attempted procurement under section 392.</p>
+
+ <p>That does not mean the provisions are unimportant or unenforceable. It means students should avoid inventing a case or attributing a principle to a judgment that did not decide that issue. The statutory text should be analysed directly where a specific authority is not available.</p>
+
+ <h3>3.10 Practical problem</h3>
+ <div class="scenario">
+   <strong>Scenario:</strong> A sends B a message asking B to burn down C's shop. B refuses and reports the message to the police.</p>
+   <p><strong>Analysis:</strong></p>
+   <ul>
+     <li>The shop has not been burned.</li>
+     <li>The prosecution should consider section 392 because A allegedly attempted to procure another person to perform a criminal act.</li>
+     <li>Section 23 requires an offence to have actually been committed after the counsel and the statutory probable-consequence connection to be established.</li>
+     <li>Section 21 must be considered in relation to participation in an offence that was committed.</li>
+   </ul>
+ </div>
+
+ <h3>3.11 Common mistakes</h3>
+ <ul>
+   <li>Treating sections 21, 23 and 392 as if they mean exactly the same thing.</li>
+   <li>Assuming that a person must be physically present to counsel or procure an offence.</li>
+   <li>Assuming that a person is guilty merely because they knew about a criminal plan.</li>
+   <li>Failing to identify whether the intended offence was actually committed.</li>
+   <li>Ignoring the probable-consequence requirement in section 23.</li>
+ </ul>
+
+ <div class="callout">
+   <strong>Remember:</strong> Section 392 is particularly important where the person approached refuses to carry out the criminal act. Section 23, by contrast, concerns a situation where an offence is actually committed after the counsel.
+ </div>
+
+ <h3>3.12 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 21, 23 and 392.</li>
+   <li><em>The People v Ng'andu</em> (2016) ZMHC 131.</li>
+ </ul>
+ `
+},
+
+/* =========================================================
+   TOPIC 4
+========================================================= */
+{
+ title:"Conspiracy",
+ html:`
+ <h2>Conspiracy</h2>
+
+ <h3>4.1 Meaning of conspiracy</h3>
+ <p>Conspiracy is an agreement between two or more persons to pursue an unlawful objective or another purpose specifically recognised by criminal law.</p>
+
+ <p>The important feature is the agreement. Unlike an attempt, conspiracy does not necessarily require the accused to begin physically executing the substantive offence. The agreement itself may constitute the criminal conduct described by the relevant provision.</p>
+
+ <h3>4.2 Statutory framework</h3>
+ <ul>
+   <li><strong>Section 394:</strong> conspiracy to commit a felony.</li>
+   <li><strong>Section 395:</strong> conspiracy to commit a misdemeanour.</li>
+   <li><strong>Section 396:</strong> other specified forms of conspiracy.</li>
+ </ul>
+
+ <h3>4.3 Section 394: conspiracy to commit a felony</h3>
+ <p>Section 394 criminalises conspiring with another person to commit a felony. It also addresses specified conduct proposed to take place outside Zambia, subject to the conditions set out in the provision.</p>
+
+ <p>The prosecution must establish an agreement involving the accused and at least one other person. A private intention held by one person is not, by itself, a conspiracy with another person.</p>
+
+ <h3>4.4 Section 395: conspiracy to commit a misdemeanour</h3>
+ <p>Section 395 addresses an agreement with another person to commit a misdemeanour, including the specified cross-border circumstances in the section.</p>
+
+ <p>The nature of the intended offence matters. The prosecution must identify the offence and establish that it falls within the statutory provision relied upon.</p>
+
+ <h3>4.5 Section 396: other conspiracies</h3>
+ <p>Section 396 covers specified forms of conspiracy beyond an agreement to commit a particular felony or misdemeanour. The provision includes agreements to:</p>
+ <ul>
+   <li>Prevent or defeat the execution or enforcement of legislation or an order.</li>
+   <li>Cause injury to a person's person or reputation, or depreciate the value of another person's property.</li>
+   <li>Obstruct the lawful disposition of property by its owner for fair value.</li>
+   <li>Injure another person in their trade or profession.</li>
+   <li>Obstruct the lawful exercise of another person's trade, profession or occupation through conduct that would itself constitute an offence.</li>
+   <li>Effect an unlawful purpose.</li>
+   <li>Effect a lawful purpose by unlawful means.</li>
+ </ul>
+
+ <p>Section 396 also contains a proviso concerning certain agreements or combinations connected with trade disputes. The statutory proviso must be considered where the facts raise that issue. It would be inaccurate to assume that every collective agreement or combination is automatically criminal.</p>
+
+ <h3>4.6 Essential features of conspiracy</h3>
+ <p><strong>1. At least two persons.</strong> The agreement must involve more than one person.</p>
+ <p><strong>2. An agreement.</strong> There must be a meeting of minds concerning the relevant unlawful objective or purpose.</p>
+ <p><strong>3. Knowledge and intention.</strong> The accused must be connected to the agreement with the mental element required by the offence.</p>
+ <p><strong>4. An unlawful objective recognised by the section.</strong> The intended purpose must fall within the statutory provision relied upon.</p>
+
+ <p>The agreement may be proved by direct evidence or inferred from conduct and surrounding circumstances. However, friendship, association, presence at a location or mere suspicion is not enough on its own.</p>
+
+ <div class="example">
+   <strong>Example:</strong> A and B agree to break into a warehouse and steal its goods. They allocate responsibilities, arrange transport and agree how to divide the proceeds. They are arrested before entering the warehouse. The agreement may support a conspiracy charge even though the intended theft was never completed.
+ </div>
+
+ <h3>4.7 How can an agreement be proved?</h3>
+ <p>Conspiracies are often conducted privately. The prosecution may therefore rely on circumstantial evidence, including:</p>
+ <ul>
+   <li>Communications between the alleged conspirators.</li>
+   <li>Evidence of planning and allocation of responsibilities.</li>
+   <li>Arrangements for transport, equipment or finance.</li>
+   <li>Conduct demonstrating coordination towards the alleged unlawful objective.</li>
+   <li>Statements or acts showing that the accused knowingly joined the arrangement.</li>
+ </ul>
+
+ <p>The court must examine the evidence against each accused person. The fact that two people are charged together does not prove that they entered into an agreement.</p>
+
+ <h3>4.8 Zambian case study: conspiracy and proof of a common design</h3>
+ ${caseStudy(
+   "The People v Shamwana and Others",
+   "(1982) ZR 122 (HC); [1983] ZMHC 1",
+   "The accused persons were charged in proceedings involving treason and related allegations. Conspiracy was alleged as an overt act within the treason charge. The case raised questions about the proof of conspiracy and when the acts of one alleged conspirator could be attributed to others.",
+   "Where conspiracy is alleged as an overt act in a treason charge, must the prosecution first prove the conspiracy before treating the acts of one alleged conspirator as acts of the others in furtherance of a common design?",
+   "The High Court held that where conspiracy is laid down as an overt act in a treason charge, it must first be proved before the acts of one conspirator can be treated as acts of the others in furtherance of a common design.",
+   "The Court distinguished proof of the alleged agreement from the later attribution of acts to persons said to be part of that agreement. The prosecution could not simply assume the existence of a conspiracy and then use that assumption to attribute one person's conduct to everyone else.",
+   "Where the prosecution relies on conspiracy as the basis for attributing acts among alleged conspirators, the existence of the conspiracy must itself be proved. The judgment is particularly useful for understanding the evidential importance of proving the agreement.",
+   "In a problem involving an alleged group plan, identify the evidence that connects each accused person to the agreement. Do not treat the acts of one person as automatically proving the guilt of everyone else.",
+   "https://sheriahub.com/cases/zm/caselaw/people-v-shamwana-and-others-hp-166-of-1981-1983-zmhc-1-19-january-1983"
+ )}
+
+ <h3>4.9 Conspiracy compared with attempt</h3>
+ <p>Attempt and conspiracy are separate offences.</p>
+ <ul>
+   <li><strong>Attempt:</strong> Focuses on a person's intention and commencement of execution through an overt act.</li>
+   <li><strong>Conspiracy:</strong> Focuses on an agreement between persons to pursue an unlawful objective recognised by the relevant provision.</li>
+ </ul>
+
+ <p>A conspiracy may exist before any participant begins to carry out the intended substantive offence. An attempt, however, requires the conduct specified by section 389.</p>
+
+ <h3>4.10 Conspiracy compared with common purpose</h3>
+ <p>Conspiracy under sections 394–396 must be distinguished from common purpose under section 22.</p>
+
+ <p>Conspiracy focuses on the agreement to pursue the relevant unlawful objective. Common purpose concerns the responsibility of persons who form a common intention to prosecute an unlawful purpose together and an offence is committed in its prosecution which was a probable consequence.</p>
+
+ <p>The doctrines may arise from similar facts, but they should not be treated as interchangeable.</p>
+
+ <h3>4.11 Courtroom scenario</h3>
+ <div class="scenario">
+   <strong>Scenario:</strong> A and B are arrested in a vehicle near a warehouse. The police discover tools in the boot. A says the tools belong to B. B says they were travelling to visit a relative. No witness heard them discuss a burglary.</p>
+   <p><strong>Questions:</strong></p>
+   <ol>
+     <li>What evidence, if any, establishes an agreement?</li>
+     <li>Does possession of tools prove a conspiracy by itself?</li>
+     <li>What evidence connects each accused person to the alleged unlawful objective?</li>
+     <li>What alternative innocent explanations must the court consider?</li>
+   </ol>
+ </div>
+
+ <h3>4.12 Examination approach</h3>
+ <ol>
+   <li>Identify the alleged conspirators.</li>
+   <li>Identify the unlawful objective.</li>
+   <li>Choose the correct provision: section 394, 395 or 396.</li>
+   <li>Explain what amounts to an agreement.</li>
+   <li>Analyse the evidence connecting each accused person to the agreement.</li>
+   <li>Distinguish the alleged conspiracy from common purpose and attempt.</li>
+   <li>Reach a conclusion on whether the agreement has been proved beyond reasonable doubt.</li>
+ </ol>
+
+ <div class="callout">
+   <strong>Remember:</strong> Conspiracy is not simply two people being together when an offence occurs. The prosecution must prove the agreement and the unlawful objective recognised by the relevant statutory provision.
+ </div>
+
+ <h3>4.13 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 394–396.</li>
+   <li><em>The People v Shamwana and Others</em> (1982) ZR 122 (HC).</li>
+   <li><em>Mutambo and Five Others v The People</em> (1965) ZR 15 (CA), for comparison with common purpose.</li>
+ </ul>
+ `
+},
+
+/* =========================================================
+   TOPIC 5
+========================================================= */
+{
+ title:"Participation and common purpose",
+ html:`
+ <h2>Participation and Common Purpose</h2>
+
+ <h3>5.1 Introduction</h3>
+ <p>Some offences are committed by groups. One person may perform the physical act while another provides assistance, encourages the conduct or helps organise the offence.</p>
+
+ <p>The Zambian Penal Code recognises different forms of participation. The principal provisions are sections 21, 22 and 23.</p>
+
+ <h3>5.2 Principal offenders under section 21</h3>
+ <p>Section 21 identifies categories of people who are deemed to have taken part in committing an offence when the offence is committed.</p>
+
+ <p>These include:</p>
+ <ul>
+   <li>The person who actually performs the act or makes the omission constituting the offence.</li>
+   <li>A person who performs or omits an act for the purpose of enabling or aiding another person to commit the offence.</li>
+   <li>A person who aids or abets another person in committing the offence.</li>
+   <li>A person who counsels or procures another person to commit the offence.</li>
+ </ul>
+
+ <p>Section 21(2) further provides for the charging and consequences of a conviction for counselling or procuring. The provision therefore extends responsibility beyond the person who physically performs the prohibited act.</p>
+
+ <h3>5.3 Aiding and abetting</h3>
+ <p>Aiding involves assistance that enables or facilitates the commission of an offence. Abetting generally involves encouraging or supporting the commission of an offence.</p>
+
+ <p>For example, a person who knowingly supplies a vehicle to help a robbery group escape may be investigated as a possible participant. Whether liability is established depends on the evidence and the legal requirements of the offence.</p>
+
+ <p>It is not enough that the accused was simply present or knew that another person intended to commit a crime. The prosecution must establish the relevant participation.</p>
+
+ <h3>5.4 Common purpose under section 22</h3>
+ <p>Section 22 deals with offences committed by joint offenders in prosecution of a common purpose.</p>
+
+ <p>It applies where:</p>
+ <ol>
+   <li>Two or more persons form a common intention.</li>
+   <li>They intend to prosecute an unlawful purpose together.</li>
+   <li>An offence is committed in the prosecution of that purpose.</li>
+   <li>The offence is of such a nature that its commission was a probable consequence of pursuing the common purpose.</li>
+ </ol>
+
+ <p>Where these requirements are satisfied, each participant may be deemed to have committed the offence.</p>
+
+ <div class="lawbox">
+   <strong>The probable-consequence requirement</strong>
+   <p>This requirement is an important safeguard. A participant is not automatically liable for every independent act another participant chooses to commit. The court must consider whether the offence committed was a probable consequence of carrying out the common unlawful purpose.</p>
+ </div>
+
+ <h3>5.5 Must common purpose be planned in advance?</h3>
+ <p>No. A common purpose does not always have to arise from a written agreement or a plan made days before the offence. It may develop during events as people join together in pursuing an unlawful purpose.</p>
+
+ <p>However, the prosecution must still prove that the accused joined in the common purpose. Mere presence at the scene is not enough.</p>
+
+ <h3>5.6 Leading Zambian authority: Mutambo</h3>
+ ${caseStudy(
+   "Mutambo and Five Others v The People",
+   "(1965) ZR 15 (CA)",
+   "The case arose from a violent confrontation involving members of the Lumpa Church and a police patrol at Chapaula Village in Lundazi District. A police inspector was fatally wounded during the incident. Several people were convicted of murder and appealed. The Court considered the principles governing common criminal purpose under section 22.",
+   "Did a common purpose under section 22 require an express agreement or advance planning? How should the court determine whether the offence committed was a probable consequence of the common purpose?",
+   "The Court of Appeal held that common purpose need not be formed by express agreement or be otherwise premeditated. It also explained that a probable consequence is one which a person of average competence and knowledge might be expected to foresee as likely to follow from the particular course of action.",
+   "The Court examined the statutory language of section 22. It recognised that people may join together in pursuing an unlawful purpose without having made a formal agreement beforehand. It also gave meaning to the statutory requirement of a probable consequence by reference to reasonable foreseeability in the circumstances.",
+   "A common purpose need not be expressly agreed or premeditated. However, liability for an offence committed in its prosecution depends on the statutory requirement that the offence was a probable consequence of pursuing the common purpose.",
+   "If two people join together to carry out a violent unlawful attack, the court must examine whether an additional offence committed during that attack was a probable consequence of their common purpose. It is not enough simply to show that both people were present.",
+   "https://sheriahub.com/cases/zm/caselaw/mutambo-and-ors-v-people-caz-8-15-of-1965-1965-zmca-7-06-may-1965.pdf"
+ )}
+
+ <h3>5.7 The meaning of probable consequence</h3>
+ <p>The probable-consequence test in <em>Mutambo</em> is important because it helps define the limits of group responsibility.</p>
+
+ <p>The court considers the nature of the common purpose and the course of action adopted by the participants. It asks whether a person of average competence and knowledge might reasonably be expected to foresee the offence as likely to follow from that course of action.</p>
+
+ <p>The test is not simply whether the offence was imaginable. The statutory language requires a probable consequence, and the court must examine the circumstances carefully.</p>
+
+ <div class="example">
+   <strong>Example:</strong> A and B agree to carry out a violent attack on C. During the attack, B uses violence in a way that results in an additional offence. A argues that the additional offence was never expressly discussed. The court must examine the common purpose, the conduct involved and whether the additional offence was a probable consequence of carrying out that purpose.
+ </div>
+
+ <h3>5.8 Other Zambian authorities</h3>
+ <p>The following decisions are useful when studying the development and application of common-purpose principles:</p>
+ <ul>
+   <li><strong><em>Mwape v The People</em> (1976) ZR 160:</strong> cited in later Zambian decisions dealing with common purpose and group responsibility.</li>
+   <li><strong><em>Winfred Sakala v The People</em> (1987) ZR 23:</strong> another Zambian authority discussed in later decisions concerning common purpose.</li>
+   <li><strong><em>Hanif Mohammed Bhura v The People</em> (2017) ZMHC 494:</strong> a High Court judgment which discusses section 22 and earlier Zambian authorities.</li>
+ </ul>
+ <p><a href="https://media.zambialii.org/media/judgment/11546/source_file/hanif-mohammed-bhura-v-people-2017-zmhc-494-17-october-2017.pdf" target="_blank" rel="noopener">Read Hanif Mohammed Bhura</a></p>
+
+ <h3>5.9 Section 23: counselling another person</h3>
+ <p>Section 23 concerns a person who counsels another to commit an offence and an offence is subsequently committed after that counsel.</p>
+
+ <p>The offence actually committed may differ from the offence counselled, or may be committed in a different way. However, the facts constituting the actual offence must have been a probable consequence of carrying out the counsel.</p>
+
+ <p>Section 23 must be distinguished from section 22. Section 23 focuses on counselling followed by an offence. Section 22 focuses on joint offenders who pursue a common unlawful purpose.</p>
+
+ <h3>5.10 Comparing the different forms of responsibility</h3>
+ <table class="revision-table">
+   <thead><tr><th>Legal category</th><th>Relevant provision</th><th>Main requirement</th></tr></thead>
+   <tbody>
+     <tr><td>Principal offender</td><td>Section 21</td><td>Personally commits the offence.</td></tr>
+     <tr><td>Aider or abettor</td><td>Section 21</td><td>Assists or encourages the commission of the offence.</td></tr>
+     <tr><td>Counsellor or procurer</td><td>Sections 21 and 23</td><td>Counsels or procures another person, subject to the applicable statutory requirements.</td></tr>
+     <tr><td>Common-purpose participant</td><td>Section 22</td><td>Joins a common unlawful purpose and an offence that is a probable consequence is committed in its prosecution.</td></tr>
+     <tr><td>Conspirator</td><td>Sections 394–396</td><td>Enters into an agreement covered by the conspiracy provisions.</td></tr>
+   </tbody>
+ </table>
+
+ <h3>5.11 Courtroom scenario</h3>
+ <div class="scenario">
+   <strong>Scenario:</strong> A and B agree to attack C. D arrives while the attack is taking place and begins helping A and B. During the incident, one participant commits an additional offence.</p>
+   <p><strong>Questions:</strong></p>
+   <ol>
+     <li>When did the common purpose arise?</li>
+     <li>Did D knowingly join the unlawful purpose?</li>
+     <li>What did each participant actually do?</li>
+     <li>Was the additional offence a probable consequence of the common purpose?</li>
+     <li>Could a participant be liable for an independent act outside the common purpose?</li>
+   </ol>
+ </div>
+
+ <h3>5.12 Common mistakes in examinations</h3>
+ <ul>
+   <li>Assuming that everyone at a crime scene is automatically guilty.</li>
+   <li>Confusing conspiracy with common purpose.</li>
+   <li>Ignoring the probable-consequence requirement in section 22.</li>
+   <li>Assuming that an express agreement is always necessary.</li>
+   <li>Failing to analyse the role of each accused person separately.</li>
+ </ul>
+
+ <div class="callout">
+   <strong>Examination principle:</strong> Identify the accused person's role, the relevant statutory provision, the common unlawful purpose where applicable, and the evidence proving the required connection to the offence.
+ </div>
+
+ <h3>5.13 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 21–23.</li>
+   <li><em>Mutambo and Five Others v The People</em> (1965) ZR 15 (CA).</li>
+   <li><em>Mwape v The People</em> (1976) ZR 160.</li>
+   <li><em>Winfred Sakala v The People</em> (1987) ZR 23.</li>
+   <li><em>Hanif Mohammed Bhura v The People</em> (2017) ZMHC 494.</li>
+ </ul>
+ `
+},
+
+/* =========================================================
+   TOPIC 6
+========================================================= */
+{
+ title:"Neglect to prevent a felony and accessories after the fact",
+ html:`
+ <h2>Neglect to Prevent a Felony and Accessories After the Fact</h2>
+
+ <h3>6.1 Introduction</h3>
+ <p>This topic deals with two different forms of responsibility:</p>
+ <ul>
+   <li>Failure to use reasonable means to prevent the commission or completion of a felony where the person knows that another person designs to commit or is committing it.</li>
+   <li>Assisting a person who has already committed an offence in order to enable that person to escape punishment.</li>
+ </ul>
+
+ <p>The first is governed by section 393. The second is governed by sections 397–399.</p>
+
+ <h3>6.2 Section 393: neglect to prevent the commission of a felony</h3>
+ <p>Section 393 provides that a person who knows that another person designs to commit or is committing a felony, but fails to use all reasonable means to prevent the commission or completion of that felony, is guilty of a misdemeanour.</p>
+
+ <p>The provision is important because it creates a specific statutory duty in the circumstances described by the section.</p>
+
+ <h3>6.3 Elements of section 393</h3>
+ <ol>
+   <li><strong>Knowledge:</strong> The accused must know that another person designs to commit or is committing a felony.</li>
+   <li><strong>A felony:</strong> The contemplated or ongoing offence must be a felony.</li>
+   <li><strong>Failure to act:</strong> The accused must fail to use the means required by the section.</li>
+   <li><strong>Reasonableness:</strong> The means that the accused failed to use must be reasonable in the circumstances.</li>
+ </ol>
+
+ <p>The section does not say that a person must take every imaginable step regardless of danger or practical ability. It refers to reasonable means. The circumstances therefore matter when evaluating the alleged failure.</p>
+
+ <div class="example">
+   <strong>Example:</strong> A person knows that another individual is preparing to commit a serious felony. The person has a safe and practical opportunity to take reasonable steps to prevent the offence but deliberately does nothing. Section 393 may become relevant, depending on the evidence and the circumstances.
+ </div>
+
+ <div class="warning">
+   <strong>Important distinction:</strong> Section 393 should not be confused with ordinary moral criticism. Criminal liability depends on the statutory requirements, including knowledge that a felony is being designed or committed and failure to use reasonable means to prevent it.
+ </div>
+
+ <h3>6.4 Is section 393 the same as aiding and abetting?</h3>
+ <p>No. Aiding and abetting under section 21 involves participation in the commission of an offence. Section 393 specifically addresses a person's failure to use reasonable means to prevent a felony where the person has the knowledge described by the provision.</p>
+
+ <p>A person who deliberately assists the offender may fall within the participation provisions. A person who merely fails to intervene must be analysed under the correct legal provision and its requirements.</p>
+
+ <h3>6.5 Case-law position on section 393</h3>
+ <p>The statutory provision is identifiable, but I have not located a sufficiently verified Zambian appellate judgment specifically interpreting the elements of section 393 for inclusion as a leading case in this lesson.</p>
+
+ <p>For academic accuracy, it is better to explain the statutory rule honestly than to attach an unrelated case to it. Students should apply the wording of section 393 and consult any additional authorities prescribed by their lecturer.</p>
+
+ <h3>6.6 Meaning of an accessory after the fact</h3>
+ <p>Section 397(1) defines an accessory after the fact as a person who receives or assists another person who is, to the accused's knowledge, guilty of an offence, in order to enable that person to escape punishment.</p>
+
+ <p>The defining feature is that the assistance takes place after the principal offence has been committed. The accused's assistance must be directed towards enabling the offender to escape punishment.</p>
+
+ <h3>6.7 Essential elements of accessory-after-the-fact liability</h3>
+ <ol>
+   <li><strong>Another person has committed an offence:</strong> There must be an underlying offence.</li>
+   <li><strong>Knowledge:</strong> The accused must know that the person assisted is guilty of an offence.</li>
+   <li><strong>Receiving or assisting:</strong> The accused must receive or assist the offender.</li>
+   <li><strong>Purpose:</strong> The assistance must be intended to enable the offender to escape punishment.</li>
+   <li><strong>Timing:</strong> The assistance must take place after the principal offence.</li>
+ </ol>
+
+ <div class="example">
+   <strong>Example:</strong> A commits a burglary. After the burglary, B knowingly hides A in a house and arranges transport to help A avoid arrest. If the prosecution proves the requirements of section 397, B may be liable as an accessory after the fact.
+ </div>
+
+ <h3>6.8 Sections 397, 398 and 399</h3>
+ <ul>
+   <li><strong>Section 397:</strong> Defines an accessory after the fact and provides a specific spousal exception.</li>
+   <li><strong>Section 398:</strong> Provides for accessories after the fact to felonies.</li>
+   <li><strong>Section 399:</strong> Provides for accessories after the fact to misdemeanours.</li>
+ </ul>
+
+ <h3>6.9 The spousal exception under section 397(2)</h3>
+ <p>Section 397(2) provides a specific exception concerning assistance by a wife to her husband or by a husband to his wife in the circumstances set out in the subsection.</p>
+
+ <p>The exception is specific. Students should not assume that every family member, friend or relative who assists an offender is protected. The exact relationship and statutory circumstances must be examined.</p>
+
+ <h3>6.10 Zambian case study: the spousal exception and section 397</h3>
+ ${caseStudy(
+   "The People v Phiri and Another",
+   "(2012) ZMHC 75",
+   "The accused, Daudi Phiri and Tamara Milanzi, were charged with murder arising from the death of Sizzi Jere. The prosecution case concerned the events leading to the death and the disposal or concealment of evidence. The second accused was the wife of the first accused. During the proceedings, the prosecution and defence addressed section 397, including its spousal exception.",
+   "How does section 397(2) affect the liability of a spouse who receives or assists the other spouse after an offence, and what must be proved before accessory-after-the-fact liability can arise?",
+   "The High Court considered the statutory wording of section 397, including the specific exception for a spouse assisting the other spouse. The judgment is useful for understanding how the provision may arise in a real criminal trial. It should not be misrepresented as a general ruling that every form of assistance by a relative is exempt.",
+   "The statutory definition requires knowledge that the other person is guilty of an offence and assistance intended to enable that person to escape punishment. The subsection concerning spouses must be considered separately and applied according to its precise terms.",
+   "Accessory-after-the-fact liability is not established merely because a person is related to or associated with an offender. The prosecution must prove the statutory knowledge, assistance and purpose, while the specific spousal exception must be considered where applicable.",
+   "When analysing a person who hides or assists an offender after a crime, ask whether the person knew of the offence, whether the assistance was intended to help the offender escape punishment, and whether the statutory spousal exception applies.",
+   "https://sheriahub.com/cases/zm/caselaw/people-v-phiri-and-another-hj-6-of-2011-2012-zmhc-75-19-november-2012.pdf",
+   "The case discusses section 397 in the context of the facts and arguments before the High Court. The statutory wording remains the primary authority for the elements of the offence."
+ )}
+
+ <h3>6.11 Accessory after the fact compared with a principal offender</h3>
+ <p>A principal offender under section 21 participates in the commission of the original offence. An accessory after the fact under section 397 assists the offender after the original offence has already been committed.</p>
+
+ <h3>6.12 Accessory after the fact compared with common purpose</h3>
+ <p>Section 22 concerns an offence committed in prosecution of a common unlawful purpose. Section 397 concerns assistance given after an offence has been committed, with the purpose of enabling the offender to escape punishment.</p>
+
+ <h3>6.13 Accessory after the fact compared with conspiracy</h3>
+ <p>Conspiracy involves an agreement to pursue an unlawful objective. An accessory after the fact becomes involved after the principal offence. A person who helps plan a burglary before it occurs may be a participant or conspirator, rather than merely an accessory after the fact.</p>
+
+ <table class="revision-table">
+   <thead><tr><th>Legal category</th><th>When involvement occurs</th><th>Central question</th></tr></thead>
+   <tbody>
+     <tr><td>Principal offender</td><td>During commission of the offence</td><td>Did the accused commit or participate in the offence?</td></tr>
+     <tr><td>Common purpose</td><td>During prosecution of a common unlawful purpose</td><td>Was the offence committed a probable consequence?</td></tr>
+     <tr><td>Conspirator</td><td>At the stage of the unlawful agreement</td><td>Was there an agreement covered by the conspiracy provisions?</td></tr>
+     <tr><td>Accessory after the fact</td><td>After the offence</td><td>Did the accused knowingly assist the offender to escape punishment?</td></tr>
+   </tbody>
+ </table>
+
+ <h3>6.14 Courtroom scenario</h3>
+ <div class="scenario">
+   <strong>Scenario:</strong> A commits a burglary. B did not know about the plan and was not involved in the burglary. After the offence, A tells B what happened. B then hides A to help A avoid arrest.</p>
+   <p><strong>Questions:</strong></p>
+   <ol>
+     <li>Was B involved in the original burglary?</li>
+     <li>When did B become involved?</li>
+     <li>Did B know that A had committed an offence?</li>
+     <li>Was B's assistance intended to help A escape punishment?</li>
+     <li>Could B be treated as a principal offender in the burglary merely because B later helped A?</li>
+   </ol>
+ </div>
+
+ <h3>6.15 Examination approach</h3>
+ <ol>
+   <li>Identify whether the issue concerns prevention of a felony or assistance after an offence.</li>
+   <li>For section 393, establish knowledge, the felony, failure to act and reasonable means.</li>
+   <li>For section 397, establish the underlying offence, knowledge, assistance, purpose and timing.</li>
+   <li>Consider the spousal exception where the facts raise it.</li>
+   <li>Distinguish the accused's conduct from aiding, abetting, conspiracy and common purpose.</li>
+ </ol>
+
+ <div class="callout">
+   <strong>Remember:</strong> Section 393 concerns failure to use reasonable means to prevent a felony. Section 397 concerns knowingly receiving or assisting an offender after an offence, for the purpose of enabling the offender to escape punishment.
+ </div>
+
+ <h3>6.16 Further reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 393 and 397–399.</li>
+   <li><em>The People v Phiri and Another</em> (2012) ZMHC 75.</li>
+ </ul>
+ `
+},
+
+/* =========================================================
+   TOPIC 7
+========================================================= */
+{
+ title:"Application, revision and assessment",
+ html:`
+ <h2>Application, Revision and Assessment</h2>
+
+ <h3>7.1 Bringing the module together</h3>
+ <p>This final topic brings together the statutory rules and cases studied in Module 1. The main challenge in criminal law is not simply naming an offence. It is identifying the correct legal rule and applying each element to the facts.</p>
+
+ <h3>7.2 Consolidated statutory revision</h3>
+ <table class="revision-table">
+   <thead><tr><th>Provision</th><th>What you should remember</th></tr></thead>
+   <tbody>
+     <tr><td>Section 21</td><td>Principal offenders, including persons who aid, abet, counsel or procure an offence.</td></tr>
+     <tr><td>Section 22</td><td>Joint offenders acting in prosecution of a common unlawful purpose; the offence must be a probable consequence.</td></tr>
+     <tr><td>Section 23</td><td>Counselling followed by an offence which is a probable consequence of carrying out the counsel.</td></tr>
+     <tr><td>Section 389</td><td>Definition of attempt: intention, commencement of execution, overt act and non-completion.</td></tr>
+     <tr><td>Section 390</td><td>Attempts to commit felonies or misdemeanours.</td></tr>
+     <tr><td>Section 391</td><td>Attempts to commit certain serious felonies; read in its amended form.</td></tr>
+     <tr><td>Section 392</td><td>Attempts to procure another person to perform a criminal act or omission.</td></tr>
+     <tr><td>Section 393</td><td>Neglect to use reasonable means to prevent a felony where the statutory knowledge requirement is met.</td></tr>
+     <tr><td>Section 394</td><td>Conspiracy to commit a felony.</td></tr>
+     <tr><td>Section 395</td><td>Conspiracy to commit a misdemeanour.</td></tr>
+     <tr><td>Section 396</td><td>Other specified conspiracies.</td></tr>
+     <tr><td>Section 397</td><td>Definition of accessory after the fact and spousal exception.</td></tr>
+     <tr><td>Section 398</td><td>Punishment of accessories after the fact to felonies.</td></tr>
+     <tr><td>Section 399</td><td>Punishment of accessories after the fact to misdemeanours.</td></tr>
+   </tbody>
+ </table>
+
+ <h3>7.3 Case-law revision</h3>
+ <div class="lawbox">
+   <p><strong><em>Yanyongo v The People</em> (1974) ZR 149 (SC)</strong></p>
+   <p>Attempted murder requires proof of an actual intention to kill. An intention to cause grievous bodily harm alone is insufficient.</p>
+   <hr>
+   <p><strong><em>Mutambo and Five Others v The People</em> (1965) ZR 15 (CA)</strong></p>
+   <p>Common purpose need not be formed through express agreement or advance planning. A probable consequence is one that a person of average competence and knowledge might be expected to foresee as likely to follow from the course of action.</p>
+   <hr>
+   <p><strong><em>The People v Shamwana and Others</em> (1982) ZR 122 (HC)</strong></p>
+   <p>Where conspiracy is alleged as an overt act in a treason charge, the conspiracy must first be proved before acts of one conspirator can be attributed to the others in furtherance of a common design.</p>
+   <hr>
+   <p><strong><em>The People v Ng'andu</em> (2016) ZMHC 131</strong></p>
+   <p>Illustrates the application of section 21 in a criminal prosecution involving alleged participation in an aggravated robbery.</p>
+   <hr>
+   <p><strong><em>The People v Phiri and Another</em> (2012) ZMHC 75</strong></p>
+   <p>Discusses section 397 and its spousal exception in the context of a murder trial.</p>
+ </div>
+
+ <h3>7.4 Scenario one – Attempt</h3>
+ <p>A intends to steal a laptop from an office. A enters the office after working hours, forces open a locked cabinet and is interrupted before taking the laptop.</p>
+ <p><strong>Issues to discuss:</strong></p>
+ <ul>
+   <li>What was A's intention?</li>
+   <li>What conduct did A perform?</li>
+   <li>Had A begun putting the intention into execution?</li>
+   <li>Did the conduct amount to an overt act under section 389?</li>
+   <li>Was the intended offence completed?</li>
+ </ul>
+
+ <h3>7.5 Scenario two – Attempted murder</h3>
+ <p>A fires a weapon in B's direction. B survives. The prosecution alleges attempted murder, but the evidence establishes only an intention to cause grievous bodily harm.</p>
+ <p><strong>Authority:</strong> <em>Yanyongo v The People</em> (1974) ZR 149.</p>
+ <p><strong>Issue:</strong> Is an intention to cause grievous bodily harm sufficient for attempted murder?</p>
+ <p><strong>Guidance:</strong> Explain the difference between the mental element for completed murder and the mental element required for attempted murder.</p>
+
+ <h3>7.6 Scenario three – Attempting to procure</h3>
+ <p>A asks B to burn down C's shop. B refuses and reports the request to the police.</p>
+ <p><strong>Issue:</strong> Can A be criminally liable even though B refused?</p>
+ <p><strong>Guidance:</strong> Consider section 392 and distinguish attempted procurement from counselling or participation where an offence is actually committed.</p>
+
+ <h3>7.7 Scenario four – Conspiracy</h3>
+ <p>A and B agree to steal fuel from a depot. They arrange transport and agree how to divide the proceeds, but are arrested before entering the depot.</p>
+ <p><strong>Issue:</strong> Has an agreement to pursue an unlawful objective been established?</p>
+ <p><strong>Guidance:</strong> Examine the agreement, the intended offence and the applicable provision under sections 394–396.</p>
+
+ <h3>7.8 Scenario five – Common purpose</h3>
+ <p>A and B agree to attack C. During the attack, B commits an additional offence. A argues that the additional offence was never discussed.</p>
+ <p><strong>Authority:</strong> <em>Mutambo and Five Others v The People</em> (1965) ZR 15.</p>
+ <p><strong>Issue:</strong> Can A be responsible for the additional offence?</p>
+ <p><strong>Guidance:</strong> Apply section 22. Examine the common unlawful purpose and whether the additional offence was a probable consequence of pursuing it.</p>
+
+ <h3>7.9 Scenario six – Accessory after the fact</h3>
+ <p>After A commits a burglary, B knowingly provides A with accommodation to help A avoid arrest and punishment.</p>
+ <p><strong>Issue:</strong> Does B's conduct fall within section 397?</p>
+ <p><strong>Guidance:</strong> Examine knowledge, assistance, purpose and timing. Consider the spousal exception only if the relevant facts are present.</p>
+
+ <h3>7.10 A problem-question writing method</h3>
+ <p>Use the following approach when answering a criminal law problem question:</p>
+ <ol>
+   <li><strong>Issue:</strong> Identify the possible offence or form of participation.</li>
+   <li><strong>Rule:</strong> State the correct statutory provision and explain its elements.</li>
+   <li><strong>Authority:</strong> Use a relevant Zambian judgment to support the legal principle.</li>
+   <li><strong>Application:</strong> Apply every element to the facts. Do not simply repeat the statutory definition.</li>
+   <li><strong>Conclusion:</strong> State whether the evidence is likely to establish liability and identify any uncertainty.</li>
+ </ol>
+
+ <div class="think">
+   <strong>Think Like a Lawyer:</strong>
+   A good answer does not say, "A is guilty because A was with B." It explains what A did, what A knew, what A intended, which statutory provision applies and why the evidence satisfies each legal requirement.
+ </div>
+
+ <h3>7.11 Knowledge check</h3>
+ <p>Answer all ten questions below. Your score will help you identify areas that require further revision.</p>
+ <div id="quizArea"></div>
+ <button class="primary" id="checkQuiz" type="button">Check my answers</button>
+ <div id="quizResult" class="feedback" aria-live="polite"></div>
+
+ <h3>7.12 Short-answer revision questions</h3>
+ <ol>
+   <li>Explain the meaning and purpose of inchoate offences.</li>
+   <li>Distinguish intention, preparation and attempt.</li>
+   <li>Discuss the elements of an attempt under section 389.</li>
+   <li>Explain the legal principle in <em>Yanyongo v The People</em>.</li>
+   <li>Distinguish sections 21, 23 and 392.</li>
+   <li>Explain the elements of conspiracy under section 394.</li>
+   <li>Distinguish conspiracy from common purpose.</li>
+   <li>Explain the probable-consequence requirement under section 22.</li>
+   <li>Discuss the requirements of section 393.</li>
+   <li>Explain the meaning of an accessory after the fact under section 397.</li>
+ </ol>
+
+ <h3>7.13 Recommended academic reading</h3>
+ <ul>
+   <li>Penal Code, Chapter 87, sections 21–23 and 389–399.</li>
+   <li><em>Yanyongo v The People</em> (1974) ZR 149 (SC).</li>
+   <li><em>Mutambo and Five Others v The People</em> (1965) ZR 15 (CA).</li>
+   <li><em>The People v Shamwana and Others</em> (1982) ZR 122 (HC).</li>
+   <li><em>The People v Ng'andu</em> (2016) ZMHC 131.</li>
+   <li><em>The People v Phiri and Another</em> (2012) ZMHC 75.</li>
+ </ul>
+
+ <div class="callout">
+   <strong>Final revision reminder:</strong> Always check the current version of the Penal Code. In particular, section 391 was amended in 2022. Do not rely on outdated penalties or statutory wording from older textbooks.
+ </div>
+ `
+}
+
+];
+
+/* =========================================================
+   KNOWLEDGE CHECK
+========================================================= */
+
+const quizQuestions = [
+{
+ q:"Which provision of the Penal Code defines an attempt?",
+ a:["Section 21","Section 389","Section 394","Section 397"],
+ correct:1,
+ why:"Section 389 defines attempt by reference to intention, commencement of execution, an overt act and non-completion."
+},
+{
+ q:"Is a person's private intention alone sufficient to establish an attempt?",
+ a:["Yes, in every case","No, the required conduct must also be established","Yes, if the person has a criminal record","No, because intention is never relevant"],
+ correct:1,
+ why:"Intention alone is generally insufficient. The prosecution must also prove the conduct required by section 389."
+},
+{
+ q:"Which Zambian case explains that attempted murder requires an actual intention to kill?",
+ a:["Mutambo v The People","Yanyongo v The People","The People v Shamwana","The People v Phiri"],
+ correct:1,
+ why:"Yanyongo v The People (1974) ZR 149 (SC) establishes that an intention to cause grievous bodily harm alone is insufficient for attempted murder."
+},
+{
+ q:"Which provision deals with attempts to procure criminal acts?",
+ a:["Section 392","Section 22","Section 395","Section 399"],
+ correct:0,
+ why:"Section 392 addresses attempts to procure another person to perform an act or omission which would amount to an offence."
+},
+{
+ q:"What is the central feature of conspiracy?",
+ a:["Physical presence at a crime scene","An agreement between persons to pursue an unlawful objective covered by law","Knowledge that an offence may occur","Helping an offender after conviction"],
+ correct:1,
+ why:"Conspiracy focuses on an agreement between persons to pursue an unlawful objective recognised by the relevant statutory provision."
+},
+{
+ q:"Which provision deals with common purpose?",
+ a:["Section 21","Section 22","Section 23","Section 390"],
+ correct:1,
+ why:"Section 22 deals with joint offenders acting in prosecution of a common purpose and an offence that is a probable consequence."
+},
+{
+ q:"Must a common purpose always be formed through an express agreement made in advance?",
+ a:["Yes, without exception","No, it may develop during events","Yes, but only in property offences","No, because intention is irrelevant"],
+ correct:1,
+ why:"Mutambo and Five Others v The People (1965) ZR 15 (CA) explains that common purpose need not arise from express agreement or premeditation."
+},
+{
+ q:"What is the main requirement under section 393?",
+ a:["Helping an offender escape after conviction","Knowing that a person designs to commit or is committing a felony and failing to use reasonable means to prevent it","Agreeing with another to commit a misdemeanour","Attempting to steal property"],
+ correct:1,
+ why:"Section 393 concerns knowledge of a planned or ongoing felony and failure to use all reasonable means to prevent its commission or completion."
+},
+{
+ q:"What is the defining feature of an accessory after the fact?",
+ a:["Planning an offence before it occurs","Assisting an offender after the offence to help that person escape punishment","Agreeing to commit a felony","Attempting to steal property"],
+ correct:1,
+ why:"Section 397 concerns receiving or assisting a person, with the required knowledge and purpose, after that person has committed an offence."
+},
+{
+ q:"Which case is particularly important when explaining common purpose in Zambia?",
+ a:["Yanyongo v The People","Mutambo and Five Others v The People","The People v Ng'andu","The People v Phiri"],
+ correct:1,
+ why:"Mutambo and Five Others v The People (1965) ZR 15 (CA) is a leading Zambian authority on common purpose and probable consequence."
+}
+];
+
+/* =========================================================
+   PROGRESS AND NAVIGATION
+========================================================= */
+
+let currentTopic = 0;
+let completed = new Set();
+
+function loadProgress(){
+  try{
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+    if(Array.isArray(saved)){
+      completed = new Set(
+        saved.filter(value =>
+          Number.isInteger(value) &&
+          value >= 0 &&
+          value < course.length
+        )
+      );
+    }
+  }catch(error){
+    completed = new Set();
+  }
+}
+
+function saveProgress(){
+  try{
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify([...completed])
+    );
+  }catch(error){
+    console.warn("Progress could not be saved in this browser.");
+  }
+}
+
+const topiclist = document.getElementById("topiclist");
+const lessonContent = document.getElementById("lessonContent");
+const topicCount = document.getElementById("topicCount");
+const progressText = document.getElementById("progressText");
+const progressBar = document.getElementById("progressBar");
+const progressContainer = document.getElementById("progressContainer");
+const prevBtn = document.getElementById("prevBtn");
+const nextBtn = document.getElementById("nextBtn");
+const completionMessage = document.getElementById("completionMessage");
+
+function updateProgress(){
+  const percentage = Math.round(
+    (completed.size / course.length) * 100
+  );
+
+  progressText.textContent = percentage + "%";
+  progressBar.style.width = percentage + "%";
+  progressContainer.setAttribute("aria-valuenow", percentage);
+}
+
+function renderTopicList(){
+  topiclist.innerHTML = "";
+
+  course.forEach((lesson,index)=>{
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className =
+      "topic-btn" + (index === currentTopic ? " active" : "");
+
+    button.setAttribute(
+      "aria-current",
+      index === currentTopic ? "step" : "false"
+    );
+
+    const number = document.createElement("span");
+    number.className = "topic-num";
+    number.textContent = (index + 1) + ".";
+
+    const title = document.createElement("span");
+    title.textContent =
+      lesson.title + (completed.has(index) ? " ✓" : "");
+
+    button.append(number,title);
+
+    button.addEventListener("click",()=>{
+      openTopic(index);
+    });
+
+    topiclist.appendChild(button);
+  });
+}
+
+function openTopic(index){
+  if(index < 0 || index >= course.length) return;
+
+  currentTopic = index;
+
+  lessonContent.innerHTML = course[index].html;
+
+  topicCount.textContent =
+    "TOPIC " + (index + 1) + " OF " + course.length;
+
+  prevBtn.disabled = index === 0;
+
+  if(index === course.length - 1){
+    nextBtn.textContent = "Complete module ✓";
+  }else{
+    nextBtn.textContent = "Next topic →";
+  }
+
+  nextBtn.disabled = false;
+  completionMessage.style.display = "none";
+
+  renderTopicList();
+  updateProgress();
+
+  if(index === course.length - 1){
+    setupQuiz();
+  }
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function markCurrentComplete(){
+  completed.add(currentTopic);
+  saveProgress();
+  renderTopicList();
+  updateProgress();
+}
+
+/* =========================================================
+   KNOWLEDGE CHECK FUNCTION
+========================================================= */
+
+function setupQuiz(){
+  const quizArea = document.getElementById("quizArea");
+  const checkButton = document.getElementById("checkQuiz");
+  const result = document.getElementById("quizResult");
+
+  if(!quizArea || !checkButton || !result) return;
+
+  quizArea.innerHTML = quizQuestions.map((question,index)=>{
+    const options = question.a.map((option,optionIndex)=>`
+      <label class="option">
+        <input
+          type="radio"
+          name="question${index}"
+          value="${optionIndex}"
+        >
+        ${option}
+      </label>
+    `).join("");
+
+    return `
+      <div class="quiz">
+        <div class="quiz-question">
+          ${index + 1}. ${question.q}
+        </div>
+        ${options}
+        <div id="feedback${index}" class="feedback"></div>
+      </div>
+    `;
+  }).join("");
+
+  checkButton.onclick = function(){
+    let score = 0;
+    let unanswered = 0;
+
+    quizQuestions.forEach((question,index)=>{
+      const selected = document.querySelector(
+        'input[name="question' + index + '"]:checked'
+      );
+
+      const feedback = document.getElementById(
+        "feedback" + index
+      );
+
+      if(!selected){
+        unanswered++;
+        feedback.className = "feedback incorrect";
+        feedback.textContent =
+          "Not answered. " + question.why;
+        return;
+      }
+
+      if(Number(selected.value) === question.correct){
+        score++;
+        feedback.className = "feedback correct";
+        feedback.textContent =
+          "Correct. " + question.why;
+      }else{
+        feedback.className = "feedback incorrect";
+        feedback.textContent =
+          "Incorrect. Correct answer: " +
+          question.a[question.correct] +
+          ". " + question.why;
+      }
+    });
+
+    result.className =
+      "feedback " + (score >= 6 ? "correct" : "incorrect");
+
+    result.textContent =
+      "Your score: " + score + " out of " +
+      quizQuestions.length +
+      ". Unanswered questions: " + unanswered + ".";
+  };
+}
+
+/* =========================================================
+   NAVIGATION BUTTONS
+========================================================= */
+
+prevBtn.addEventListener("click",()=>{
+  openTopic(currentTopic - 1);
+});
+
+nextBtn.addEventListener("click",()=>{
+  markCurrentComplete();
+
+  if(currentTopic < course.length - 1){
+    openTopic(currentTopic + 1);
+  }else{
+    nextBtn.textContent = "Module completed ✓";
+    nextBtn.disabled = true;
+    completionMessage.style.display = "block";
+    completionMessage.scrollIntoView({
+      behavior:"smooth",
+      block:"nearest"
+    });
+  }
+});
+
+/* =========================================================
+   START MODULE
+========================================================= */
+
+loadProgress();
+renderTopicList();
+openTopic(0);
+</script>
+</body>
+</html>

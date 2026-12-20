@@ -1,0 +1,1945 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Module 4: The Rule of Law | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#192b4c;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --border:#e2e7ef;
+  --green:#23845b;
+  --red:#b83c3c;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:17px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.brand {
+  font-size:19px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.brand span, footer span {color:var(--gold)}
+header a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+header a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:48px 7%;
+}
+.hero-inner {max-width:900px;margin:auto}
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.hero h1 {
+  font-size:clamp(29px,5vw,42px);
+  line-height:1.2;
+  margin:12px 0;
+}
+.hero p {color:#dce3ef;max-width:760px}
+.container {
+  width:88%;
+  max-width:1100px;
+  margin:35px auto 60px;
+}
+.layout {
+  display:grid;
+  grid-template-columns:250px minmax(0,1fr);
+  gap:25px;
+  align-items:start;
+}
+.sidebar {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:20px;
+  position:sticky;
+  top:20px;
+}
+.sidebar h3 {
+  color:var(--navy);
+  font-size:15px;
+  margin-bottom:12px;
+}
+.sidebar a {
+  display:block;
+  color:var(--muted);
+  font-size:13px;
+  text-decoration:none;
+  padding:8px 0;
+  border-bottom:1px solid #f0f2f6;
+}
+.sidebar a:hover {color:#a47b2c}
+.lesson {min-width:0}
+.lesson-section {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:27px;
+  margin-bottom:20px;
+  scroll-margin-top:20px;
+}
+.lesson-section h2 {
+  color:var(--navy);
+  font-size:22px;
+  margin-bottom:14px;
+  line-height:1.35;
+}
+.lesson-section h3 {
+  color:var(--navy2);
+  font-size:17px;
+  margin:20px 0 8px;
+}
+.lesson-section p {
+  margin-bottom:13px;
+  font-size:14px;
+}
+.lesson-section ul,.lesson-section ol {
+  padding-left:23px;
+  margin:10px 0 16px;
+}
+.lesson-section li {
+  font-size:14px;
+  margin-bottom:8px;
+}
+.lesson-section a {
+  color:#174f91;
+  overflow-wrap:anywhere;
+}
+.tag {
+  display:inline-block;
+  color:#8a6826;
+  background:#fbf3df;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+.callout {
+  background:#f8f4e9;
+  border-left:4px solid var(--gold);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+.example {
+  background:#f0f4fa;
+  border-left:4px solid var(--navy2);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+.objectives {
+  background:#f3f7f5;
+  border:1px solid #dcebe2;
+  padding:18px;
+  border-radius:8px;
+}
+.objectives h3 {
+  margin-top:0;
+  color:var(--green);
+}
+.case-card {
+  border:1px solid #d9e1ed;
+  border-left:5px solid var(--navy2);
+  border-radius:8px;
+  padding:20px;
+  margin:20px 0;
+  background:#fbfcfe;
+}
+.case-card h3 {
+  margin:0 0 12px;
+  color:var(--navy);
+}
+.case-card p {margin-bottom:10px}
+.case-label {
+  color:#8a6826;
+  font-size:11px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.case-principle {
+  background:#f8f4e9;
+  border-radius:6px;
+  padding:13px;
+  margin-top:12px;
+  font-size:14px;
+}
+.source-note {
+  font-size:12px !important;
+  color:var(--muted);
+  margin-top:12px;
+}
+.quiz-question {
+  padding:18px 0;
+  border-bottom:1px solid var(--border);
+}
+.quiz-question:last-child {border-bottom:none}
+.quiz-question p {
+  font-weight:bold;
+  margin-bottom:10px;
+}
+.option {
+  display:block;
+  padding:8px 10px;
+  margin:6px 0;
+  background:#f7f8fb;
+  border:1px solid var(--border);
+  border-radius:6px;
+  cursor:pointer;
+  font-size:14px;
+}
+.option:hover {border-color:var(--gold)}
+.option input {margin-right:8px}
+.feedback {
+  font-size:13px;
+  margin-top:8px;
+  font-weight:bold;
+}
+.correct {color:var(--green)}
+.incorrect {color:var(--red)}
+.action-button {
+  border:none;
+  background:var(--navy);
+  color:white;
+  padding:12px 20px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:14px;
+  margin-top:12px;
+}
+.action-button:hover {background:var(--navy2)}
+.complete-button {background:var(--green)}
+.complete-button:hover {background:#176b48}
+.action-button:disabled {
+  cursor:default;
+  opacity:.75;
+}
+.result {
+  display:none;
+  background:#f0f7f2;
+  border:1px solid #cfe5d5;
+  border-radius:8px;
+  padding:17px;
+  margin-top:18px;
+}
+.completion-area {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:25px;
+  text-align:center;
+  margin-top:20px;
+}
+.completion-area h2 {
+  color:var(--navy);
+  margin-bottom:8px;
+}
+.completion-area p {
+  color:var(--muted);
+  font-size:14px;
+}
+.navigation {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+.navigation a {
+  display:inline-block;
+  text-decoration:none;
+  background:var(--navy);
+  color:white;
+  padding:11px 17px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+}
+.navigation a:hover {background:var(--navy2)}
+footer {
+  background:var(--navy);
+  color:#dce3ef;
+  text-align:center;
+  padding:25px;
+  font-size:13px;
+}
+@media(max-width:800px) {
+  .layout {grid-template-columns:1fr}
+  .sidebar {position:static}
+  .sidebar nav {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0 15px;
+  }
+  .container {width:92%}
+  .lesson-section {padding:21px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <a href="constitutional-law-home.html">← Back to Course</a>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Constitutional Law • First Year</div>
+    <h1>Module 4: The Rule of Law</h1>
+    <p>
+      Understand why everyone, including government institutions
+      and public officials, must be subject to the law. Explore
+      legality, equality before the law, judicial control of
+      public power and the protection of individual rights.
+    </p>
+  </div>
+</section>
+
+<main class="container">
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <nav>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#meaning">Meaning of the Rule of Law</a>
+    <a href="#history">Historical Development</a>
+    <a href="#dicey">Dicey's Principles</a>
+    <a href="#modern">Modern Understanding</a>
+    <a href="#elements">Elements of the Rule of Law</a>
+    <a href="#equality">Equality Before the Law</a>
+    <a href="#public-power">Control of Public Power</a>
+    <a href="#justice">Access to Justice</a>
+    <a href="#zambia">The Rule of Law in Zambia</a>
+    <a href="#cases">Important Case Law</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#importance">Importance</a>
+    <a href="#summary">Module Summary</a>
+    <a href="#revision">Revision Questions</a>
+    <a href="#quiz">Knowledge Check</a>
+  </nav>
+</aside>
+
+<div class="lesson">
+
+<section class="lesson-section" id="objectives">
+  <span class="tag">Start Here</span>
+  <h2>Learning Objectives</h2>
+  <div class="objectives">
+    <h3>By the end of this module, you should be able to:</h3>
+    <ul>
+      <li>Define the rule of law and explain its purpose.</li>
+      <li>Discuss the historical development of the rule of law.</li>
+      <li>Explain A.V. Dicey's traditional principles of the rule of law.</li>
+      <li>Discuss modern approaches to the rule of law.</li>
+      <li>Explain equality before the law and the prohibition of arbitrary power.</li>
+      <li>Discuss judicial review as a mechanism for controlling public authorities.</li>
+      <li>Identify constitutional provisions supporting the rule of law in Zambia.</li>
+      <li>Analyse relevant Zambian judicial decisions.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lesson-section" id="introduction">
+  <span class="tag">Topic 1</span>
+  <h2>1. Introduction to the Rule of Law</h2>
+
+  <p>
+    Every organised society requires rules to regulate conduct,
+    resolve disputes and maintain order. However, the existence
+    of laws alone does not guarantee justice. Laws must be
+    applied fairly, consistently and in accordance with
+    constitutional principles.
+  </p>
+
+  <p>
+    The rule of law is one of the foundations of constitutional
+    government. It requires that individuals, public officials
+    and government institutions are subject to the law.
+    No person should be allowed to exercise public power
+    without legal authority.
+  </p>
+
+  <p>
+    The principle also requires that laws are applied through
+    fair procedures and that individuals have access to
+    independent courts when their rights are violated.
+  </p>
+
+  <div class="callout">
+    <strong>Central idea:</strong> The rule of law means that
+    public authority must be exercised according to law,
+    not according to the personal wishes or uncontrolled
+    discretion of those in power.
+  </div>
+</section>
+
+<section class="lesson-section" id="meaning">
+  <span class="tag">Topic 2</span>
+  <h2>2. Meaning and Definition of the Rule of Law</h2>
+
+  <p>
+    The rule of law is a constitutional and legal principle
+    requiring that everyone is governed by law. It rejects
+    arbitrary government and demands that public power
+    must have a lawful basis.
+  </p>
+
+  <p>
+    Under this principle, the government cannot simply
+    arrest, punish, restrict or deprive an individual of
+    rights because a public official dislikes that person
+    or disagrees with their views. Any exercise of public
+    authority must be supported by law and must comply
+    with the applicable legal requirements.
+  </p>
+
+  <h3>2.1 The rule of law as a limitation on government</h3>
+
+  <p>
+    Government is created and empowered by law. Its
+    institutions must exercise only those powers that
+    the Constitution or other valid laws give them.
+  </p>
+
+  <h3>2.2 The rule of law as a protection of individuals</h3>
+
+  <p>
+    The law should protect individuals from unlawful
+    treatment. A person accused of an offence should
+    receive a fair hearing before an independent and
+    impartial court, subject to the applicable legal
+    framework.
+  </p>
+
+  <h3>2.3 The rule of law as a requirement of fairness</h3>
+
+  <p>
+    Laws should be applied fairly and consistently.
+    Similar cases should be treated according to the
+    same legal standards, unless a lawful distinction
+    justifies different treatment.
+  </p>
+
+  <div class="example">
+    <strong>Example:</strong> A police officer cannot lawfully
+    arrest a person merely because the officer dislikes
+    that person's political opinions. The arrest must
+    have a lawful basis and comply with the relevant
+    constitutional and statutory requirements.
+  </div>
+</section>
+
+<section class="lesson-section" id="history">
+  <span class="tag">Topic 3</span>
+  <h2>3. Historical Development of the Rule of Law</h2>
+
+  <p>
+    The rule of law developed over time through political
+    struggles, legal reforms and the development of
+    constitutional institutions. Its central concern
+    has been to prevent the arbitrary exercise of power.
+  </p>
+
+  <h3>3.1 Early limitations on rulers</h3>
+
+  <p>
+    Historically, some rulers exercised extensive authority
+    with limited legal accountability. The development
+    of legal restrictions helped establish the principle
+    that rulers should also be subject to recognised rules.
+  </p>
+
+  <h3>3.2 Magna Carta 1215</h3>
+
+  <p>
+    Magna Carta was an important historical document
+    associated with limitations on royal authority.
+    It established principles that later contributed
+    to the development of lawful government and protection
+    against certain forms of arbitrary punishment.
+  </p>
+
+  <p>
+    Magna Carta should not be understood as having
+    established the modern rule of law in its entirety.
+    Its importance lies in its historical contribution
+    to the idea that political authority should be
+    subject to legal limits.
+  </p>
+
+  <h3>3.3 Development of constitutional government</h3>
+
+  <p>
+    The growth of representative institutions, independent
+    courts and constitutional rights strengthened the
+    idea that government must operate within established
+    legal boundaries.
+  </p>
+
+  <h3>3.4 Modern constitutionalism</h3>
+
+  <p>
+    Modern constitutional systems connect the rule of
+    law with human rights, democratic accountability,
+    access to justice, fair administrative procedures
+    and constitutional supremacy.
+  </p>
+</section>
+
+<section class="lesson-section" id="dicey">
+  <span class="tag">Topic 4</span>
+  <h2>4. A.V. Dicey's Traditional Principles</h2>
+
+  <p>
+    Albert Venn Dicey was a British constitutional scholar
+    who developed an influential explanation of the
+    rule of law. In his work, <em>Introduction to the
+    Study of the Law of the Constitution</em>, he
+    identified three central principles.
+  </p>
+
+  <h3>4.1 Supremacy of regular law</h3>
+
+  <p>
+    Dicey's first principle was that no person should
+    be punished or made to suffer except for a distinct
+    breach of law established through ordinary legal
+    procedures before the ordinary courts.
+  </p>
+
+  <p>
+    This principle rejects arbitrary punishment and
+    the exercise of uncontrolled authority. Government
+    officials must identify the law that authorises
+    their actions.
+  </p>
+
+  <div class="example">
+    <strong>Illustration:</strong> A person should not be
+    detained indefinitely merely because an official
+    considers the person politically inconvenient.
+    Detention must comply with the law.
+  </div>
+
+  <h3>4.2 Equality before the law</h3>
+
+  <p>
+    Dicey's second principle was that everyone should
+    be subject to the ordinary law of the land and
+    the jurisdiction of the ordinary courts.
+  </p>
+
+  <p>
+    Public officials should not enjoy automatic
+    immunity from legal responsibility merely because
+    they occupy positions of authority.
+  </p>
+
+  <h3>4.3 The predominance of legal spirit</h3>
+
+  <p>
+    Dicey's third principle concerned the importance
+    of ordinary legal institutions and the courts
+    in protecting individual rights.
+  </p>
+
+  <p>
+    In the traditional English constitutional setting,
+    Dicey argued that individual rights were protected
+    through ordinary legal remedies and judicial
+    decisions rather than depending entirely on
+    a written constitutional declaration.
+  </p>
+
+  <div class="callout">
+    <strong>Examination point:</strong> Dicey's three
+    principles are supremacy of regular law, equality
+    before the law and the predominance of legal
+    spirit in protecting individual rights.
+  </div>
+
+  <h3>4.4 Criticism of Dicey's approach</h3>
+
+  <p>
+    Dicey's theory remains influential, but it was
+    developed in the context of the British legal
+    system of his time. It does not fully explain
+    the operation of modern constitutional systems.
+  </p>
+
+  <p>
+    Modern states often have specialised tribunals,
+    administrative institutions and written
+    constitutions. Therefore, the rule of law
+    must also address the legality of administrative
+    action, constitutional rights and the need for
+    effective remedies.
+  </p>
+</section>
+
+<section class="lesson-section" id="modern">
+  <span class="tag">Topic 5</span>
+  <h2>5. Modern Understanding of the Rule of Law</h2>
+
+  <p>
+    Modern approaches to the rule of law extend beyond
+    the traditional requirement that government should
+    act according to enacted laws. They also consider
+    the quality, fairness and application of those laws.
+  </p>
+
+  <h3>5.1 Formal understanding</h3>
+
+  <p>
+    A formal approach focuses on the manner in which
+    laws are created, published, applied and enforced.
+    It requires laws to be clear, accessible, relatively
+    stable and applied through recognised procedures.
+  </p>
+
+  <h3>5.2 Substantive understanding</h3>
+
+  <p>
+    A substantive approach also considers the content
+    and effect of laws. It connects the rule of law
+    with human dignity, equality, fundamental rights
+    and access to justice.
+  </p>
+
+  <h3>5.3 Lord Bingham's contribution</h3>
+
+  <p>
+    Lord Bingham explained the rule of law through
+    a set of principles concerning the accessibility
+    and clarity of laws, equality before the law,
+    fair procedures, protection of human rights,
+    access to justice and the proper exercise
+    of public power.
+  </p>
+
+  <p>
+    His approach is useful because it demonstrates
+    that the rule of law is not simply about the
+    existence of legal rules. It also concerns
+    whether those rules are understandable, fair
+    and capable of protecting individuals.
+  </p>
+
+  <h3>5.4 The rule of law and constitutionalism</h3>
+
+  <p>
+    Constitutionalism and the rule of law are closely
+    connected. Constitutionalism requires government
+    to respect constitutional limits, while the
+    rule of law requires public authority to be
+    exercised according to established legal rules.
+  </p>
+
+  <p>
+    Constitutionalism therefore provides a broader
+    constitutional framework within which the
+    rule of law operates.
+  </p>
+</section>
+
+<section class="lesson-section" id="elements">
+  <span class="tag">Topic 6</span>
+  <h2>6. Main Elements of the Rule of Law</h2>
+
+  <h3>6.1 Supremacy of law</h3>
+
+  <p>
+    The law must govern the exercise of public power.
+    Government officials cannot place themselves
+    above the law or act without lawful authority.
+  </p>
+
+  <h3>6.2 Equality before the law</h3>
+
+  <p>
+    All persons should be subject to the law.
+    Public office, wealth or political influence
+    should not automatically exempt a person
+    from legal responsibility.
+  </p>
+
+  <h3>6.3 Legal certainty</h3>
+
+  <p>
+    Laws should be sufficiently clear and predictable
+    so that individuals can understand what is
+    required of them and what legal consequences
+    may follow from their conduct.
+  </p>
+
+  <h3>6.4 Non-arbitrariness</h3>
+
+  <p>
+    Public power should not be exercised according
+    to personal preference, political hostility
+    or uncontrolled discretion. Decisions must
+    have a lawful and rational basis.
+  </p>
+
+  <h3>6.5 Independent and impartial courts</h3>
+
+  <p>
+    Courts must decide disputes fairly and independently.
+    Judicial independence allows courts to determine
+    cases according to the Constitution and the law,
+    without improper interference.
+  </p>
+
+  <h3>6.6 Fair hearing and natural justice</h3>
+
+  <p>
+    The legal system must provide fair procedures.
+    Where the law requires a person to be heard
+    before an adverse decision is made, the
+    decision-maker must respect that requirement.
+  </p>
+
+  <h3>6.7 Access to justice</h3>
+
+  <p>
+    Individuals must have practical opportunities
+    to approach courts and obtain appropriate
+    legal remedies. Justice should not exist
+    only on paper.
+  </p>
+
+  <h3>6.8 Protection of fundamental rights</h3>
+
+  <p>
+    The rule of law supports the protection of
+    constitutional rights and freedoms. Public
+    authorities must respect applicable
+    constitutional protections.
+  </p>
+
+  <h3>6.9 Effective enforcement of court decisions</h3>
+
+  <p>
+    Court orders must be respected and implemented
+    according to law. A legal system becomes
+    ineffective if lawful judicial decisions
+    can simply be ignored.
+  </p>
+</section>
+
+<section class="lesson-section" id="equality">
+  <span class="tag">Topic 7</span>
+  <h2>7. Equality Before the Law</h2>
+
+  <p>
+    Equality before the law means that people should
+    be governed by the same legal standards and
+    should have equal access to legal protection.
+  </p>
+
+  <p>
+    It does not necessarily mean that every person
+    must receive identical treatment in every
+    circumstance. The law may recognise legitimate
+    differences, provided that different treatment
+    has a lawful and constitutionally acceptable
+    basis.
+  </p>
+
+  <h3>7.1 Public officials and ordinary citizens</h3>
+
+  <p>
+    A public official is not above the law simply
+    because of their office. Where a public official
+    acts unlawfully, the conduct may be challenged
+    through the appropriate legal process.
+  </p>
+
+  <h3>7.2 Equal protection</h3>
+
+  <p>
+    Equality requires that legal protection is
+    not denied arbitrarily. The legal system
+    should not favour or disadvantage people
+    without a lawful justification.
+  </p>
+
+  <div class="example">
+    <strong>Example:</strong> If two persons commit
+    the same offence in similar circumstances,
+    the law should be applied consistently.
+    Any difference in treatment should be based
+    on relevant legal considerations rather
+    than personal connections or political influence.
+  </div>
+</section>
+
+<section class="lesson-section" id="public-power">
+  <span class="tag">Topic 8</span>
+  <h2>8. The Rule of Law and Control of Public Power</h2>
+
+  <p>
+    One of the most important purposes of the rule
+    of law is to ensure that public institutions
+    exercise their powers lawfully.
+  </p>
+
+  <h3>8.1 The doctrine of legality</h3>
+
+  <p>
+    The doctrine of legality requires public
+    authorities to identify a lawful source
+    for the powers they exercise.
+  </p>
+
+  <p>
+    An authority cannot lawfully do something
+    simply because it believes that doing so
+    would be convenient or beneficial.
+  </p>
+
+  <h3>8.2 Ultra vires</h3>
+
+  <p>
+    The expression <em>ultra vires</em> means
+    beyond the powers. An act is ultra vires
+    where a public body exceeds the legal
+    authority given to it.
+  </p>
+
+  <p>
+    By contrast, <em>intra vires</em> means
+    within the powers. An authority acting
+    within its lawful powers acts intra vires,
+    provided it also complies with applicable
+    legal requirements.
+  </p>
+
+  <h3>8.3 Judicial review</h3>
+
+  <p>
+    Judicial review is a process through which
+    a court examines the lawfulness of decisions
+    and actions of public authorities.
+  </p>
+
+  <p>
+    It may address matters such as illegality,
+    procedural unfairness, irrationality and
+    abuse of discretion, depending on the
+    applicable legal framework.
+  </p>
+
+  <h3>8.4 Illegality</h3>
+
+  <p>
+    A decision may be unlawful where the
+    decision-maker acts outside the powers
+    granted by law or misunderstands the
+    legal limits of those powers.
+  </p>
+
+  <h3>8.5 Procedural impropriety</h3>
+
+  <p>
+    A public authority may act unlawfully
+    where it fails to follow a procedure
+    required by law or violates applicable
+    principles of fairness.
+  </p>
+
+  <h3>8.6 Irrationality</h3>
+
+  <p>
+    A decision may be challenged where it
+    is so unreasonable that it cannot be
+    justified as a lawful exercise of the
+    decision-maker's discretion under the
+    relevant legal test.
+  </p>
+
+  <div class="callout">
+    <strong>Important distinction:</strong> Judicial
+    review is generally concerned with the legality
+    of the decision-making process and the lawful
+    exercise of public power. It is not simply
+    an opportunity for a court to replace every
+    administrative decision with the decision
+    it personally prefers.
+  </div>
+</section>
+
+<section class="lesson-section" id="justice">
+  <span class="tag">Topic 9</span>
+  <h2>9. The Rule of Law and Access to Justice</h2>
+
+  <p>
+    Access to justice is an important part of the
+    rule of law. People must be able to enforce
+    their rights and challenge unlawful conduct.
+  </p>
+
+  <h3>9.1 Independent courts</h3>
+
+  <p>
+    Courts must be independent and impartial
+    so that disputes can be resolved according
+    to law.
+  </p>
+
+  <h3>9.2 Fair hearing</h3>
+
+  <p>
+    Individuals accused of criminal offences
+    must receive the constitutional protections
+    that apply to criminal proceedings, including
+    a fair hearing before an independent and
+    impartial court within a reasonable time.
+  </p>
+
+  <h3>9.3 Legal representation and legal aid</h3>
+
+  <p>
+    Access to legal assistance is important
+    because legal procedures may be difficult
+    for people to understand and navigate.
+    Legal aid can help qualifying individuals
+    obtain representation and participate
+    meaningfully in legal proceedings.
+  </p>
+
+  <h3>9.4 Practical barriers to justice</h3>
+
+  <p>
+    Financial limitations, distance from courts,
+    delays, lack of legal information and
+    limited access to legal representation
+    may prevent people from obtaining justice.
+  </p>
+
+  <div class="example">
+    <strong>Zambian illustration:</strong> A person
+    in a rural community may have a valid legal
+    claim but lack the resources to travel to
+    court or obtain legal assistance. This
+    demonstrates why the practical availability
+    of justice is important to the rule of law.
+  </div>
+</section>
+
+<section class="lesson-section" id="zambia">
+  <span class="tag">Zambian Constitutional Framework</span>
+  <h2>10. The Rule of Law in Zambia</h2>
+
+  <p>
+    The rule of law is supported by several provisions
+    of the Constitution of Zambia. These provisions
+    establish the supremacy of the Constitution,
+    recognise fundamental rights, require lawful
+    governance and provide for independent courts.
+  </p>
+
+  <h3>10.1 Article 1: Supremacy of the Constitution</h3>
+
+  <p>
+    Article 1(1) provides that the Constitution
+    is the supreme law of the Republic of Zambia.
+    Any other written law, customary law or
+    customary practice that is inconsistent
+    with its provisions is void to the extent
+    of the inconsistency.
+  </p>
+
+  <p>
+    Article 1(2) provides that an act or omission
+    that contravenes the Constitution is illegal.
+    Article 1(3) states that the Constitution
+    binds all persons in Zambia, State organs
+    and State institutions.
+  </p>
+
+  <p>
+    These provisions establish that no public
+    institution may lawfully place itself
+    above the Constitution.
+  </p>
+
+  <h3>10.2 Article 7: Laws of Zambia</h3>
+
+  <p>
+    Article 7 identifies the sources of the
+    Laws of Zambia, including the Constitution,
+    laws enacted by Parliament, statutory
+    instruments and customary law consistent
+    with the Constitution.
+  </p>
+
+  <p>
+    The provision is important because it
+    identifies the recognised legal sources
+    within the Zambian legal system.
+  </p>
+
+  <h3>10.3 Article 8: National values and principles</h3>
+
+  <p>
+    Article 8 recognises democracy and
+    constitutionalism, human dignity, equity,
+    social justice, equality and non-discrimination,
+    good governance and integrity among the
+    national values and principles.
+  </p>
+
+  <p>
+    These values support lawful, fair and
+    accountable government.
+  </p>
+
+  <h3>10.4 Article 9: Application of national values</h3>
+
+  <p>
+    Article 9 provides that national values
+    and principles apply to the interpretation
+    of the Constitution, the enactment and
+    interpretation of law, and the development
+    and implementation of State policy.
+  </p>
+
+  <p>
+    This provision makes constitutional values
+    relevant to the way laws and public policies
+    are developed and applied.
+  </p>
+
+  <h3>10.5 Article 11: Fundamental rights and freedoms</h3>
+
+  <p>
+    Article 11 recognises fundamental rights
+    and freedoms, including life, liberty,
+    security of the person, protection of the
+    law, freedom of conscience, expression,
+    assembly, movement and association, subject
+    to the limitations contained in the relevant
+    constitutional provisions.
+  </p>
+
+  <h3>10.6 Article 18: Protection of the law</h3>
+
+  <p>
+    Article 18 provides important safeguards
+    for persons charged with criminal offences.
+    Article 18(1) requires a fair hearing within
+    a reasonable time before an independent
+    and impartial court established by law,
+    unless the charge is withdrawn.
+  </p>
+
+  <p>
+    The provision also recognises protections
+    such as the presumption of innocence and
+    the right to be informed of the nature
+    of the charge.
+  </p>
+
+  <h3>10.7 Article 122: Functional independence of the Judiciary</h3>
+
+  <p>
+    Article 122 provides that, in exercising
+    judicial authority, the Judiciary is subject
+    only to the Constitution and the law and
+    is not subject to the control or direction
+    of another person or authority.
+  </p>
+
+  <p>
+    It also prohibits interference with the
+    performance of judicial functions.
+    This independence is essential for
+    impartial adjudication and the enforcement
+    of the law.
+  </p>
+
+  <h3>10.8 Article 128: Constitutional Court jurisdiction</h3>
+
+  <p>
+    Article 128 gives the Constitutional Court
+    original and final jurisdiction over
+    specified constitutional matters.
+    Article 128(3) provides a procedure through
+    which a person may petition the Court
+    for redress where an Act of Parliament,
+    statutory instrument, action, measure,
+    decision, act or omission is alleged
+    to contravene the Constitution, subject
+    to Article 28.
+  </p>
+
+  <h3>10.9 Article 134: Jurisdiction of the High Court</h3>
+
+  <p>
+    Article 134 provides for the High Court's
+    unlimited and original jurisdiction in
+    civil and criminal matters, as well as
+    appellate and supervisory jurisdiction
+    and jurisdiction to review decisions
+    as prescribed, subject to Article 128.
+  </p>
+
+  <h3>10.10 Article 267: Interpretation of the Constitution</h3>
+
+  <p>
+    Article 267 requires the Constitution
+    to be interpreted in accordance with
+    the Bill of Rights and in a manner that
+    promotes its purposes, values and principles,
+    permits the development of the law and
+    contributes to good governance.
+  </p>
+
+  <div class="callout">
+    <strong>Application to Zambia:</strong> Articles 1,
+    7, 8, 9, 11, 18, 122, 128, 134 and 267 provide
+    important constitutional foundations for
+    the rule of law. They address constitutional
+    supremacy, recognised legal sources, national
+    values, fundamental rights, fair criminal
+    proceedings, judicial independence and
+    constitutional enforcement.
+  </div>
+
+  <p class="source-note">
+    The constitutional references above should be read
+    alongside the latest consolidated Constitution
+    and any amendments in force.
+  </p>
+
+  <p>
+    <strong>Constitutional research:</strong>
+    <a href="https://zambialii.org/akn/zm/act/1991/1/eng@2025-12-18"
+       target="_blank" rel="noopener">
+       Read the consolidated Constitution on ZambiaLII.
+    </a>
+  </p>
+
+  <p>
+    <strong>Official parliamentary source:</strong>
+    <a href="https://www.parliament.gov.zm/node/4831"
+       target="_blank" rel="noopener">
+       Constitution of Zambia Act, 2016.
+    </a>
+  </p>
+
+  <p>
+    <strong>2025 amendment resource:</strong>
+    <a href="https://constitution.gov.zm/about"
+       target="_blank" rel="noopener">
+       Official constitutional amendment resources.
+    </a>
+  </p>
+</section>
+
+<section class="lesson-section" id="cases">
+  <span class="tag">Case Law Is Essential</span>
+  <h2>11. Important Zambian Case Law on the Rule of Law</h2>
+
+  <p>
+    Zambian courts have repeatedly considered the
+    limits of public power, the protection of
+    individual rights and the availability of
+    judicial remedies. The following cases
+    illustrate these principles.
+  </p>
+
+  <div class="case-card">
+    <div class="case-label">Case 1 • Freedom of assembly and arbitrary discretion</div>
+    <h3>Christine Mulundika and 7 Others v The People (1995) SJ</h3>
+
+    <p>
+      <strong>Citation:</strong> Supreme Court Judgment
+      No. 25 of 1995; SCZ Appeal No. 95 of 1995;
+      judgment delivered on 10 December 1996.
+    </p>
+
+    <p>
+      <strong>Facts:</strong> The appellants challenged
+      section 5(4) of the Public Order Act, which
+      required persons wishing to convene certain
+      public meetings or processions to obtain
+      a permit from a regulating officer.
+    </p>
+
+    <p>
+      The provision gave the regulating officer
+      power to refuse a permit where the officer
+      was not satisfied that the proposed gathering
+      was unlikely to cause a breach of the peace.
+    </p>
+
+    <p>
+      <strong>Legal issue:</strong> Whether the
+      permit requirement and the broad discretion
+      given to the regulating officer were
+      consistent with the constitutional
+      freedoms of expression and assembly.
+    </p>
+
+    <p>
+      <strong>Decision:</strong> By a majority,
+      the Supreme Court held that section 5(4)
+      of the Public Order Act contravened
+      Articles 20 and 21 of the Constitution
+      then in force and was null and void.
+      The appeal was allowed.
+    </p>
+
+    <p>
+      <strong>Legal reasoning:</strong> The Court
+      was concerned that the provision gave
+      regulating officers wide and uncontrolled
+      discretion. It did not provide adequate
+      guidelines or effective safeguards
+      against arbitrary decisions.
+    </p>
+
+    <p>
+      The Court emphasised the importance of
+      fairness and explained that restrictions
+      on constitutional freedoms should not
+      be arbitrary or excessive.
+    </p>
+
+    <div class="case-principle">
+      <strong>Legal principle:</strong> Public
+      authorities must not exercise broad
+      discretionary powers in an arbitrary
+      manner, particularly where fundamental
+      rights are affected. Laws and procedures
+      must provide appropriate safeguards
+      against abuse.
+    </div>
+
+    <p>
+      <strong>Relevance to the rule of law:</strong>
+      The case demonstrates that government
+      powers must be controlled by legal
+      standards. A public official cannot
+      be allowed to determine the enjoyment
+      of constitutional freedoms through
+      uncontrolled personal discretion.
+    </p>
+
+    <p>
+      <strong>Read the actual judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/31777/attachments/mulundika-and-7-others-v-people-1996-zmsc-26-9-december-1996.pdf"
+         target="_blank" rel="noopener">
+        Open the Supreme Court judgment on ZambiaLII.
+      </a>
+    </p>
+
+    <p class="source-note">
+      Historical note: This judgment interpreted the
+      constitutional provisions in force at the time.
+      Its reasoning is studied for its continuing
+      relevance to legality, fairness and the
+      control of public discretion.
+    </p>
+  </div>
+
+  <div class="case-card">
+    <div class="case-label">Case 2 • Judicial review and executive discretion</div>
+    <h3>Attorney-General v Roy Clarke [2008] ZMSC 4</h3>
+
+    <p>
+      <strong>Facts:</strong> Roy Clarke, a British
+      national with established resident status
+      in Zambia, wrote a satirical newspaper
+      article criticising political leaders.
+      The Minister of Home Affairs subsequently
+      issued a deportation warrant against him.
+    </p>
+
+    <p>
+      Clarke challenged the deportation through
+      judicial review. The High Court had
+      nullified the deportation, and the
+      Attorney-General appealed to the Supreme Court.
+    </p>
+
+    <p>
+      <strong>Legal issues:</strong> The Supreme Court
+      considered the scope of the Minister's
+      statutory powers, the relevant constitutional
+      protections and whether the deportation
+      decision could be challenged on grounds
+      including illegality, procedural impropriety
+      and irrationality.
+    </p>
+
+    <p>
+      <strong>Decision:</strong> The Supreme Court
+      dismissed the Attorney-General's appeal.
+      Although several grounds of appeal succeeded
+      against parts of the High Court's reasoning,
+      the Court concluded that deportation on
+      the facts was disproportionate.
+    </p>
+
+    <p>
+      <strong>Legal reasoning:</strong> The Court
+      recognised that executive discretion is
+      subject to judicial control to ensure
+      that public authorities act lawfully.
+      It rejected the idea that discretionary
+      powers are completely immune from
+      judicial review.
+    </p>
+
+    <p>
+      The Court also referred to the principle
+      that discretion must be exercised according
+      to law, reason and justice rather than
+      personal opinion or arbitrary preference.
+    </p>
+
+    <div class="case-principle">
+      <strong>Legal principle:</strong> Executive
+      discretion is not automatically beyond
+      judicial scrutiny. Courts may examine
+      whether public authorities have acted
+      lawfully and whether a decision is
+      irrational or disproportionate under
+      the applicable legal principles.
+    </div>
+
+    <p>
+      <strong>Relevance to the rule of law:</strong>
+      The case illustrates that the Executive
+      must remain within legal limits. The
+      existence of statutory discretion does
+      not give a public official unrestricted
+      authority.
+    </p>
+
+    <p>
+      <strong>Read the actual judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/30405/source_file/attorney-general-v-clarke-2008-zmsc-4-23-january-200.pdf"
+         target="_blank" rel="noopener">
+        Open Attorney-General v Clarke on ZambiaLII.
+      </a>
+    </p>
+
+    <p class="source-note">
+      Important: The appeal was dismissed, but the
+      Court did not uphold every part of the High
+      Court's reasoning. Students should distinguish
+      the successful grounds of appeal from the
+      final conclusion on proportionality.
+    </p>
+  </div>
+
+  <div class="case-card">
+    <div class="case-label">Case 3 • Judicial review of public decisions</div>
+    <h3>Chitala v Attorney-General [1995] ZMSC 32</h3>
+
+    <p>
+      <strong>Facts:</strong> The Zambia Democratic
+      Congress sought judicial review of the
+      Government's decision to have a proposed
+      Constitution enacted by the existing
+      National Assembly rather than through
+      a constituent assembly and national
+      referendum recommended by the
+      Mwanakatwe Commission.
+    </p>
+
+    <p>
+      The applicant argued that the Government's
+      decision was unlawful, irrational and
+      procedurally improper.
+    </p>
+
+    <p>
+      <strong>Legal issue:</strong> Whether the
+      applicant had established a legally
+      arguable basis for the requested
+      judicial review remedies.
+    </p>
+
+    <p>
+      <strong>Decision:</strong> The Supreme Court
+      held that the application was legally
+      untenable on its face and upheld the
+      refusal to grant leave for judicial review.
+      The Court nevertheless recognised that
+      the applicant had sufficient interest
+      in the matter.
+    </p>
+
+    <p>
+      <strong>Legal reasoning:</strong> The Court
+      discussed the purpose of judicial review
+      and the need for an arguable case that
+      is fit for further investigation.
+      It considered recognised grounds such
+      as illegality, irrationality and
+      procedural impropriety.
+    </p>
+
+    <div class="case-principle">
+      <strong>Legal principle:</strong> Judicial
+      review is an important legal mechanism
+      for examining public decisions, but
+      an applicant must establish a legally
+      sustainable basis for the remedy sought.
+    </div>
+
+    <p>
+      <strong>Relevance to the rule of law:</strong>
+      The case helps explain the role of
+      courts in supervising public authorities
+      and the legal requirements governing
+      judicial review.
+    </p>
+
+    <p>
+      <strong>Read the actual judgment:</strong>
+      <a href="https://media.zambialii.org/media/judgment/31801/source_file/chitala-v-attorney-general-1995-zmsc-32-31-october-199.pdf"
+         target="_blank" rel="noopener">
+        Open Chitala v Attorney-General on ZambiaLII.
+      </a>
+    </p>
+  </div>
+
+  <h3>11.1 Comparing the three decisions</h3>
+
+  <ul>
+    <li>
+      <strong>Mulundika:</strong> Public discretion must
+      be controlled by legal safeguards and must
+      respect constitutional freedoms.
+    </li>
+    <li>
+      <strong>Attorney-General v Clarke:</strong>
+      Executive discretion is subject to judicial
+      control and must be exercised lawfully.
+    </li>
+    <li>
+      <strong>Chitala:</strong> Judicial review
+      provides a mechanism for examining public
+      decisions, but the applicant must establish
+      a legally sustainable case.
+    </li>
+  </ul>
+
+  <div class="callout">
+    <strong>Case-law study method:</strong> For each
+    case, identify the facts, legal issue, decision,
+    reasoning and legal principle. Then explain
+    how that principle answers the question
+    being discussed.
+  </div>
+</section>
+
+<section class="lesson-section" id="challenges">
+  <span class="tag">Topic 10</span>
+  <h2>12. Challenges to the Rule of Law</h2>
+
+  <h3>12.1 Corruption</h3>
+  <p>
+    Corruption weakens the rule of law when
+    legal decisions are influenced by money,
+    personal relationships or improper interests.
+    It can create unequal treatment and undermine
+    confidence in public institutions.
+  </p>
+
+  <h3>12.2 Abuse of public authority</h3>
+  <p>
+    Public officials who exercise powers
+    without lawful authority or for improper
+    purposes undermine the principle that
+    everyone is subject to the law.
+  </p>
+
+  <h3>12.3 Political interference</h3>
+  <p>
+    Improper political interference with
+    courts and other independent institutions
+    can weaken the fair administration
+    of justice.
+  </p>
+
+  <h3>12.4 Delays in the administration of justice</h3>
+  <p>
+    Excessive delays may prevent people from
+    obtaining timely remedies. Justice that
+    takes too long can become ineffective.
+  </p>
+
+  <h3>12.5 Limited access to legal representation</h3>
+  <p>
+    People who cannot afford legal services
+    may struggle to understand procedures
+    or enforce their rights.
+  </p>
+
+  <h3>12.6 Selective enforcement of the law</h3>
+  <p>
+    Selective enforcement occurs where the
+    law is applied against some people but
+    ignored in similar circumstances for
+    others without lawful justification.
+  </p>
+
+  <h3>12.7 Lack of public legal awareness</h3>
+  <p>
+    Individuals who do not understand their
+    rights and legal responsibilities may
+    find it difficult to protect themselves
+    against unlawful treatment.
+  </p>
+
+  <h3>12.8 Disregard of court orders</h3>
+  <p>
+    Failure to respect lawful court orders
+    undermines judicial authority and weakens
+    public confidence in the legal system.
+  </p>
+</section>
+
+<section class="lesson-section" id="importance">
+  <span class="tag">Topic 11</span>
+  <h2>13. Importance of the Rule of Law</h2>
+
+  <h3>13.1 Prevents arbitrary government</h3>
+  <p>
+    It ensures that public power is exercised
+    according to recognised legal rules
+    rather than personal preference.
+  </p>
+
+  <h3>13.2 Protects individual rights</h3>
+  <p>
+    It provides legal safeguards against
+    unlawful interference with individual
+    rights and freedoms.
+  </p>
+
+  <h3>13.3 Promotes equality</h3>
+  <p>
+    It requires legal standards to apply
+    fairly and consistently, without
+    arbitrary favouritism.
+  </p>
+
+  <h3>13.4 Strengthens democracy</h3>
+  <p>
+    It ensures that elected leaders and
+    public institutions remain subject
+    to the law.
+  </p>
+
+  <h3>13.5 Encourages public confidence</h3>
+  <p>
+    People are more likely to trust legal
+    institutions when they believe that
+    disputes are resolved fairly and
+    according to law.
+  </p>
+
+  <h3>13.6 Promotes social stability</h3>
+  <p>
+    A predictable and fair legal system
+    helps individuals and institutions
+    resolve disputes peacefully.
+  </p>
+
+  <h3>13.7 Supports economic development</h3>
+  <p>
+    Legal certainty and predictable
+    enforcement help individuals and
+    businesses make decisions with
+    greater confidence.
+  </p>
+</section>
+
+<section class="lesson-section" id="summary">
+  <span class="tag">Revision Summary</span>
+  <h2>14. Module Summary</h2>
+
+  <p>
+    The rule of law is a fundamental principle
+    of constitutional government. It requires
+    all persons and public institutions to
+    operate within the law.
+  </p>
+
+  <p>
+    A.V. Dicey's traditional principles are
+    the supremacy of regular law, equality
+    before the law and the predominance of
+    legal spirit in protecting individual rights.
+  </p>
+
+  <p>
+    Modern understandings also emphasise
+    legal certainty, fairness, human rights,
+    judicial independence, access to justice
+    and effective remedies.
+  </p>
+
+  <p>
+    In Zambia, constitutional provisions
+    including Articles 1, 8, 9, 11, 18, 122,
+    128, 134 and 267 support the rule of law.
+  </p>
+
+  <p>
+    The decisions in <em>Christine Mulundika
+    and 7 Others v The People</em>,
+    <em>Attorney-General v Roy Clarke</em>
+    and <em>Chitala v Attorney-General</em>
+    demonstrate the importance of legal
+    limits, judicial supervision and
+    constitutional protection.
+  </p>
+
+  <div class="callout">
+    <strong>Remember:</strong> The rule of law
+    requires government to act according
+    to law. No person or institution should
+    exercise public authority arbitrarily
+    or place itself above the law.
+  </div>
+</section>
+
+<section class="lesson-section" id="revision">
+  <span class="tag">Independent Study</span>
+  <h2>15. Revision Questions</h2>
+
+  <ol>
+    <li>Define the rule of law and explain its importance in constitutional government.</li>
+    <li>Discuss the historical development of the rule of law.</li>
+    <li>Explain the three traditional principles of the rule of law as developed by A.V. Dicey.</li>
+    <li>Discuss the limitations of Dicey's traditional approach.</li>
+    <li>Distinguish between formal and substantive approaches to the rule of law.</li>
+    <li>Explain the relationship between the rule of law and constitutionalism.</li>
+    <li>Discuss the importance of equality before the law.</li>
+    <li>Explain how judicial review helps control the exercise of public power.</li>
+    <li>Examine constitutional provisions that support the rule of law in Zambia.</li>
+    <li>Discuss the significance of <em>Christine Mulundika and 7 Others v The People</em> to the rule of law.</li>
+    <li>Explain the principle of judicial control of executive discretion in <em>Attorney-General v Roy Clarke</em> [2008] ZMSC 4.</li>
+    <li>Discuss the importance and limitations of judicial review with reference to <em>Chitala v Attorney-General</em> [1995] ZMSC 32.</li>
+  </ol>
+
+  <div class="example">
+    <strong>Examination guidance:</strong> Begin by
+    defining the rule of law. Explain the relevant
+    principles, discuss their constitutional
+    foundations in Zambia and support your
+    arguments with case law. Do not merely
+    list Dicey's principles or case names;
+    explain their legal significance.
+  </div>
+</section>
+
+<section class="lesson-section" id="quiz">
+  <span class="tag">Knowledge Check</span>
+  <h2>16. Test Your Understanding</h2>
+
+  <p>
+    Answer all six questions. Each question
+    carries one mark. Your answers will be
+    marked automatically and explanations
+    will be displayed.
+  </p>
+
+  <form id="quizForm">
+
+    <div class="quiz-question">
+      <p>1. What is the central principle of the rule of law?</p>
+      <label class="option"><input type="radio" name="q1" value="a"> Government officials may exercise unlimited authority.</label>
+      <label class="option"><input type="radio" name="q1" value="b"> Only ordinary citizens are subject to the law.</label>
+      <label class="option"><input type="radio" name="q1" value="c"> Everyone, including government institutions, is subject to the law.</label>
+      <label class="option"><input type="radio" name="q1" value="d"> Courts should not review government decisions.</label>
+      <div class="feedback" id="feedback1"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>2. Which of the following is NOT one of Dicey's three traditional principles?</p>
+      <label class="option"><input type="radio" name="q2" value="a"> Supremacy of regular law.</label>
+      <label class="option"><input type="radio" name="q2" value="b"> Equality before the law.</label>
+      <label class="option"><input type="radio" name="q2" value="c"> Predominance of legal spirit.</label>
+      <label class="option"><input type="radio" name="q2" value="d"> Unlimited executive discretion.</label>
+      <div class="feedback" id="feedback2"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>3. What does the expression ultra vires mean?</p>
+      <label class="option"><input type="radio" name="q3" value="a"> Within the powers.</label>
+      <label class="option"><input type="radio" name="q3" value="b"> Beyond the powers.</label>
+      <label class="option"><input type="radio" name="q3" value="c"> Equality before the law.</label>
+      <label class="option"><input type="radio" name="q3" value="d"> Protection of property.</label>
+      <div class="feedback" id="feedback3"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>4. What was an important principle in Christine Mulundika and 7 Others v The People?</p>
+      <label class="option"><input type="radio" name="q4" value="a"> Public officials may exercise completely uncontrolled discretion.</label>
+      <label class="option"><input type="radio" name="q4" value="b"> Fundamental rights may be ignored whenever government considers it convenient.</label>
+      <label class="option"><input type="radio" name="q4" value="c"> Broad discretionary powers affecting rights must have safeguards against arbitrariness.</label>
+      <label class="option"><input type="radio" name="q4" value="d"> Courts have no authority to examine legislation.</label>
+      <div class="feedback" id="feedback4"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>5. Which constitutional provision provides for the functional independence of the Judiciary in Zambia?</p>
+      <label class="option"><input type="radio" name="q5" value="a"> Article 1.</label>
+      <label class="option"><input type="radio" name="q5" value="b"> Article 8.</label>
+      <label class="option"><input type="radio" name="q5" value="c"> Article 18.</label>
+      <label class="option"><input type="radio" name="q5" value="d"> Article 122.</label>
+      <div class="feedback" id="feedback5"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>6. What is the main purpose of judicial review?</p>
+      <label class="option"><input type="radio" name="q6" value="a"> To allow public officials to ignore legislation.</label>
+      <label class="option"><input type="radio" name="q6" value="b"> To examine the lawfulness of decisions and actions of public authorities.</label>
+      <label class="option"><input type="radio" name="q6" value="c"> To replace Parliament in making every law.</label>
+      <label class="option"><input type="radio" name="q6" value="d"> To prevent individuals from challenging government decisions.</label>
+      <div class="feedback" id="feedback6"></div>
+    </div>
+
+    <button type="submit" class="action-button">Submit Answers</button>
+  </form>
+
+  <div class="result" id="quizResult">
+    <h3 id="resultHeading"></h3>
+    <p id="resultText"></p>
+    <button type="button" class="action-button" onclick="resetQuiz()">Try Again</button>
+  </div>
+</section>
+
+<div class="completion-area">
+  <h2>Module Completion</h2>
+  <p>
+    After studying the lesson and attempting
+    the knowledge check, mark this module
+    as completed. Your progress will be
+    saved in this browser.
+  </p>
+
+  <button
+    type="button"
+    class="action-button complete-button"
+    id="completeButton"
+    onclick="completeModule()">
+    Mark Module as Completed ✓
+  </button>
+
+  <p id="completionMessage" style="margin-top:12px;font-weight:bold;"></p>
+</div>
+
+<div class="navigation">
+  <a href="constitutional-law-module-3.html">← Previous: Module 3</a>
+  <a href="constitutional-law-module-5.html">Next: Module 5 →</a>
+</div>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <p>© 2026 <span>LAWBRIDGE ZAMBIA</span>. Learn the Law. Understand Justice.</p>
+</footer>
+
+<script>
+const correctAnswers = {
+  q1: {
+    answer:"c",
+    explanation:"The rule of law requires everyone, including public officials and government institutions, to act according to the law."
+  },
+  q2: {
+    answer:"d",
+    explanation:"Dicey's three principles are supremacy of regular law, equality before the law and predominance of legal spirit. Unlimited executive discretion is inconsistent with the rule of law."
+  },
+  q3: {
+    answer:"b",
+    explanation:"Ultra vires means beyond the powers. It describes an act performed outside the legal authority of the decision-maker."
+  },
+  q4: {
+    answer:"c",
+    explanation:"The Supreme Court found that the challenged provision gave regulating officers uncontrolled discretion and lacked adequate safeguards against arbitrariness."
+  },
+  q5: {
+    answer:"d",
+    explanation:"Article 122 provides for the functional independence of the Judiciary."
+  },
+  q6: {
+    answer:"b",
+    explanation:"Judicial review enables courts to examine the lawfulness of decisions and actions of public authorities."
+  }
+};
+
+document.getElementById("quizForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  let score = 0;
+  let unanswered = [];
+
+  for (let i = 1; i <= 6; i++) {
+    const questionName = "q" + i;
+    const selected = document.querySelector(
+      'input[name="' + questionName + '"]:checked'
+    );
+    const feedback = document.getElementById("feedback" + i);
+
+    if (!selected) {
+      unanswered.push(i);
+      feedback.textContent = "Please answer this question.";
+      feedback.className = "feedback incorrect";
+      continue;
+    }
+
+    if (selected.value === correctAnswers[questionName].answer) {
+      score++;
+      feedback.textContent =
+        "Correct. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback correct";
+    } else {
+      feedback.textContent =
+        "Incorrect. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback incorrect";
+    }
+  }
+
+  const result = document.getElementById("quizResult");
+  result.style.display = "block";
+
+  if (unanswered.length > 0) {
+    document.getElementById("resultHeading").textContent =
+      "Some questions are unanswered.";
+
+    document.getElementById("resultText").textContent =
+      "Please answer all six questions before submitting again.";
+  } else {
+    const percentage = Math.round((score / 6) * 100);
+
+    document.getElementById("resultHeading").textContent =
+      "Your Score: " + score + " / 6 (" + percentage + "%)";
+
+    let message;
+
+    if (percentage >= 80) {
+      message = "Excellent work. You have demonstrated a strong understanding of the rule of law.";
+    } else if (percentage >= 50) {
+      message = "Good effort. Review the explanations and strengthen the areas you missed.";
+    } else {
+      message = "Keep studying. Revisit the lecture notes and attempt the questions again.";
+    }
+
+    document.getElementById("resultText").textContent = message;
+  }
+
+  result.scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+});
+
+function resetQuiz() {
+  document.getElementById("quizForm").reset();
+
+  for (let i = 1; i <= 6; i++) {
+    const feedback = document.getElementById("feedback" + i);
+    feedback.textContent = "";
+    feedback.className = "feedback";
+  }
+
+  document.getElementById("quizResult").style.display = "none";
+}
+
+function completeModule() {
+  let completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (!completed.includes(4)) {
+    completed.push(4);
+  }
+
+  localStorage.setItem(
+    "lawbridge_constitutional_done",
+    JSON.stringify(completed)
+  );
+
+  document.getElementById("completeButton").textContent =
+    "Module Completed ✓";
+
+  document.getElementById("completeButton").disabled = true;
+
+  document.getElementById("completionMessage").textContent =
+    "Your progress has been saved. Return to the course homepage to view your progress.";
+}
+
+(function checkCompletion() {
+  const completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (completed.includes(4)) {
+    document.getElementById("completeButton").textContent =
+      "Module Completed ✓";
+
+    document.getElementById("completeButton").disabled = true;
+
+    document.getElementById("completionMessage").textContent =
+      "You have already completed this module.";
+  }
+})();
+</script>
+
+</body>
+</html>

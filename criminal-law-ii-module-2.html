@@ -1,0 +1,1809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<meta name="description" content="JURAVIA Criminal Law II Module 2: Comprehensive study of offences against the person under Zambian criminal law.">
+<title>Criminal Law II – Module 2 | JURAVIA</title>
+
+<style>
+:root{
+  --navy:#101b35;
+  --navy2:#172747;
+  --blue:#24527a;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#657187;
+  --line:#dce2eb;
+  --green:#16845b;
+  --red:#bd4545;
+  --purple:#7653a6;
+  --teal:#168b91;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.72;
+}
+a{color:#175c91}
+button{font:inherit}
+.topbar{
+  background:var(--navy);
+  color:white;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.brand{font-size:22px;font-weight:900;letter-spacing:2px}
+.brand span{color:var(--gold)}
+.topbar small{color:#d6deeb}
+.topbar a{color:white;text-decoration:none;font-size:13px}
+.hero{
+  background:linear-gradient(125deg,#101b35,#1d4264);
+  color:white;
+  padding:45px 7% 42px;
+  border-bottom:5px solid var(--gold);
+}
+.hero .eyebrow{
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:bold;
+}
+.hero h1{font-size:clamp(27px,4vw,43px);margin:10px 0}
+.hero p{max-width:850px;color:#e0e8f2;margin:8px 0}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hero-meta span{
+  background:#ffffff16;border:1px solid #ffffff35;
+  padding:7px 12px;border-radius:20px;font-size:12px;
+}
+.layout{
+  max-width:1450px;margin:28px auto;padding:0 20px;
+  display:grid;grid-template-columns:285px minmax(0,1fr);gap:25px;
+}
+.sidebar{
+  background:white;border:1px solid var(--line);border-radius:13px;
+  padding:20px;height:fit-content;position:sticky;top:15px;
+  max-height:calc(100vh - 30px);overflow:auto;
+}
+.sidebar h3{margin:0 0 14px;color:var(--navy);font-size:16px}
+.progress-label{font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+.progress-track{height:9px;background:#e8edf3;border-radius:20px;overflow:hidden;margin:8px 0 18px}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#1b8c68,#55b98c);transition:width .3s}
+.topic-nav{display:flex;flex-direction:column;gap:5px}
+.topic-nav button{
+  border:0;background:transparent;text-align:left;padding:10px 11px;
+  border-radius:8px;color:#46536a;cursor:pointer;font-size:13px;
+}
+.topic-nav button:hover{background:#f0f4f8}
+.topic-nav button.active{background:#eaf0f8;color:var(--navy);font-weight:bold;border-left:4px solid var(--gold)}
+.topic-nav button.done{color:var(--green)}
+.content{min-width:0}
+.module-card{
+  background:white;border:1px solid var(--line);border-radius:13px;
+  padding:clamp(20px,3vw,36px);margin-bottom:22px;
+  box-shadow:0 3px 15px #14233a08;
+}
+.module-card h2{color:var(--navy);font-size:25px;margin:0 0 15px;line-height:1.3}
+.module-card h3{color:#1c456b;margin:25px 0 9px;font-size:19px}
+.module-card h4{margin:17px 0 7px;color:#293b55}
+.module-card p{margin:10px 0}
+.module-card ul,.module-card ol{padding-left:24px}
+.module-card li{margin:7px 0}
+.topic-kicker{
+  color:#9a7427;font-size:11px;font-weight:bold;
+  text-transform:uppercase;letter-spacing:1.7px;margin-bottom:8px;
+}
+.topic-actions{
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  margin-top:28px;padding-top:18px;border-top:1px solid var(--line);
+}
+.action-btn{
+  border:0;border-radius:8px;padding:11px 17px;cursor:pointer;
+  background:var(--navy);color:white;font-weight:bold;
+}
+.action-btn.secondary{background:#e9eef5;color:var(--navy)}
+.action-btn.gold{background:var(--gold);color:#172238}
+.action-btn:disabled{opacity:.4;cursor:not-allowed}
+.callout{
+  padding:15px 17px;border-radius:9px;margin:17px 0;
+  border-left:4px solid var(--blue);background:#edf4fb;
+}
+.callout.warning{background:#fff5e7;border-color:#d49a35}
+.callout.success{background:#eaf7f0;border-color:#258b61}
+.callout.purple{background:#f3effa;border-color:var(--purple)}
+.callout strong{color:var(--navy)}
+.definition{
+  background:#f4f7fb;border:1px solid #dce5f0;border-radius:9px;
+  padding:14px 16px;margin:14px 0;
+}
+.definition strong{color:#183f65}
+.case-box{
+  border:1px solid #d6dfeb;border-radius:12px;overflow:hidden;
+  margin:23px 0;background:white;
+}
+.case-heading{
+  padding:15px 18px;background:linear-gradient(110deg,#172747,#28547b);
+  color:white;
+}
+.case-heading h3{margin:0;color:white;font-size:18px}
+.case-heading p{margin:4px 0 0;color:#dce7f3;font-size:12px}
+.case-grid{display:grid;grid-template-columns:1fr 1fr}
+.case-section{padding:14px 16px;border-bottom:1px solid #e7ebf1;border-right:1px solid #e7ebf1}
+.case-section h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.case-section p{margin:0;font-size:13px}
+.case-section.facts{background:#eef5ff;border-left:4px solid #4384c5}
+.case-section.facts h4{color:#245c91}
+.case-section.issue{background:#fff6e8;border-left:4px solid #d69b38}
+.case-section.issue h4{color:#956319}
+.case-section.holding{background:#eaf8f0;border-left:4px solid #269565}
+.case-section.holding h4{color:#167448}
+.case-section.reasoning{background:#f3effb;border-left:4px solid #8965bb}
+.case-section.reasoning h4{color:#68439b}
+.case-section.principle{background:#eaf7f7;border-left:4px solid #26969b}
+.case-section.principle h4{color:#16777b}
+.case-section.application{background:#fff0f1;border-left:4px solid #c75b69}
+.case-section.application h4{color:#a33c4b}
+.case-note{padding:11px 16px;background:#f8fafc;font-size:12px;color:#59667a}
+.example{
+  border:1px dashed #b9c7d8;background:#fafcff;
+  border-radius:9px;padding:15px;margin:15px 0;
+}
+.example strong{color:#1d4d78}
+.mini-heading{
+  font-size:13px;font-weight:bold;color:#1d456b;
+  text-transform:uppercase;letter-spacing:.8px;margin-top:22px;
+}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:15px 0}
+.info-card{background:#f5f7fa;border:1px solid var(--line);padding:14px;border-radius:9px}
+.info-card h4{margin:0 0 6px;color:#244b70}
+.info-card p{font-size:13px;margin:0}
+.table-wrap{overflow-x:auto;margin:15px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:500px}
+th,td{padding:11px;border:1px solid #dce3ec;text-align:left;vertical-align:top}
+th{background:#eaf0f7;color:#183b5e}
+.exam-tip{background:#fff8e9;border:1px solid #efdbac;border-radius:9px;padding:15px;margin:18px 0}
+.exam-tip strong{color:#8b641e}
+.question{padding:16px;border:1px solid var(--line);border-radius:10px;margin:14px 0;background:#fbfcfe}
+.question p{font-weight:bold;margin:0 0 10px}
+.option{display:block;margin:8px 0;font-size:14px;cursor:pointer}
+.option input{margin-right:8px}
+.feedback{font-size:13px;margin-top:8px;font-weight:bold}
+.correct{color:#168052}
+.incorrect{color:#bd4545}
+.quiz-result{padding:18px;background:#edf3fa;border-radius:10px;margin-top:15px;display:none}
+footer{
+  text-align:center;background:var(--navy);color:#d9e2ed;
+  padding:25px 15px;margin-top:35px;font-size:12px;
+}
+footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{position:relative;top:auto;max-height:none}
+  .topic-nav{display:grid;grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .layout{padding:0 12px;margin:15px auto}
+  .hero{padding:32px 20px}
+  .case-grid,.two-col{grid-template-columns:1fr}
+  .case-section{border-right:0}
+  .topic-nav{grid-template-columns:1fr}
+  .module-card{padding:19px}
+}
+</style>
+</head>
+
+<body>
+<header class="topbar">
+  <div class="brand">JURA<span>VIA</span></div>
+  <small>Learn the Law. Understand Justice.</small>
+  <a href="index.html">← Back to JURAVIA Home</a>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Criminal Law II · Module 2</div>
+  <h1>Offences Against the Person</h1>
+  <p>
+    Explore how Zambian criminal law protects human life, bodily integrity,
+    personal security and individual liberty. Learn the statutory rules,
+    understand judicial reasoning and practise applying the law to realistic facts.
+  </p>
+  <div class="hero-meta">
+    <span>12 Learning Topics</span>
+    <span>Zambian Criminal Law</span>
+    <span>Case Studies and Applications</span>
+    <span>Module Assessment</span>
+  </div>
+</section>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3>Module Navigation</h3>
+    <div class="progress-label">
+      <span>Learning progress</span>
+      <strong id="progressText">0 / 12</strong>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="topic-nav" id="topicNav"></div>
+    <div class="callout" style="font-size:12px;margin-top:18px">
+      <strong>Study advice</strong><br>
+      Read each topic carefully, work through the case studies and complete
+      the practical questions before moving to the assessment.
+    </div>
+  </aside>
+
+  <main class="content">
+    <section class="module-card" id="introCard">
+      <div class="topic-kicker">Before you begin</div>
+      <h2>Welcome to Module 2</h2>
+      <p>
+        Offences against the person are criminal offences that interfere with
+        another human being's life, physical safety, bodily integrity or liberty.
+        They range from common assault to serious offences involving grievous
+        harm and unlawful killing.
+      </p>
+      <p>
+        The central question in this module is not simply whether someone was
+        injured. You must investigate what the accused person did, whether the
+        conduct was unlawful, what mental element the offence requires, whether
+        the conduct caused the prohibited result and whether a defence applies.
+      </p>
+      <div class="callout success">
+        <strong>Learning outcome:</strong> By the end of this module, you should
+        be able to identify relevant offences under the Penal Code, explain
+        their elements, analyse Zambian case law and apply legal principles to
+        problem questions.
+      </div>
+      <h3>How to study this module</h3>
+      <ol>
+        <li>Understand the legal meaning of each offence.</li>
+        <li>Identify the actus reus and mens rea.</li>
+        <li>Read the statutory provisions and case studies.</li>
+        <li>Apply the principles to the practical examples.</li>
+        <li>Complete the module assessment after studying all topics.</li>
+      </ol>
+      <div class="callout warning">
+        <strong>Important legal research note:</strong> The statutory references
+        in this module are based principally on the Zambian Penal Code,
+        Chapter 87, in the version available as at 26 December 2023.
+        Legislation may have been amended after that date. Always verify the
+        current consolidated law and any later amendments before relying on a
+        provision in legal practice or assessed academic work.
+      </div>
+      <button class="action-btn gold" onclick="showTopic(0)">Begin Module →</button>
+    </section>
+
+    <section class="module-card" id="topicCard" style="display:none">
+      <div id="topicContent"></div>
+      <div class="topic-actions">
+        <button class="action-btn secondary" id="previousBtn" onclick="previousTopic()">← Previous</button>
+        <button class="action-btn gold" id="completeBtn" onclick="completeTopic()">Mark Topic Complete ✓</button>
+        <button class="action-btn" id="nextBtn" onclick="nextTopic()">Next Topic →</button>
+      </div>
+    </section>
+
+    <section class="module-card" id="assessmentCard">
+      <div class="topic-kicker">Module assessment</div>
+      <h2>Test Your Understanding</h2>
+      <p>
+        Answer the following questions after studying the module. Each question
+        carries one mark. The assessment tests your understanding of the
+        statutory framework and the principles explained in the lessons.
+      </p>
+      <div class="callout">
+        <strong>Assessment instructions:</strong> Select one answer for each
+        question and submit when you are finished. A score of 50% or above is
+        the recommended pass mark for this learning exercise.
+      </div>
+      <div id="quizContainer"></div>
+      <button class="action-btn gold" onclick="submitQuiz()">Submit Assessment</button>
+      <button class="action-btn secondary" onclick="resetQuiz()">Try Again</button>
+      <div class="quiz-result" id="quizResult"></div>
+    </section>
+
+    <section class="module-card">
+      <div class="topic-kicker">Further reading</div>
+      <h2>Legislation and Case Law</h2>
+      <h3>Primary legislation</h3>
+      <ul>
+        <li>
+          <a href="https://media.zambialii.org/media/legislation/43941/source_file/6c749a0d0681a145/1930-42.pdf" target="_blank" rel="noopener">
+            Penal Code, Chapter 87 of the Laws of Zambia
+          </a>
+          — particularly sections 7–23, 199–215, 224, 229, 247–250,
+          251–260 and 389–392.
+        </li>
+        <li>
+          <a href="https://www.parliament.gov.zm/" target="_blank" rel="noopener">
+            National Assembly of Zambia
+          </a>
+          — consult Acts of Parliament and amendment legislation.
+        </li>
+      </ul>
+      <h3>Judicial authority</h3>
+      <ul>
+        <li>
+          <a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">
+            Yanyongo v The People (1974) ZR 149 (SC)
+          </a>
+          — the mental element required for attempted murder.
+        </li>
+      </ul>
+      <div class="callout warning">
+        <strong>Academic integrity:</strong> A case name should never be used
+        as decoration. Before citing a judgment in an assignment, read the
+        judgment itself and confirm its facts, holding, reasoning and citation.
+        This module distinguishes reported judicial decisions from hypothetical
+        classroom examples.
+      </div>
+    </section>
+
+    <section class="module-card">
+      <div class="topic-kicker">Continue learning</div>
+      <h2>Where to go next</h2>
+      <p>
+        After completing this module, proceed to the next Criminal Law II module.
+        Your topic completion record is saved in this browser.
+      </p>
+      <div class="topic-actions">
+        <a class="action-btn secondary" style="text-decoration:none" href="criminal-law-ii-module1.html">← Previous Module</a>
+        <a class="action-btn" style="text-decoration:none" href="criminal-law-ii-module-3.html">Next Module →</a>
+        <a class="action-btn secondary" style="text-decoration:none" href="criminal-law-ii-home.html">Course Home</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <strong>JURAVIA</strong><br>
+  Learn the Law. Understand Justice.<br>
+  <span>Criminal Law II · Module 2: Offences Against the Person</span>
+</footer>
+
+<script>
+const STORAGE_KEY = "juravia_crim2_person_done";
+const LEGACY_KEY = "lawbridge_crim2_person_done";
+
+const topics = [
+{
+title:"Introduction to Offences Against the Person",
+content:`
+<div class="topic-kicker">Topic 1 of 12</div>
+<h2>Introduction to Offences Against the Person</h2>
+
+<h3>1.1 Meaning and scope</h3>
+<p>
+Offences against the person are offences directed at the human being.
+They protect interests that are fundamental to human existence: life,
+physical integrity, personal security and freedom from unlawful restraint.
+The law recognises that a person should not be subjected to unlawful violence,
+serious injury, killing or deprivation of liberty.
+</p>
+<p>
+In Zambia, the principal statutory framework is found in Division IV of
+Part II of the Penal Code, Chapter 87. This Division includes murder and
+manslaughter, offences endangering life or health, assaults and offences
+against liberty. Other legislation may also protect persons in particular
+circumstances.
+</p>
+
+<h3>1.2 Why does criminal law protect the person?</h3>
+<div class="two-col">
+ <div class="info-card"><h4>Protection of life</h4><p>The law criminalises unlawful killing and certain conduct that threatens human life.</p></div>
+ <div class="info-card"><h4>Protection of the body</h4><p>The law prohibits unlawful physical interference and harmful conduct.</p></div>
+ <div class="info-card"><h4>Personal security</h4><p>Individuals should be protected against violence, threats and serious endangerment.</p></div>
+ <div class="info-card"><h4>Personal liberty</h4><p>A person should not be kidnapped or wrongfully confined without lawful authority.</p></div>
+</div>
+
+<h3>1.3 The elements of a criminal offence</h3>
+<p>
+A useful starting point is the distinction between <strong>actus reus</strong>
+and <strong>mens rea</strong>. These expressions describe two different
+dimensions of criminal responsibility.
+</p>
+<div class="definition">
+<strong>Actus reus:</strong> The external or physical element of an offence.
+It may consist of a positive act, an unlawful omission where a legal duty
+exists, a prohibited consequence or relevant circumstances.
+</div>
+<div class="definition">
+<strong>Mens rea:</strong> The mental element required by the particular offence.
+Depending on the offence, this may involve intention, knowledge, recklessness
+or negligence.
+</div>
+<p>
+For example, where a person intentionally strikes another and causes injury,
+the prosecution must identify the offence charged and prove its particular
+elements. The fact that an injury occurred does not automatically establish
+every possible offence against the person.
+</p>
+
+<h3>1.4 Criminal responsibility is offence-specific</h3>
+<p>
+Different offences require different levels of fault. Murder requires proof
+of the elements in section 200 read with section 204 of the Penal Code.
+Manslaughter is defined by section 199. Common assault is addressed by
+section 247, while assault occasioning actual bodily harm is addressed by
+section 248.
+</p>
+<p>
+This means that a court should not treat all unlawful violence as one
+undifferentiated offence. The prosecution must prove the offence charged,
+including the required mental element and consequence.
+</p>
+
+<h3>1.5 The prosecution's burden</h3>
+<p>
+In a criminal trial, the prosecution must prove the accused person's guilt
+beyond reasonable doubt. The accused does not have to prove innocence.
+Where a defence is raised, the court must consider it according to the
+applicable legal rules and burdens.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> Chola pushes Bwalya during an argument.
+Bwalya falls and suffers a serious injury. The court must investigate the
+nature of the force, the injury, the circumstances, Chola's state of mind
+and whether any lawful justification applies. It should not simply assume
+that the most serious offence is established because the injury is serious.
+</div>
+
+<h3>1.6 Think like a lawyer</h3>
+<p>When given a problem question, ask:</p>
+<ol>
+<li>What exactly did the accused do or fail to do?</li>
+<li>Which statutory offence might apply?</li>
+<li>What physical elements must be proved?</li>
+<li>What mental element does the offence require?</li>
+<li>Did the conduct cause the relevant injury or consequence?</li>
+<li>Is there a defence or lawful justification?</li>
+</ol>
+
+<div class="callout success">
+<strong>Remember this:</strong> An injury is a fact. Criminal liability is a
+legal conclusion reached only after the elements of a particular offence
+have been proved.
+</div>
+`
+},
+{
+title:"The Right to Life and Homicide",
+content:`
+<div class="topic-kicker">Topic 2 of 12</div>
+<h2>The Right to Life and Homicide</h2>
+
+<h3>2.1 The importance of human life</h3>
+<p>
+The right to life is one of the most important interests protected by law.
+Article 12 of the Constitution of Zambia addresses protection of the right
+to life. Criminal law complements this constitutional protection by
+criminalising unlawful killing and conduct that endangers life.
+</p>
+<p>
+The word <strong>homicide</strong> generally refers to the killing of one
+human being by another. Homicide is a broad description; it does not by
+itself tell us whether the killing is murder, manslaughter, justified
+or otherwise lawful.
+</p>
+
+<h3>2.2 Murder and manslaughter under Zambian law</h3>
+<p>
+The Penal Code distinguishes between murder and manslaughter. Section 200
+defines murder as causing the death of another person by an unlawful act
+or omission with malice aforethought. Section 199 defines manslaughter
+as causing the death of another person by an unlawful act or omission.
+The precise circumstances and mental element determine which offence
+is established.
+</p>
+<div class="table-wrap">
+<table>
+<tr><th>Issue</th><th>Murder</th><th>Manslaughter</th></tr>
+<tr><td>Statutory provision</td><td>Section 200</td><td>Section 199</td></tr>
+<tr><td>Death</td><td>Must be caused</td><td>Must be caused</td></tr>
+<tr><td>Unlawfulness</td><td>Unlawful act or omission</td><td>Unlawful act or omission</td></tr>
+<tr><td>Mental element</td><td>Malice aforethought under section 204</td><td>Does not require proof of malice aforethought</td></tr>
+</table>
+</div>
+
+<h3>2.3 The physical element of homicide</h3>
+<p>
+The prosecution must establish that the victim was a person recognised by
+law, that death occurred, that the accused committed the relevant act or
+omission and that the conduct caused the death. A mere connection between
+the accused and the deceased is not enough.
+</p>
+<p>
+An omission can be relevant where the law recognises a duty to act.
+Sections 210–214 of the Penal Code address particular duties relating to
+the preservation of life and health. Section 199 also expressly refers to
+an unlawful omission amounting to culpable negligence in discharging a
+duty tending to preserve life or health.
+</p>
+
+<h3>2.4 The mental element</h3>
+<p>
+Murder requires malice aforethought. Section 204 identifies circumstances
+in which malice aforethought is deemed to be established. These include
+an intention to cause death or grievous harm, and knowledge that the act
+or omission will probably cause death or grievous harm, accompanied by
+the state of mind described in that provision.
+</p>
+<p>
+The statutory definition is important because it prevents the student
+from reducing murder to a simple question of whether the accused wanted
+the victim to die. The precise statutory language must be considered.
+</p>
+
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Case Study: Yanyongo v The People</h3>
+  <p>(1974) ZR 149 (SC) · Supreme Court of Zambia</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>The appellant was involved in a struggle with police officers. Shots were fired and one officer was seriously injured. The trial court convicted him of attempting to cause death, relying on an intention to cause grievous harm.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>Was an intention to cause grievous harm sufficient to establish the mental element for attempted murder?</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>The Supreme Court held that an actual intention to kill was necessary for the attempted murder charge. An intention to cause grievous harm alone was insufficient for that offence.</p></div>
+  <div class="case-section reasoning"><h4>Court's legal reasoning</h4><p>The Court distinguished the statutory definition of malice aforethought for completed murder from the specific intention required for an attempt to cause death. The court could not simply transfer the completed-murder definition to attempted murder.</p></div>
+  <div class="case-section principle"><h4>Legal principle</h4><p>The mental element must be analysed according to the offence charged. An intention to cause grievous harm is not automatically proof of an intention to kill for attempted murder.</p></div>
+  <div class="case-section application"><h4>Practical example</h4><p>If a person deliberately injures another with the intention of causing serious injury, that may support a serious harm charge. It does not, without proof of the necessary intention to kill, automatically establish attempted murder.</p></div>
+ </div>
+ <div class="case-note">Read the judgment: <a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Full judgment on ZambiaLII</a>.</div>
+</div>
+
+<h3>2.5 When is a killing unlawful?</h3>
+<p>
+A killing is not automatically murder simply because one person caused
+another's death. The court must consider whether the killing was unlawful
+and whether the elements of the particular homicide offence are present.
+Questions of lawful defence, accident and other recognised legal rules
+may arise depending on the evidence.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A person negligently leaves a dangerous
+machine operating in circumstances where that person has a legal duty to
+protect others. Someone dies as a result. The investigation must consider
+the duty, the degree of negligence, causation and the applicable statutory
+offence. The result alone does not answer every legal question.
+</div>
+
+<div class="exam-tip">
+<strong>Exam technique:</strong> Start with section 199 or section 200.
+Then analyse death, unlawful conduct, causation and the required mental
+element. Do not begin by assuming that every unlawful killing is murder.
+</div>
+`
+},
+{
+title:"Murder and the Mental Element",
+content:`
+<div class="topic-kicker">Topic 3 of 12</div>
+<h2>Murder and the Mental Element</h2>
+
+<h3>3.1 Definition of murder</h3>
+<p>
+Section 200 of the Penal Code provides that a person who, with malice
+aforethought, causes the death of another person by an unlawful act or
+omission is guilty of murder.
+</p>
+<p>
+The definition contains several requirements. The prosecution must prove
+that a person died, that the accused caused the death, that the act or
+omission was unlawful and that malice aforethought existed.
+</p>
+
+<h3>3.2 Understanding malice aforethought</h3>
+<p>
+Malice aforethought is a statutory legal expression. It does not simply
+mean hatred, anger or personal hostility. Section 204 sets out the
+circumstances in which it is established.
+</p>
+<ul>
+<li><strong>Intention to kill:</strong> An intention to cause the death of a person.</li>
+<li><strong>Intention to cause grievous harm:</strong> An intention to cause grievous harm to a person, whether or not that person is the person who eventually dies.</li>
+<li><strong>Knowledge of probable consequences:</strong> Knowledge that the act or omission will probably cause death or grievous harm, together with the state of mind described by the provision.</li>
+<li><strong>Other statutory circumstances:</strong> Section 204 also includes the circumstances in paragraphs (c) and (d), which must be read in their exact statutory wording.</li>
+</ul>
+
+<h3>3.3 Intention and inference</h3>
+<p>
+A person's intention is a matter of fact that a court may infer from the
+evidence. The court may consider the nature of the act, the surrounding
+circumstances, the conduct before and after the incident and any reliable
+statements made by the accused.
+</p>
+<p>
+However, an inference must be supported by evidence. A court should not
+automatically assume intention merely because the outcome was serious.
+The question is what the evidence proves about the accused's state of mind
+at the relevant time.
+</p>
+
+<h3>3.4 Distinguishing intention from motive</h3>
+<div class="two-col">
+ <div class="info-card"><h4>Intention</h4><p>The mental decision or purpose relevant to the prohibited conduct or consequence.</p></div>
+ <div class="info-card"><h4>Motive</h4><p>The reason why a person acted, such as revenge, jealousy or financial gain.</p></div>
+</div>
+<p>
+Motive may help a court understand the surrounding circumstances, but
+motive and intention are not identical. A person may have a motive without
+having the intention required for a particular offence. Equally, the
+absence of an obvious motive does not automatically defeat proof of
+intention.
+</p>
+
+<h3>3.5 The role of section 204</h3>
+<p>
+Section 204 must be read carefully. It gives the statutory meaning of
+malice aforethought for murder. A student should not assume that every
+reference to intention to cause grievous harm has the same effect in every
+offence. The required mental element depends on the wording of the
+particular offence.
+</p>
+
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Case Study: Yanyongo v The People</h3>
+  <p>(1974) ZR 149 (SC)</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>The appellant fired shots during a struggle with police officers. The trial court found an intention to cause grievous harm but did not make a finding that he intended to kill.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>Could the finding of an intention to cause grievous harm, by itself, sustain a conviction for attempted murder?</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>No. The Supreme Court quashed the attempted murder conviction because the necessary intention to kill had not been established.</p></div>
+  <div class="case-section reasoning"><h4>Court's legal reasoning</h4><p>The Court explained that the definition of malice aforethought in section 204 relates to completed murder. Attempting to cause death requires proof of an actual intention to kill.</p></div>
+  <div class="case-section principle"><h4>Legal principle</h4><p>Do not confuse the mental element for completed murder with the mental element for attempted murder. Each offence must be analysed independently.</p></div>
+  <div class="case-section application"><h4>Practical example</h4><p>If a person deliberately causes a serious wound but the evidence does not establish an intention to kill, the prosecution must consider whether another offence better reflects the conduct proved.</p></div>
+ </div>
+ <div class="case-note">Authority: <a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Read the Supreme Court judgment</a>.</div>
+</div>
+
+<h3>3.6 Murder and sentencing</h3>
+<p>
+Section 201 deals with punishment for murder. The version of the Penal
+Code amended by Act No. 23 of 2022 provides for life imprisonment, with
+the statutory treatment of extenuating circumstances set out in that
+section. Students must consult the current text and relevant amendments
+when discussing sentencing.
+</p>
+
+<div class="callout warning">
+<strong>Common mistake:</strong> Do not write that murder simply means
+"killing someone intentionally". That description is incomplete.
+Use section 200 and explain malice aforethought under section 204.
+</div>
+
+<div class="exam-tip">
+<strong>How to answer a murder problem:</strong> Identify the death, establish
+causation, examine the unlawfulness of the conduct and then analyse each
+relevant part of section 204. Address any defence raised by the facts.
+</div>
+`
+},
+{
+title:"Manslaughter and Unlawful Killing",
+content:`
+<div class="topic-kicker">Topic 4 of 12</div>
+<h2>Manslaughter and Unlawful Killing</h2>
+
+<h3>4.1 Meaning of manslaughter</h3>
+<p>
+Section 199 of the Penal Code defines manslaughter. A person commits
+manslaughter where, by an unlawful act or omission, that person causes
+the death of another person. The section also explains that an unlawful
+omission may amount to culpable negligence in discharging a duty tending
+to preserve life or health.
+</p>
+<p>
+Manslaughter is a serious homicide offence. It should not be described
+as a minor or harmless form of killing. The distinction from murder
+primarily concerns the elements that must be proved, particularly the
+absence of established malice aforethought.
+</p>
+
+<h3>4.2 Unlawful act or omission</h3>
+<p>
+An unlawful act may involve conduct prohibited by criminal law. An
+omission may become criminal where the accused had a legal duty to act
+and culpably failed to discharge that duty.
+</p>
+<p>
+The law does not generally make every failure to help another person
+a criminal offence. A legal duty must be identified. Sections 210–214
+of the Penal Code address specific duties relating to the preservation
+of life and health.
+</p>
+
+<h3>4.3 Culpable negligence</h3>
+<p>
+Negligence concerns a failure to exercise the care required by law.
+In a criminal case, the court must examine the applicable statutory
+offence and the seriousness of the failure. Ordinary carelessness
+should not automatically be equated with criminal negligence.
+</p>
+
+<h3>4.4 Provocation and manslaughter</h3>
+<p>
+Sections 205 and 206 of the Penal Code address killing on provocation
+and the meaning of provocation. Section 205 provides for circumstances
+in which an unlawful killing that would otherwise amount to murder
+is treated as manslaughter because the accused acted in the heat of
+passion caused by sudden provocation, before there was time for passion
+to cool, and the act bears a reasonable relationship to the provocation.
+</p>
+<p>
+The statutory requirements matter. Anger alone is not enough. The court
+must examine the nature of the provocation, the timing, the accused's
+state of mind and the relationship between the provocation and the
+fatal act.
+</p>
+
+<h3>4.5 Murder compared with manslaughter</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Question</th><th>Murder</th><th>Manslaughter</th></tr>
+<tr><td>Did death occur?</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Was the killing unlawful?</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Was death caused by the accused's act or omission?</td><td>Must be proved</td><td>Must be proved</td></tr>
+<tr><td>Malice aforethought</td><td>Required</td><td>Not required as an element</td></tr>
+<tr><td>Relevant provisions</td><td>Sections 200 and 204</td><td>Sections 199, 205 and 206 where relevant</td></tr>
+</table>
+</div>
+
+<h3>4.6 Sentencing</h3>
+<p>
+Section 202 provides for the punishment of manslaughter. The current
+statutory text should be checked before quoting the penalty in an
+assignment or examination answer.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A person responsible for supervising
+a dangerous activity ignores an obvious and serious risk despite having
+a legal duty to take precautions. Another person dies because of that
+failure. The court must examine the duty, the nature of the negligence,
+the causal connection and whether the requirements of section 199
+are established.
+</div>
+
+<div class="callout success">
+<strong>Remember this:</strong> Manslaughter is not simply "accidental
+murder". It is a distinct offence with its own statutory definition.
+The prosecution must prove unlawful causation of death.
+</div>
+`
+},
+{
+title:"Assault and Common Assault",
+content:`
+<div class="topic-kicker">Topic 5 of 12</div>
+<h2>Assault and Common Assault</h2>
+
+<h3>5.1 Understanding assault</h3>
+<p>
+Assault is an unlawful interference with another person's physical
+security. In ordinary language, people often use the word assault
+to mean any physical attack. Criminal law requires a more careful
+analysis of the conduct and the relevant statutory provision.
+</p>
+<p>
+Section 247 of the Penal Code provides that a person who unlawfully
+assaults another commits common assault, unless the assault occurs
+in circumstances for which a greater punishment is provided elsewhere
+in the Code.
+</p>
+
+<h3>5.2 Common assault under section 247</h3>
+<p>
+The statutory offence focuses on an unlawful assault. The prosecution
+must establish the conduct that amounts to assault and show that it
+was unlawful. The court must consider the circumstances in which
+the alleged conduct occurred.
+</p>
+<p>
+An assault may involve an application of unlawful force. Depending
+on the applicable legal principles, conduct that causes another
+person reasonably to apprehend immediate unlawful force may also
+be relevant. Students should avoid treating every insult, argument
+or unpleasant interaction as a criminal assault.
+</p>
+
+<h3>5.3 Assault and battery</h3>
+<p>
+The expressions assault and battery are sometimes distinguished in
+common-law discussions. Battery generally refers to the unlawful
+application of physical force. Assault may refer to conduct causing
+apprehension of immediate unlawful force. In applying Zambian law,
+the student must begin with the wording of the Penal Code and relevant
+binding judicial authority rather than assume that every textbook
+definition automatically determines the statutory offence.
+</p>
+
+<h3>5.4 Unlawfulness</h3>
+<p>
+Not every physical contact is criminal. Ordinary social contact,
+consensual sporting contact within the rules and force that is legally
+justified may be treated differently. The question is whether the
+conduct was unlawful in its particular circumstances.
+</p>
+
+<h3>5.5 Assaults attracting different statutory treatment</h3>
+<p>
+The Penal Code contains provisions dealing with more serious forms
+of assault. Section 248 concerns assaults occasioning actual bodily
+harm. Section 248A addresses assault or battery of a child occasioning
+actual bodily harm. Section 250 addresses specified assaults, including
+certain assaults connected with lawful arrest and assaults on police
+officers acting in the execution of their duty.
+</p>
+
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Judicial Case Study: Yanyongo v The People</h3>
+  <p>(1974) ZR 149 (SC) · Application to assault-related harm</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>The appellant fired shots during a struggle with police officers. The incident caused serious injury to one officer.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>What offence was supported by the evidence where the necessary intention for attempted murder was not proved?</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>The Supreme Court substituted a conviction under section 224(a), concerning unlawful wounding or grievous harm with the specified intent to prevent lawful arrest.</p></div>
+  <div class="case-section reasoning"><h4>Court's legal reasoning</h4><p>The Court examined the evidence and the statutory elements of the alternative offence. The evidence supported unlawful wounding in order to resist arrest, even though the intention to kill required for attempted murder had not been proved.</p></div>
+  <div class="case-section principle"><h4>Legal principle</h4><p>A serious assault-related offence may be established even where the prosecution fails to prove the distinct mental element required for attempted murder.</p></div>
+  <div class="case-section application"><h4>Practical example</h4><p>If an accused unlawfully wounds a person to prevent a lawful arrest, the prosecution should consider the elements of section 224 rather than assume attempted murder merely because the injury is serious.</p></div>
+ </div>
+ <div class="case-note">This case concerns section 224 and attempted murder, not a general definition of common assault. <a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Read the judgment</a>.</div>
+</div>
+
+<h3>5.6 Practical problem</h3>
+<div class="example">
+<strong>Scenario:</strong> During an argument, Mwila raises a clenched fist
+and moves towards Chanda. Chanda believes that Mwila is about to strike
+him, but Mwila stops before making contact.
+<br><br>
+<strong>Analysis:</strong> The absence of physical contact does not end
+the legal enquiry. The court must consider the nature of the conduct,
+whether it created the relevant apprehension of immediate unlawful
+force and whether the applicable law treats the conduct as assault.
+</div>
+
+<div class="callout warning">
+<strong>Common mistake:</strong> Do not write that assault requires a
+visible injury. An assault and an injury are different legal questions.
+The precise offence and its elements must be identified.
+</div>
+`
+},
+{
+title:"Bodily Harm and Grievous Harm",
+content:`
+<div class="topic-kicker">Topic 6 of 12</div>
+<h2>Bodily Harm and Grievous Harm</h2>
+
+<h3>6.1 Why the degree of injury matters</h3>
+<p>
+Criminal law recognises that unlawful violence can cause injuries of
+different seriousness. A minor injury, actual bodily harm and grievous
+harm may lead to different offences and different legal consequences.
+The nature of the injury is therefore important when identifying the
+correct charge.
+</p>
+
+<h3>6.2 Actual bodily harm</h3>
+<p>
+Section 248 of the Penal Code criminalises assault occasioning actual
+bodily harm. The prosecution must prove an assault and that the assault
+occasioned actual bodily harm.
+</p>
+<p>
+The word "occasioning" requires attention to causation. It is not enough
+to prove that an injury existed at some point. The prosecution must
+connect the injury to the assault charged.
+</p>
+
+<h3>6.3 Grievous harm</h3>
+<p>
+Section 229 of the Penal Code criminalises unlawfully doing grievous
+harm to another person. The provision makes grievous harm a serious
+felony. Section 224 also addresses specified conduct involving an
+intention to maim, disfigure, disable or cause grievous harm, or to
+resist or prevent lawful arrest or detention.
+</p>
+<p>
+The Code contains a definition of grievous harm in section 4.
+Students should consult that statutory definition directly rather
+than substitute their own everyday understanding of the phrase.
+</p>
+
+<h3>6.4 Distinguishing the offences</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Offence</th><th>Provision</th><th>What must be examined?</th></tr>
+<tr><td>Common assault</td><td>Section 247</td><td>Unlawful assault.</td></tr>
+<tr><td>Assault occasioning actual bodily harm</td><td>Section 248</td><td>Assault and actual bodily harm caused by it.</td></tr>
+<tr><td>Assault or battery of child occasioning actual bodily harm</td><td>Section 248A</td><td>Assault or battery of a child and actual bodily harm.</td></tr>
+<tr><td>Grievous harm</td><td>Section 229</td><td>Unlawful causing of harm meeting the statutory definition.</td></tr>
+<tr><td>Specified acts intended to cause grievous harm or prevent arrest</td><td>Section 224</td><td>The specified intention and one of the prohibited acts in the section.</td></tr>
+</table>
+</div>
+
+<h3>6.5 Evidence of injury</h3>
+<p>
+Evidence may include medical reports, testimony from medical personnel,
+photographs, witness accounts and the complainant's own evidence.
+The court must assess the reliability and relevance of the evidence.
+A medical report may help establish the nature of an injury, but the
+court must still determine whether the legal elements of the offence
+are proved.
+</p>
+
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Case Study: Yanyongo v The People</h3>
+  <p>(1974) ZR 149 (SC) · Section 224 of the Penal Code</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>During a struggle with police officers, the appellant fired shots and an officer was wounded. The evidence showed that the appellant was resisting arrest.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>Could the evidence support an offence involving grievous harm or wounding where attempted murder was not established?</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>The Supreme Court substituted a conviction under section 224(a) for unlawfully wounding with intent to prevent lawful arrest.</p></div>
+  <div class="case-section reasoning"><h4>Court's legal reasoning</h4><p>The Court examined the actual conduct and the intention supported by the evidence. It did not allow the failure to prove attempted murder to erase the separate offence established by the facts.</p></div>
+  <div class="case-section principle"><h4>Legal principle</h4><p>The correct offence must reflect the statutory elements proved. Serious wounding and an intention to kill are not interchangeable concepts.</p></div>
+  <div class="case-section application"><h4>Practical example</h4><p>Where a person unlawfully wounds another while trying to resist lawful arrest, section 224 may be relevant. The prosecution must still prove the particular intention and conduct required by the section.</p></div>
+ </div>
+ <div class="case-note"><a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Read Yanyongo v The People</a>.</div>
+</div>
+
+<h3>6.6 Applying the law</h3>
+<div class="example">
+<strong>Scenario:</strong> A person strikes another with a heavy object,
+causing a fracture.
+<br><br>
+<strong>Analysis:</strong> The court must establish that the accused
+caused the injury, identify the nature and seriousness of the injury,
+consider the statutory definition of grievous harm and determine
+whether section 229 or another provision is applicable. The prosecution
+must also prove any required mental element.
+</div>
+
+<div class="callout success">
+<strong>Remember this:</strong> The seriousness of an injury is relevant,
+but the charge must be matched to the statutory definition and the
+evidence. Do not use "actual bodily harm" and "grievous harm" as if
+they were automatically identical.
+</div>
+`
+},
+{
+title:"Defences in Offences Against the Person",
+content:`
+<div class="topic-kicker">Topic 7 of 12</div>
+<h2>Defences in Offences Against the Person</h2>
+
+<h3>7.1 Introduction</h3>
+<p>
+A defence is a legal argument that may excuse, justify or otherwise
+negate criminal responsibility. Even where the prosecution has
+presented evidence of harmful conduct, the court must consider any
+properly raised defence.
+</p>
+<p>
+The Penal Code contains general rules relevant to criminal responsibility.
+These include provisions on accident, mistake of fact, insanity,
+intoxication, duress and defence of person or property. The availability
+and effect of a defence depend on the statutory requirements and the
+offence charged.
+</p>
+
+<h3>7.2 Defence of person or property</h3>
+<p>
+Section 17 of the Penal Code addresses defence of person or property.
+The provision must be read carefully to determine when force is legally
+justified. A person who uses force to protect themselves or another
+person must act within the limits recognised by law.
+</p>
+<p>
+The student should examine the nature of the threat, whether the force
+was necessary in the circumstances and whether the response was legally
+permitted. A claim of self-defence is not automatically successful
+because the accused says that they were afraid.
+</p>
+
+<h3>7.3 Accident</h3>
+<p>
+Section 7 of the Penal Code addresses criminal responsibility for
+accidents and acts or events occurring independently of the exercise
+of a person's will, subject to the Code's provisions concerning
+negligence and other offences.
+</p>
+<p>
+An accident is not simply an event that the accused did not want to
+happen. The court must consider the accused's conduct, the relevant
+legal duty and whether the offence can be established on the evidence.
+</p>
+
+<h3>7.4 Mistake of fact</h3>
+<p>
+Section 10 addresses mistake of fact. A genuine and legally relevant
+mistake may affect criminal responsibility, depending on the offence
+and the circumstances. Ignorance of the law is treated differently
+under section 7.
+</p>
+
+<h3>7.5 Insanity</h3>
+<p>
+Sections 11 and 12 of the Penal Code address the presumption of sanity
+and the defence of insanity. The defence concerns the accused's mental
+condition at the time of the conduct and must be assessed according
+to the legal test and relevant evidence.
+</p>
+
+<h3>7.6 Duress or coercion</h3>
+<p>
+Section 16 addresses duress or coercion. A person who claims that
+they acted because of threats or coercion must satisfy the applicable
+legal requirements. A mere assertion that another person pressured
+them is not sufficient.
+</p>
+
+<h3>7.7 Provocation</h3>
+<p>
+Sections 205 and 206 are particularly relevant to unlawful killing.
+They provide a statutory framework for circumstances in which
+provocation may reduce murder to manslaughter. Provocation should
+not be confused with a complete defence to every offence against
+the person.
+</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Defence or rule</th><th>Relevant provision</th><th>Key question</th></tr>
+<tr><td>Accident</td><td>Section 7</td><td>Did the event occur independently of the exercise of the accused's will or by accident, subject to the Code?</td></tr>
+<tr><td>Mistake of fact</td><td>Section 10</td><td>Was there a genuine and legally relevant mistake of fact?</td></tr>
+<tr><td>Insanity</td><td>Sections 11–12</td><td>Was the accused legally insane at the relevant time?</td></tr>
+<tr><td>Duress or coercion</td><td>Section 16</td><td>Did the circumstances meet the statutory requirements?</td></tr>
+<tr><td>Defence of person or property</td><td>Section 17</td><td>Was the force legally justified in the circumstances?</td></tr>
+<tr><td>Provocation in homicide</td><td>Sections 205–206</td><td>Were the statutory requirements for reducing murder to manslaughter satisfied?</td></tr>
+</table>
+</div>
+
+<h3>7.8 How a court evaluates a defence</h3>
+<p>
+A court does not decide a defence by considering only the accused's
+personal explanation. It evaluates all the evidence, the statutory
+requirements and the prosecution's case. The exact burden of proof
+must be considered under the relevant legal rule.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A person is attacked and uses force
+to stop the attack. The court should examine whether there was an
+actual or reasonably perceived threat, whether the accused's response
+was legally justified and whether the force used fell within the
+limits of section 17.
+</div>
+
+<div class="callout warning">
+<strong>Common mistake:</strong> Do not write that self-defence means
+a person may use any amount of force. The defence is governed by
+legal limits and the circumstances of the particular incident.
+</div>
+
+<div class="exam-tip">
+<strong>Exam technique:</strong> Identify the defence raised by the facts.
+State the correct statutory provision, explain its requirements and
+apply each requirement to the evidence. Do not merely list possible
+defences without analysing them.
+</div>
+`
+},
+{
+title:"Attempted Murder and Other Attempts",
+content:`
+<div class="topic-kicker">Topic 8 of 12</div>
+<h2>Attempted Murder and Other Attempts</h2>
+
+<h3>8.1 Meaning of an attempt</h3>
+<p>
+An attempt occurs where a person intends to commit an offence and
+moves beyond mere preparation by beginning to put that intention
+into execution through an overt act, but does not complete the offence.
+The statutory definition of attempt is found in section 389 of the
+Penal Code.
+</p>
+
+<h3>8.2 Section 389: Definition of attempt</h3>
+<p>
+Section 389 requires an intention to commit an offence, the beginning
+of execution by means adapted to fulfil that intention and an overt
+act manifesting the intention. The intended offence is not completed.
+The provision also addresses situations where completion is prevented
+by circumstances beyond the accused's control, where the accused
+desists, and where completion is factually impossible because of
+circumstances unknown to the accused.
+</p>
+
+<h3>8.3 Preparation compared with attempt</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Preparation</th><th>Attempt</th></tr>
+<tr><td>Arranging or planning to commit an offence.</td><td>Beginning to put the intention into execution by an overt act.</td></tr>
+<tr><td>May be too remote from the commission of the offence.</td><td>Must satisfy the statutory test in section 389.</td></tr>
+<tr><td>Does not automatically amount to an attempt.</td><td>May amount to a separate criminal offence even if the intended offence is not completed.</td></tr>
+</table>
+</div>
+
+<h3>8.4 Attempted murder</h3>
+<p>
+Section 215 addresses attempting unlawfully to cause the death of
+another person and certain conduct or omissions intended unlawfully
+to cause death that are likely to endanger human life. The prosecution
+must prove the specific elements of the statutory offence.
+</p>
+<p>
+A critical point is that an intention to cause grievous harm is not
+automatically an intention to kill for attempted murder. This distinction
+was explained by the Supreme Court in <em>Yanyongo v The People</em>.
+</p>
+
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Case Study: Yanyongo v The People</h3>
+  <p>(1974) ZR 149 (SC) · Attempted murder</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>The appellant fired shots during a struggle with police officers. One officer was injured. The trial court found an intention to cause grievous harm but did not find an intention to kill.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>Was an intention to cause grievous harm enough to prove attempted murder?</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>The Supreme Court held that attempted murder required proof of an actual intention to kill. The conviction for attempted murder could not stand on the finding of an intention to cause grievous harm alone.</p></div>
+  <div class="case-section reasoning"><h4>Court's legal reasoning</h4><p>The Court distinguished the statutory definition of malice aforethought for completed murder from the mental element required for an attempt to cause death.</p></div>
+  <div class="case-section principle"><h4>Legal principle</h4><p>Attempted murder requires proof of the intention to kill. An intention to cause grievous harm does not automatically satisfy that requirement.</p></div>
+  <div class="case-section application"><h4>Practical example</h4><p>Where an accused deliberately causes serious injury, the prosecution must still prove an intention to kill before a conviction for attempted murder can be sustained.</p></div>
+ </div>
+ <div class="case-note"><a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Full judgment</a>.</div>
+</div>
+
+<h3>8.5 Other attempts</h3>
+<p>
+Sections 390 and 391 provide general rules concerning attempts to commit
+offences and attempts to commit certain serious felonies. These provisions
+must be read together with any specific provision that creates or
+regulates a particular attempted offence.
+</p>
+
+<h3>8.6 Impossibility and abandonment</h3>
+<p>
+Section 389 expressly addresses factual impossibility arising from
+circumstances unknown to the offender. It also states that it may be
+immaterial whether the offender desists voluntarily or is prevented
+from completing the offence, subject to the statutory wording and
+its provisions concerning punishment.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A person forms an intention to kill
+another and takes a direct step to carry it out, but the intended victim
+survives because the act is interrupted. The prosecution must establish
+the requirements of section 215 and the necessary intention. The fact
+that the victim survived does not automatically prevent liability
+for an attempt.
+</div>
+
+<div class="callout success">
+<strong>Remember this:</strong> Attempted murder is not simply a failed
+murder. The prosecution must prove the specific intention and the
+overt conduct required by law.
+</div>
+`
+},
+{
+title:"Unlawful Restraint and Personal Liberty",
+content:`
+<div class="topic-kicker">Topic 9 of 12</div>
+<h2>Unlawful Restraint and Personal Liberty</h2>
+
+<h3>9.1 Meaning of personal liberty</h3>
+<p>
+Personal liberty concerns a person's freedom to move and make decisions
+without unlawful restraint. Criminal law protects individuals against
+conduct such as kidnapping and wrongful confinement.
+</p>
+<p>
+Article 13 of the Constitution of Zambia concerns protection of the
+right to personal liberty. The Constitution and the Penal Code operate
+at different levels: the Constitution protects the right, while the
+Penal Code creates particular offences and defines their elements.
+</p>
+
+<h3>9.2 Kidnapping</h3>
+<p>
+The Penal Code provisions on kidnapping are found in sections 251
+onwards. Section 251 defines kidnapping from Zambia, while section 252
+addresses kidnapping from lawful guardianship. Section 253 deals
+with abduction.
+</p>
+<p>
+The statutory definitions matter. A student should not assume that
+every disagreement about where a person should go amounts to kidnapping.
+The prosecution must prove the relevant statutory conduct and any
+required circumstances or intention.
+</p>
+
+<h3>9.3 Kidnapping and aggravating circumstances</h3>
+<p>
+The Code creates offences involving kidnapping or abduction for
+particular purposes. These include kidnapping or abduction in order
+to murder, kidnapping or abduction with intent to cause secret and
+wrongful confinement, and kidnapping or abduction in order to subject
+a person to grievous harm or slavery.
+</p>
+<ul>
+<li>Section 255 addresses kidnapping or abducting in order to murder.</li>
+<li>Section 256 addresses kidnapping or abducting with intent to cause secret and wrongful confinement.</li>
+<li>Section 257 addresses kidnapping or abducting in order to subject a person to grievous harm, slavery or other specified treatment.</li>
+<li>Section 258 concerns wrongfully concealing or keeping in confinement a kidnapped or abducted person.</li>
+</ul>
+
+<h3>9.4 Wrongful confinement</h3>
+<p>
+Section 260 provides for the punishment of wrongful confinement.
+A person who wrongfully confines another person commits a misdemeanour
+under that provision. The concept involves unlawfully restricting
+another person's freedom of movement.
+</p>
+<p>
+Confinement does not necessarily require imprisonment in a formal
+prison or locked room. The relevant question is whether the person's
+freedom has been unlawfully restricted in the manner recognised by
+the law.
+</p>
+
+<h3>9.5 Lawful authority</h3>
+<p>
+Not every restriction of movement is unlawful. A person may be lawfully
+detained under valid legal authority. The legality of the restraint
+depends on the authority relied upon, the circumstances and compliance
+with the relevant law.
+</p>
+
+<h3>9.6 The difference between kidnapping and wrongful confinement</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Kidnapping or abduction</th><th>Wrongful confinement</th></tr>
+<tr><td>Defined by the particular statutory provisions in sections 251–259.</td><td>Addressed by section 260.</td></tr>
+<tr><td>May involve taking, enticing, conveying or abducting a person in circumstances specified by the Code.</td><td>Focuses on wrongfully restricting a person's freedom.</td></tr>
+<tr><td>Some forms carry additional requirements concerning the purpose or intended treatment of the person.</td><td>Requires proof of wrongful confinement.</td></tr>
+</table>
+</div>
+
+<h3>9.7 Practical problem</h3>
+<div class="example">
+<strong>Scenario:</strong> A group of people locks an adult inside a room
+and refuses to let the person leave, despite having no lawful authority.
+<br><br>
+<strong>Analysis:</strong> The facts raise the possibility of wrongful
+confinement under section 260. The prosecution must establish that
+the person was confined and that the confinement was wrongful.
+Depending on the facts, other provisions may also require consideration.
+</div>
+
+<div class="callout warning">
+<strong>Common mistake:</strong> Do not assume that kidnapping and
+wrongful confinement are identical. Identify the exact statutory
+definition and prove the elements of the offence charged.
+</div>
+`
+},
+{
+title:"Participation in Offences Against the Person",
+content:`
+<div class="topic-kicker">Topic 10 of 12</div>
+<h2>Participation in Offences Against the Person</h2>
+
+<h3>10.1 Introduction</h3>
+<p>
+Criminal offences are not always committed by one person acting alone.
+A person may participate by carrying out the prohibited act, assisting
+another person, encouraging the offence or acting together with others
+in pursuit of a common purpose.
+</p>
+<p>
+The Penal Code contains general provisions on parties to offences.
+Sections 21–23 are particularly important when analysing participation.
+</p>
+
+<h3>10.2 Principal offenders – section 21</h3>
+<p>
+Section 21 deals with principal offenders. The provision recognises
+that criminal responsibility may extend beyond the person who physically
+performs the final act. The exact wording of the section should be
+consulted when determining how a person may be treated as a principal
+offender.
+</p>
+
+<h3>10.3 Joint offenders and common purpose – section 22</h3>
+<p>
+Section 22 addresses offences committed by joint offenders in
+prosecution of a common purpose. It is relevant where two or more
+people act together in pursuit of a shared unlawful purpose and
+an offence is committed in the circumstances described by the section.
+</p>
+<p>
+The doctrine does not mean that everyone present at the scene is
+automatically guilty of every offence committed there. The prosecution
+must establish the requirements of the provision, including the
+relevant common purpose and the accused person's connection to it.
+</p>
+
+<h3>10.4 Counselling another to commit an offence – section 23</h3>
+<p>
+Section 23 deals with counselling another person to commit an offence.
+It is relevant where a person encourages or advises another to commit
+criminal conduct in the manner covered by the section.
+</p>
+
+<h3>10.5 Participation compared with mere presence</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Participation</th><th>Mere presence</th></tr>
+<tr><td>May involve conduct, assistance, encouragement or a legally recognised common purpose.</td><td>Being at the scene without more does not automatically establish criminal participation.</td></tr>
+<tr><td>Must be connected to the statutory requirements for liability.</td><td>Must not be treated as proof of guilt by itself.</td></tr>
+<tr><td>Requires proof of the accused's relevant involvement and mental element.</td><td>Requires additional evidence before it can support a conviction.</td></tr>
+</table>
+</div>
+
+<h3>10.6 Applying common purpose</h3>
+<p>
+Suppose three people agree to attack another person. During the attack,
+one participant uses unlawful violence that causes serious injury.
+The court must consider the common purpose, the role of each accused,
+the scope of the shared plan and the statutory requirements of section 22.
+The answer cannot be reached simply by counting how many people were
+present.
+</p>
+
+<h3>10.7 Evidence of participation</h3>
+<p>
+Evidence may include prior communications, agreements, conduct during
+the incident, assistance given to the principal offender and actions
+after the offence. The court must evaluate the evidence against each
+accused person separately.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A and B agree to assault C. A holds
+C while B strikes C. The prosecution may rely on the relevant provisions
+on principal offenders and joint participation. The court must examine
+the evidence of agreement, assistance and the applicable mental elements.
+</div>
+
+<div class="callout warning">
+<strong>Common mistake:</strong> Do not write that all members of a group
+are guilty simply because one member committed an offence. Explain the
+statutory basis for attributing responsibility to each accused person.
+</div>
+
+<div class="exam-tip">
+<strong>Exam technique:</strong> Identify the conduct of each participant.
+Then consider sections 21, 22 and 23 separately. Explain whether the
+evidence shows principal participation, a common purpose or counselling.
+</div>
+`
+},
+{
+title:"Causation and Criminal Responsibility",
+content:`
+<div class="topic-kicker">Topic 11 of 12</div>
+<h2>Causation and Criminal Responsibility</h2>
+
+<h3>11.1 What is causation?</h3>
+<p>
+Causation is the legal connection between the accused person's conduct
+and the prohibited consequence. In offences involving death or injury,
+the prosecution must establish that the accused's conduct caused the
+relevant harm.
+</p>
+<p>
+A person may behave unlawfully without causing the injury alleged.
+Equally, a harmful result may occur after an accused's conduct without
+that conduct necessarily being the legal cause of the result. Causation
+must be proved, not assumed.
+</p>
+
+<h3>11.2 Factual causation</h3>
+<p>
+Factual causation asks whether the consequence would have occurred
+in the relevant way without the accused's conduct. This is often
+explained through the "but for" question: but for the accused's act
+or omission, would the result have occurred?
+</p>
+<p>
+This is a useful analytical starting point, but it is not always
+a complete answer. The court must also consider legal causation and
+the particular statutory offence.
+</p>
+
+<h3>11.3 Legal causation</h3>
+<p>
+Legal causation considers whether the accused's conduct is sufficiently
+connected to the prohibited result for criminal responsibility to
+be imposed. It may require consideration of intervening events,
+the victim's condition and the actions of other people.
+</p>
+
+<h3>11.4 Intervening events</h3>
+<p>
+An intervening event is an event occurring after the accused's conduct
+that may affect the causal analysis. For example, a victim may receive
+medical treatment, suffer another injury or encounter an independent
+event. The court must determine whether the original conduct remains
+a legally effective cause of the result.
+</p>
+<p>
+Do not assume that every later event breaks the chain of causation.
+Equally, do not assume that the accused is responsible for every
+event that happens after the initial act. The analysis depends on
+the facts and applicable law.
+</p>
+
+<h3>11.5 Causation and omissions</h3>
+<p>
+Where the allegation involves an omission, the prosecution must identify
+the legal duty to act and establish the connection between the failure
+to discharge that duty and the prohibited consequence. Sections 199
+and 210–214 of the Penal Code are relevant to duties concerning the
+preservation of life and health.
+</p>
+
+<h3>11.6 Causation and medical evidence</h3>
+<p>
+Medical evidence may help establish the cause of death or the nature
+of an injury. However, the legal question of causation remains for
+the court. The court evaluates medical evidence alongside all the
+other evidence in the case.
+</p>
+
+<h3>11.7 Causation in homicide cases</h3>
+<p>
+For murder and manslaughter, the prosecution must establish that the
+accused's unlawful act or omission caused the death. The prosecution
+must also prove the additional mental element required for murder.
+Causation and mens rea are separate questions.
+</p>
+
+<div class="example">
+<strong>Practical example:</strong> A person unlawfully injures another.
+The injured person later dies in hospital. The court must investigate
+whether the injury caused the death, whether any intervening event
+affected the causal chain and whether the accused's conduct remains
+a legally sufficient cause of death.
+</div>
+
+<div class="callout success">
+<strong>Remember this:</strong> A serious consequence does not automatically
+prove causation. Establish the factual connection, examine legal
+causation and then analyse the mental element of the offence.
+</div>
+
+<div class="exam-tip">
+<strong>Exam technique:</strong> Deal with causation in a separate
+paragraph. Identify the accused's act or omission, the result, the
+evidence linking them and any possible intervening event.
+</div>
+`
+},
+{
+title:"Revision, Case Studies and Assessment",
+content:`
+<div class="topic-kicker">Topic 12 of 12</div>
+<h2>Revision, Case Studies and Assessment Preparation</h2>
+
+<h3>12.1 The module in summary</h3>
+<p>
+This module has examined the criminal law protecting human life, bodily
+integrity and personal liberty. The central task in every problem
+question is to identify the offence, establish its elements and apply
+the relevant law to the facts.
+</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Area</th><th>Main statutory provisions</th><th>What to remember</th></tr>
+<tr><td>Manslaughter</td><td>Section 199</td><td>Unlawful act or omission causing death.</td></tr>
+<tr><td>Murder</td><td>Sections 200 and 204</td><td>Unlawful causation of death with malice aforethought.</td></tr>
+<tr><td>Provocation</td><td>Sections 205–206</td><td>Statutory requirements for reducing murder to manslaughter.</td></tr>
+<tr><td>Attempted murder</td><td>Section 215</td><td>Specific intention to cause death and the statutory conduct.</td></tr>
+<tr><td>Grievous harm</td><td>Sections 224 and 229</td><td>Distinguish unlawful grievous harm from specified acts with particular intent.</td></tr>
+<tr><td>Common assault</td><td>Section 247</td><td>Unlawful assault.</td></tr>
+<tr><td>Actual bodily harm</td><td>Section 248</td><td>Assault occasioning actual bodily harm.</td></tr>
+<tr><td>Assault on a child</td><td>Section 248A</td><td>Assault or battery of a child occasioning actual bodily harm.</td></tr>
+<tr><td>Offences against liberty</td><td>Sections 251–260</td><td>Kidnapping, abduction and wrongful confinement.</td></tr>
+<tr><td>Participation</td><td>Sections 21–23</td><td>Principal offenders, common purpose and counselling.</td></tr>
+<tr><td>Attempts generally</td><td>Sections 389–392</td><td>Intention, execution and overt act.</td></tr>
+</table>
+</div>
+
+<h3>12.2 Important case principle</h3>
+<div class="case-box">
+ <div class="case-heading">
+  <h3>Yanyongo v The People (1974) ZR 149 (SC)</h3>
+  <p>Key authority for the mental element of attempted murder</p>
+ </div>
+ <div class="case-grid">
+  <div class="case-section facts"><h4>Facts</h4><p>The appellant fired shots during a struggle with police officers, injuring one officer.</p></div>
+  <div class="case-section issue"><h4>Issue</h4><p>Whether an intention to cause grievous harm was enough for attempted murder.</p></div>
+  <div class="case-section holding"><h4>Holding</h4><p>The Court held that attempted murder required an actual intention to kill.</p></div>
+  <div class="case-section reasoning"><h4>Reasoning</h4><p>The statutory meaning of malice aforethought for completed murder could not simply be applied to the attempt charge.</p></div>
+  <div class="case-section principle"><h4>Principle</h4><p>The mental element must be proved according to the particular offence charged.</p></div>
+  <div class="case-section application"><h4>Application</h4><p>Serious injury alone does not establish attempted murder. The evidence must establish the intention to kill.</p></div>
+ </div>
+ <div class="case-note"><a href="https://media.zambialii.org/media/judgment/32528/source_file/yanyongo-v-the-people-1974-zmsc-14-9-april-1974.pdf" target="_blank" rel="noopener">Read the full judgment</a>.</div>
+</div>
+
+<h3>12.3 How to structure a problem question</h3>
+<ol>
+<li><strong>Identify the issue:</strong> State the possible offence or offences raised by the facts.</li>
+<li><strong>State the law:</strong> Identify the correct Penal Code provision and explain its elements.</li>
+<li><strong>Explain the authority:</strong> Use relevant cases to clarify the legal principle.</li>
+<li><strong>Apply the facts:</strong> Discuss each element and connect it to the evidence.</li>
+<li><strong>Consider defences:</strong> Address any defence raised by the problem.</li>
+<li><strong>Conclude:</strong> Give a reasoned conclusion based on what has been proved.</li>
+</ol>
+
+<h3>12.4 Final revision checklist</h3>
+<ul>
+<li>Can you distinguish murder from manslaughter?</li>
+<li>Can you explain malice aforethought under section 204?</li>
+<li>Can you distinguish actual bodily harm from grievous harm?</li>
+<li>Can you explain the difference between assault and injury?</li>
+<li>Can you identify the requirements of attempted murder?</li>
+<li>Can you explain kidnapping and wrongful confinement?</li>
+<li>Can you distinguish participation from mere presence?</li>
+<li>Can you explain factual and legal causation?</li>
+<li>Can you identify and apply the relevant defences?</li>
+<li>Can you explain the principle in Yanyongo v The People?</li>
+</ul>
+
+<div class="callout success">
+<strong>Final reminder:</strong> Good criminal law answers are not based
+on conclusions alone. They demonstrate the route from the statutory
+provision, through the legal elements and evidence, to the final conclusion.
+</div>
+
+<h3>12.5 You have reached the end of Module 2</h3>
+<p>
+You have now completed the learning content for Offences Against the
+Person. Attempt the module assessment and review any topic where you
+need further explanation.
+</p>
+<button class="action-btn gold" onclick="document.getElementById('assessmentCard').scrollIntoView({behavior:'smooth'})">
+Go to Module Assessment →
+</button>
+`
+}
+];
+
+let currentTopic = 0;
+let completed = [];
+
+function loadProgress(){
+  try{
+    const current = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    const legacy = JSON.parse(localStorage.getItem(LEGACY_KEY) || "[]");
+    const source = Array.isArray(current) && current.length ? current : legacy;
+    completed = Array.isArray(source)
+      ? source.filter(n => Number.isInteger(n) && n >= 0 && n < topics.length)
+      : [];
+    completed = [...new Set(completed)];
+    saveProgress();
+  }catch(e){
+    completed = [];
+  }
+}
+
+function saveProgress(){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(completed));
+    localStorage.setItem(LEGACY_KEY, JSON.stringify(completed));
+  }catch(e){}
+}
+
+function renderProgress(){
+  const count = completed.length;
+  document.getElementById("progressText").textContent = count + " / " + topics.length;
+  document.getElementById("progressFill").style.width = (count/topics.length*100) + "%";
+  renderSidebar();
+}
+
+function renderSidebar(){
+  const nav = document.getElementById("topicNav");
+  nav.innerHTML = "";
+  topics.forEach((topic,index)=>{
+    const btn = document.createElement("button");
+    btn.textContent = (completed.includes(index) ? "✓ " : "") + (index+1) + ". " + topic.title;
+    if(index === currentTopic) btn.classList.add("active");
+    if(completed.includes(index)) btn.classList.add("done");
+    btn.addEventListener("click",()=>showTopic(index));
+    nav.appendChild(btn);
+  });
+}
+
+function showTopic(index){
+  if(index < 0 || index >= topics.length) return;
+  currentTopic = index;
+  document.getElementById("introCard").style.display = "none";
+  document.getElementById("topicCard").style.display = "block";
+  document.getElementById("topicContent").innerHTML = topics[index].content;
+
+  document.getElementById("previousBtn").disabled = index === 0;
+  document.getElementById("nextBtn").disabled = index === topics.length-1;
+  document.getElementById("completeBtn").textContent =
+    completed.includes(index) ? "✓ Topic Completed" : "Mark Topic Complete ✓";
+
+  renderProgress();
+  document.getElementById("topicCard").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function completeTopic(){
+  if(!completed.includes(currentTopic)){
+    completed.push(currentTopic);
+    saveProgress();
+  }
+  renderProgress();
+  document.getElementById("completeBtn").textContent = "✓ Topic Completed";
+}
+
+function previousTopic(){
+  if(currentTopic > 0) showTopic(currentTopic-1);
+}
+
+function nextTopic(){
+  if(currentTopic < topics.length-1) showTopic(currentTopic+1);
+  else document.getElementById("assessmentCard").scrollIntoView({behavior:"smooth"});
+}
+
+/* Assessment bank: one mark per question. */
+const questionBank = [
+{q:"Which legislation is the principal source of criminal offences against the person in Zambia?",o:["The Penal Code, Chapter 87","The Companies Act","The Lands Act","The Public Finance Management Act"],a:0,e:"The Penal Code, Chapter 87, contains the principal statutory framework for these offences."},
+{q:"Which section of the Penal Code defines manslaughter?",o:["Section 199","Section 200","Section 247","Section 389"],a:0,e:"Section 199 defines manslaughter."},
+{q:"Which section defines murder?",o:["Section 199","Section 200","Section 204","Section 260"],a:1,e:"Section 200 defines murder."},
+{q:"Which section defines malice aforethought?",o:["Section 201","Section 204","Section 215","Section 229"],a:1,e:"Section 204 sets out circumstances establishing malice aforethought."},
+{q:"What is the key distinction between murder and manslaughter under the Penal Code?",o:["The identity of the victim","The place where death occurs","The requirement of malice aforethought for murder","Whether the accused knows the victim"],a:2,e:"Murder requires malice aforethought under section 204; manslaughter under section 199 does not."},
+{q:"Which case explains that attempted murder requires an actual intention to kill?",o:["Yanyongo v The People","Donoghue v Stevenson","Carlill v Carbolic Smoke Ball Co","Hadley v Baxendale"],a:0,e:"Yanyongo v The People (1974) ZR 149 (SC) explains this principle."},
+{q:"Which section deals with attempted murder?",o:["Section 215","Section 247","Section 260","Section 389"],a:0,e:"Section 215 addresses attempting unlawfully to cause death and specified related conduct."},
+{q:"Which section defines an attempt generally?",o:["Section 204","Section 224","Section 389","Section 260"],a:2,e:"Section 389 contains the general statutory definition of attempt."},
+{q:"Which section deals with common assault?",o:["Section 199","Section 215","Section 247","Section 260"],a:2,e:"Common assault is addressed by section 247."},
+{q:"Which section addresses assault occasioning actual bodily harm?",o:["Section 248","Section 229","Section 200","Section 389"],a:0,e:"Section 248 addresses assaults occasioning actual bodily harm."},
+{q:"Which section addresses grievous harm?",o:["Section 229","Section 247","Section 260","Section 199"],a:0,e:"Section 229 criminalises unlawfully doing grievous harm to another."},
+{q:"Which section addresses wrongful confinement?",o:["Section 215","Section 260","Section 204","Section 248"],a:1,e:"Section 260 addresses punishment for wrongful confinement."},
+{q:"Which article of the Zambian Constitution concerns personal liberty?",o:["Article 13","Article 20","Article 28","Article 45"],a:0,e:"Article 13 concerns protection of the right to personal liberty."},
+{q:"Which article concerns protection of the right to life?",o:["Article 8","Article 12","Article 18","Article 25"],a:1,e:"Article 12 concerns protection of the right to life."},
+{q:"Which section deals with common purpose?",o:["Section 17","Section 21","Section 22","Section 23"],a:2,e:"Section 22 addresses offences committed by joint offenders in prosecution of a common purpose."},
+{q:"Which section deals with counselling another to commit an offence?",o:["Section 23","Section 199","Section 204","Section 247"],a:0,e:"Section 23 deals with counselling another to commit an offence."},
+{q:"Does mere presence at the scene automatically establish criminal participation?",o:["Yes, in every case","No, presence alone is not automatically enough","Only where the accused is related to the offender","Yes, if an injury occurs"],a:1,e:"The prosecution must establish the accused's legally relevant participation."},
+{q:"Which sections address killing on provocation and the definition of provocation?",o:["Sections 205 and 206","Sections 247 and 248","Sections 389 and 390","Sections 251 and 252"],a:0,e:"Sections 205 and 206 address provocation in homicide."},
+{q:"What is actus reus?",o:["The motive for an offence","The physical or external element of an offence","The sentence imposed","The accused's previous convictions"],a:1,e:"Actus reus refers to the external or physical element of an offence."},
+{q:"What is mens rea?",o:["The mental element required by an offence","The location of the offence","The victim's medical report","The court's jurisdiction"],a:0,e:"Mens rea refers to the mental element required by the particular offence."},
+{q:"What is factual causation commonly tested by?",o:["The but-for question","The motive test","The character test","The sentencing test"],a:0,e:"The but-for question is a common starting point for factual causation."},
+{q:"Which section addresses defence of person or property?",o:["Section 7","Section 10","Section 17","Section 22"],a:2,e:"Section 17 addresses defence of person or property."},
+{q:"Which section addresses duress or coercion?",o:["Section 12","Section 16","Section 21","Section 30"],a:1,e:"Section 16 addresses duress or coercion."},
+{q:"Which provision addresses mistake of fact?",o:["Section 7","Section 10","Section 17","Section 204"],a:1,e:"Section 10 addresses mistake of fact."},
+{q:"Which provisions address insanity?",o:["Sections 11 and 12","Sections 21 and 22","Sections 247 and 248","Sections 389 and 390"],a:0,e:"Sections 11 and 12 address the presumption of sanity and insanity."},
+{q:"What must be proved in a homicide case concerning causation?",o:["Only that the accused knew the victim","That the accused's unlawful act or omission caused the death","Only that the accused was present","That the victim was wealthy"],a:1,e:"The prosecution must prove the causal connection between the conduct and death."},
+{q:"Does every unlawful killing amount to murder?",o:["Yes","No, the elements of the particular homicide offence must be established","Only if the accused is arrested","Only if the death occurs in public"],a:1,e:"Murder requires proof of its statutory elements, including malice aforethought."},
+{q:"What is the principal issue in wrongful confinement?",o:["Whether property was stolen","Whether a person was wrongfully deprived of freedom of movement","Whether a contract was signed","Whether the victim was injured"],a:1,e:"Wrongful confinement concerns unlawful restriction of a person's liberty."},
+{q:"Which section addresses kidnapping from lawful guardianship?",o:["Section 251","Section 252","Section 260","Section 389"],a:1,e:"Section 252 addresses kidnapping from lawful guardianship."},
+{q:"Which statement about an attempt is correct?",o:["An attempt always requires completion of the offence","Section 389 requires intention and an overt act beginning execution","Planning alone always amounts to an attempt","An attempt cannot exist if the offence becomes impossible"],a:1,e:"Section 389 requires intention, commencement of execution and an overt act, and addresses factual impossibility."},
+{q:"What is the correct approach when a defence is raised?",o:["Ignore it if injury occurred","Consider the legal requirements and evidence","Assume the accused is innocent without analysis","Treat every defence as identical"],a:1,e:"A defence must be assessed according to its legal requirements and the evidence."},
+{q:"Which section addresses assault or battering of a child occasioning actual bodily harm?",o:["Section 248A","Section 200","Section 215","Section 260"],a:0,e:"Section 248A addresses assault or battering of a child occasioning actual bodily harm."},
+{q:"Which provision addresses acts intended to cause grievous harm or prevent arrest?",o:["Section 224","Section 247","Section 260","Section 389"],a:0,e:"Section 224 addresses specified acts with the intentions described in the section."},
+{q:"What is motive?",o:["The reason why a person acted","The physical act","The legal sentence","The victim's injury"],a:0,e:"Motive is the reason behind conduct and is distinct from intention."},
+{q:"Does a serious injury automatically prove attempted murder?",o:["Yes","No, the necessary intention to kill must be proved","Only if a weapon was used","Only if the victim was hospitalised"],a:1,e:"Yanyongo v The People makes clear that an intention to cause grievous harm alone is insufficient for attempted murder."},
+{q:"What is legal causation concerned with?",o:["Whether the accused is popular","Whether the conduct is sufficiently connected to the prohibited result in law","The accused's income","The location of the trial"],a:1,e:"Legal causation examines whether the conduct is sufficiently connected to the result for liability."}
+];
+
+let activeQuestions = [];
+
+function shuffle(array){
+  const copy = array.slice();
+  for(let i=copy.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [copy[i],copy[j]]=[copy[j],copy[i]];
+  }
+  return copy;
+}
+
+function makeQuiz(){
+  activeQuestions = shuffle(questionBank).slice(0,12);
+  const container = document.getElementById("quizContainer");
+  container.innerHTML = "";
+
+  activeQuestions.forEach((q,index)=>{
+    const card = document.createElement("div");
+    card.className = "question";
+    const title = document.createElement("p");
+    title.textContent = (index+1)+". "+q.q;
+    card.appendChild(title);
+
+    const shuffledOptions = shuffle(q.o.map((option,originalIndex)=>({
+      option,
+      originalIndex
+    })));
+
+    shuffledOptions.forEach(item=>{
+      const label = document.createElement("label");
+      label.className = "option";
+      const radio = document.createElement("input");
+      radio.type = "radio";
+      radio.name = "question_"+index;
+      radio.value = item.originalIndex;
+      label.appendChild(radio);
+      label.appendChild(document.createTextNode(item.option));
+      card.appendChild(label);
+    });
+
+    const feedback = document.createElement("div");
+    feedback.className = "feedback";
+    feedback.id = "feedback_"+index;
+    card.appendChild(feedback);
+    container.appendChild(card);
+  });
+
+  document.getElementById("quizResult").style.display="none";
+}
+
+function submitQuiz(){
+  let score=0;
+  let unanswered=0;
+
+  activeQuestions.forEach((q,index)=>{
+    const selected=document.querySelector('input[name="question_'+index+'"]:checked');
+    const feedback=document.getElementById("feedback_"+index);
+
+    if(!selected){
+      unanswered++;
+      feedback.textContent="Not answered. "+q.e;
+      feedback.className="feedback incorrect";
+      return;
+    }
+
+    const answer=Number(selected.value);
+    if(answer===q.a){
+      score++;
+      feedback.textContent="Correct. "+q.e;
+      feedback.className="feedback correct";
+    }else{
+      feedback.textContent="Incorrect. "+q.e;
+      feedback.className="feedback incorrect";
+    }
+  });
+
+  const percentage=Math.round(score/activeQuestions.length*100);
+  const result=document.getElementById("quizResult");
+  result.style.display="block";
+  result.innerHTML=`
+    <h3>Assessment Result</h3>
+    <p><strong>Score:</strong> ${score} / ${activeQuestions.length}</p>
+    <p><strong>Percentage:</strong> ${percentage}%</p>
+    <p><strong>Status:</strong> ${percentage>=50 ? "Recommended pass mark achieved." : "Recommended pass mark not yet achieved. Review the lessons and try again."}</p>
+    ${unanswered ? `<p>${unanswered} question(s) were left unanswered.</p>` : ""}
+  `;
+  result.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
+function resetQuiz(){
+  makeQuiz();
+}
+
+loadProgress();
+renderProgress();
+makeQuiz();
+</script>
+</body>
+</html>

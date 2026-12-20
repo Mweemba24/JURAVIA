@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology Course Assessment | LAWBRIDGE ZAMBIA</title>
+<style>
+:root{--navy:#10243a;--blue:#174d78;--gold:#d6a642;--light:#f3f6fa;--text:#243447;--muted:#687789;--green:#168451;--red:#b83b3b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--text);line-height:1.6}
+header{background:var(--navy);color:white;padding:24px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--gold)}
+header a{color:white;text-decoration:none;border:1px solid #ffffff66;padding:8px 13px;border-radius:6px}
+.container{max-width:1000px;margin:30px auto;padding:0 18px}
+.panel{background:white;border-radius:12px;padding:25px;margin-bottom:20px;box-shadow:0 3px 14px #152c4210}
+h1,h2,h3{color:var(--navy);line-height:1.3}
+h1{font-size:28px;margin:0 0 8px}
+h2{font-size:21px}
+.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.stat{background:#f1f5f9;border-radius:9px;padding:15px;text-align:center}
+.stat strong{display:block;color:var(--blue);font-size:23px}
+input[type=text]{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:7px;font-size:16px;margin:7px 0 15px}
+button{border:0;border-radius:7px;padding:12px 19px;font-size:15px;font-weight:700;cursor:pointer}
+.primary{background:var(--blue);color:white}
+.secondary{background:#e7edf4;color:var(--navy)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.progress-wrap{height:9px;background:#e5eaf0;border-radius:10px;overflow:hidden;margin:12px 0}
+.progress{height:100%;background:var(--gold);width:0;transition:.2s}
+.topline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.question{font-size:19px;font-weight:700;margin:18px 0}
+.option{display:flex;align-items:flex-start;gap:11px;border:1px solid #dce3eb;border-radius:8px;padding:13px;margin:10px 0;cursor:pointer}
+.option:hover{background:#f5f8fb}
+.option input{margin-top:5px;accent-color:var(--blue)}
+.option.selected{border-color:var(--blue);background:#edf4fa}
+.actions{display:flex;justify-content:space-between;gap:10px;margin-top:22px;flex-wrap:wrap}
+.hidden{display:none!important}
+.result-score{font-size:42px;font-weight:800;color:var(--blue)}
+.result-pass{color:var(--green);font-weight:800}
+.result-fail{color:var(--red);font-weight:800}
+.review-item{border-top:1px solid #e5eaf0;padding:14px 0}
+.correct{color:var(--green);font-weight:700}
+.incorrect{color:var(--red);font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e5eaf0}
+th{background:#f1f5f9}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
+@media(max-width:600px){.stats{grid-template-columns:1fr}.panel{padding:18px}h1{font-size:23px}.question{font-size:17px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <a href="psychology-home.html">Course Homepage</a>
+</header>
+
+<main class="container">
+<section class="panel" id="intro">
+  <h1>Psychology Course Assessment</h1>
+  <p class="muted">A comprehensive examination covering all four modules of the introductory Psychology course.</p>
+  <div class="stats">
+    <div class="stat"><strong>32</strong>Questions</div>
+    <div class="stat"><strong>32</strong>Total Marks</div>
+    <div class="stat"><strong>50%</strong>Pass Mark</div>
+  </div>
+  <h2>Examination Instructions</h2>
+  <ul>
+    <li>The examination contains 32 multiple-choice questions.</li>
+    <li>Each question carries one mark.</li>
+    <li>Eight questions will be selected from each of the four modules.</li>
+    <li>Questions and answer options are randomised.</li>
+    <li>You may move backwards and forwards before submitting.</li>
+    <li>Your result will be displayed immediately after submission.</li>
+    <li>You need at least 16 marks out of 32 to pass.</li>
+    <li>Your attempt history is stored on this device.</li>
+  </ul>
+  <label for="studentName"><strong>Student's full name</strong></label>
+  <input type="text" id="studentName" placeholder="Enter your full name" maxlength="80">
+  <button class="primary" id="startBtn" onclick="startExam()">Start Examination</button>
+</section>
+
+<section class="panel hidden" id="exam">
+  <div class="topline">
+    <span id="questionCount">Question 1 of 32</span>
+    <span id="moduleName">Module 1</span>
+  </div>
+  <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+  <div class="question" id="questionText"></div>
+  <div id="options"></div>
+  <div class="actions">
+    <button class="secondary" id="previousBtn" onclick="previousQuestion()">Previous</button>
+    <button class="primary" id="nextBtn" onclick="nextQuestion()">Next</button>
+    <button class="primary hidden" id="submitBtn" onclick="submitExam()">Submit Examination</button>
+  </div>
+  <p class="muted" id="answeredCount"></p>
+</section>
+
+<section class="panel hidden" id="results">
+  <h1>Examination Results</h1>
+  <p id="resultStudent" class="muted"></p>
+  <div class="result-score" id="scoreDisplay">0/32</div>
+  <h2 id="statusDisplay"></h2>
+  <p id="percentageDisplay"></p>
+  <h2>Performance by Module</h2>
+  <div id="moduleBreakdown"></div>
+  <div class="actions">
+    <button class="primary" onclick="toggleReview()">View Answer Review</button>
+    <button class="secondary" onclick="window.print()">Print Results</button>
+    <button class="secondary" onclick="newAttempt()">New Attempt</button>
+  </div>
+  <div id="review" class="hidden">
+    <h2>Answer Review</h2>
+    <p class="muted">Correct answers and your selected answers are shown below.</p>
+    <div id="reviewContent"></div>
+  </div>
+</section>
+
+<section class="panel" id="historyPanel">
+  <h2>Attempt History</h2>
+  <p class="muted">Previous attempts completed on this device.</p>
+  <div id="history"></div>
+  <button class="secondary" onclick="clearHistory()">Clear Attempt History</button>
+</section>
+</main>
+
+<footer>
+  LAWBRIDGE ZAMBIA | Learn the Law. Understand Justice.
+</footer>
+
+<script>
+const PASS_MARK = 50;
+const QUESTIONS_PER_MODULE = 8;
+const TOTAL_QUESTIONS = 32;
+const HISTORY_KEY = "lawbridge_psychology_assessment_history";
+const LAST_SET_KEY = "lawbridge_psychology_last_question_set";
+
+const modules = [
+"Module 1: Introduction, Meaning and Historical Development",
+"Module 2: Schools of Psychology",
+"Module 3: Approaches and Theoretical Perspectives",
+"Module 4: Psychology and Its Relationship with Other Sciences"
+];
+
+/* Each question has four options. The correct answer is stored separately
+   so that answer options can be randomised without changing the correct answer. */
+const bank = [
+// MODULE 1
+{m:0,q:"Which statement best defines modern psychology?",o:["The study of the soul alone","The scientific study of behaviour and mental processes","The study of human emotions only","The study of the brain without behaviour"],a:1},
+{m:0,q:"The Greek word 'psyche' originally means:",o:["Study","Behaviour","Soul","Science"],a:2},
+{m:0,q:"The Greek word 'logos' means:",o:["Study","Mind","Body","Memory"],a:0},
+{m:0,q:"Which of the following is an example of observable behaviour?",o:["Remembering a childhood event","Feeling anxious internally","Thinking about an examination","Speaking to another person"],a:3},
+{m:0,q:"Which of the following is a mental process?",o:["Walking","Remembering","Clapping","Writing"],a:1},
+{m:0,q:"Why did the definition of psychology move away from the study of the soul?",o:["The soul became a biological organ","The soul could not be clearly defined and studied scientifically","Psychologists stopped studying human beings","The mind was no longer considered important"],a:1},
+{m:0,q:"Introspection refers to:",o:["Observing another person's actions","Studying the nervous system","Looking inward at one's own conscious experiences","Measuring physical strength"],a:2},
+{m:0,q:"Who established the first psychology laboratory at the University of Leipzig in 1879?",o:["Sigmund Freud","Wilhelm Wundt","John B. Watson","William McDougall"],a:1},
+{m:0,q:"The establishment of Wundt's laboratory is commonly regarded as:",o:["The beginning of psychology as a separate scientific discipline","The end of philosophical inquiry","The discovery of the unconscious","The beginning of sociology"],a:0},
+{m:0,q:"Which two fields strongly influenced the early development of psychology?",o:["Law and economics","Geography and politics","Philosophy and physiology","Literature and history"],a:2},
+
+// MODULE 2
+{m:1,q:"A school of psychology is best understood as:",o:["A physical institution where students study","A group of psychologists sharing a particular explanation of behaviour and mental processes","A medical treatment centre","A system for measuring intelligence only"],a:1},
+{m:1,q:"Which school is particularly associated with the study of the basic elements of conscious experience?",o:["Structuralism","Behaviourism","Humanistic psychology","Biological psychology"],a:0},
+{m:1,q:"Functionalism was mainly concerned with:",o:["The structure of the unconscious mind","How mental processes and behaviour help an organism adapt to its environment","The rejection of all scientific methods","The study of language alone"],a:1},
+{m:1,q:"Gestalt psychology emphasises that:",o:["Behaviour is entirely controlled by rewards","The mind is best understood as a collection of unrelated parts","The whole experience is different from merely adding its separate parts","Only unconscious thoughts matter"],a:2},
+{m:1,q:"Which school focuses mainly on observable behaviour?",o:["Psychoanalysis","Behaviourism","Structuralism","Humanistic psychology"],a:1},
+{m:1,q:"Who is most closely associated with psychoanalysis?",o:["Carl Rogers","John B. Watson","Sigmund Freud","Wilhelm Wundt"],a:2},
+{m:1,q:"Humanistic psychology places particular emphasis on:",o:["Human potential, personal growth and self-determination","Reflexes alone","The rejection of personal experience","Unconscious conflict as the only cause of behaviour"],a:0},
+{m:1,q:"Abraham Maslow is associated with:",o:["Classical conditioning","The hierarchy of needs","Introspection","The Gestalt principles"],a:1},
+{m:1,q:"Cognitive psychology studies:",o:["Only visible body movements","Only inherited physical characteristics","Mental processes such as memory, perception and problem-solving","The structure of society alone"],a:2},
+{m:1,q:"An eclectic approach in psychology means:",o:["Rejecting every existing school","Using ideas from different approaches where appropriate","Accepting only psychoanalysis","Studying behaviour without research"],a:1},
+
+// MODULE 3
+{m:2,q:"In psychology, a theoretical perspective refers to:",o:["A particular framework of assumptions used to explain behaviour","A list of psychological laboratories","A medical diagnosis","A person's educational qualification"],a:0},
+{m:2,q:"The behavioural perspective mainly examines the relationship between:",o:["Dreams and unconscious wishes","Environmental stimuli and observable responses","Social class and political power only","Brain size and intelligence only"],a:1},
+{m:2,q:"Classical conditioning involves learning through:",o:["Association between stimuli","Personal reflection alone","Biological inheritance only","Free choice without experience"],a:0},
+{m:2,q:"Who is associated with classical conditioning experiments involving dogs?",o:["B. F. Skinner","Albert Bandura","Ivan Pavlov","Carl Rogers"],a:2},
+{m:2,q:"Operant conditioning is learning through:",o:["The consequences of behaviour","The interpretation of dreams","The structure of society","Introspection alone"],a:0},
+{m:2,q:"Which psychologist is strongly associated with operant conditioning?",o:["Wilhelm Wundt","B. F. Skinner","Jean Piaget","Abraham Maslow"],a:1},
+{m:2,q:"Social learning theory emphasises learning through:",o:["Observation and imitation of other people","Dream interpretation only","The study of reflexes only","Biological processes without experience"],a:0},
+{m:2,q:"Albert Bandura is associated with which experiment?",o:["The Little Albert experiment","The Bobo doll experiment","The Stanford prison experiment","The Milgram obedience experiment"],a:1},
+{m:2,q:"The cognitive perspective focuses on:",o:["Memory, attention, perception and thinking","Observable behaviour only","Unconscious impulses only","Hormones without mental processes"],a:0},
+{m:2,q:"The biological perspective explains behaviour by examining:",o:["The brain, nervous system, genes and hormones","Rewards and punishments only","Language and culture alone","Personal goals without physical processes"],a:0},
+
+// MODULE 4
+{m:3,q:"Psychology is related to sociology because both fields study:",o:["Human beings and aspects of their behaviour","Chemical reactions only","The movement of planets","The structure of rocks"],a:0},
+{m:3,q:"Sociology mainly focuses on:",o:["Individual brain cells","Society, social relationships and groups","The chemical composition of blood","The functioning of the eye only"],a:1},
+{m:3,q:"Biology contributes to psychology by helping explain:",o:["How living organisms and bodily systems influence behaviour","The rules of grammar","The organisation of courts","The history of political parties"],a:0},
+{m:3,q:"Physiology is especially relevant to psychology because it studies:",o:["The functions of living organisms and their body parts","The history of language","The structure of government","The classification of legal offences"],a:0},
+{m:3,q:"The relationship between psychology and physical sciences is useful in studying:",o:["Physical processes and measurable phenomena relevant to behaviour","Only cultural traditions","Only moral principles","The organisation of social institutions"],a:0},
+{m:3,q:"Logic is relevant to psychology because it helps with:",o:["Reasoning and the evaluation of arguments","The measurement of blood pressure only","The study of body organs only","The classification of plants"],a:0},
+{m:3,q:"Philosophy contributed to psychology through questions about:",o:["The mind, knowledge and the relationship between mind and body","The chemical structure of medicines only","The movement of weather systems","The classification of animals only"],a:0},
+{m:3,q:"Psychology and education are related because psychological knowledge can help explain:",o:["How people learn and how teaching may support learning","How to construct roads","How to interpret statutes","How to predict rainfall"],a:0},
+{m:3,q:"A teacher using knowledge of memory and attention to improve a lesson is applying:",o:["Psychology to education","Astronomy to education","Geology to education","Political science to education"],a:0},
+{m:3,q:"Which statement best describes the relationship between psychology and other sciences?",o:["Psychology has no connection with other fields","Psychology can draw on other sciences to understand behaviour and mental processes","Psychology has replaced all other sciences","Other sciences cannot contribute to psychology"],a:1}
+];
+
+let examQuestions = [];
+let answers = [];
+let current = 0;
+let student = "";
+let submitted = false;
+let latestResult = null;
+
+function shuffle(array){
+  const copy = [...array];
+  for(let i=copy.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [copy[i],copy[j]]=[copy[j],copy[i]];
+  }
+  return copy;
+}
+
+function makeQuestionSet(){
+  let selected = [];
+  for(let m=0;m<4;m++){
+    const group = shuffle(bank.filter(q=>q.m===m)).slice(0,QUESTIONS_PER_MODULE);
+    selected = selected.concat(group);
+  }
+  selected = shuffle(selected);
+
+  // Avoid repeating the exact same question set in consecutive attempts.
+  const previous = localStorage.getItem(LAST_SET_KEY);
+  let signature = selected.map(q=>bank.indexOf(q)).sort((a,b)=>a-b).join(",");
+  let tries = 0;
+  while(signature===previous && tries<20){
+    selected = [];
+    for(let m=0;m<4;m++){
+      selected = selected.concat(shuffle(bank.filter(q=>q.m===m)).slice(0,QUESTIONS_PER_MODULE));
+    }
+    selected = shuffle(selected);
+    signature = selected.map(q=>bank.indexOf(q)).sort((a,b)=>a-b).join(",");
+    tries++;
+  }
+  localStorage.setItem(LAST_SET_KEY,signature);
+
+  return selected.map(q=>{
+    const optionObjects = q.o.map((text,index)=>({text,correct:index===q.a}));
+    return {...q, options:shuffle(optionObjects)};
+  });
+}
+
+function startExam(){
+  const name = document.getElementById("studentName").value.trim();
+  if(!name){
+    alert("Please enter your full name before starting.");
+    return;
+  }
+  student=name;
+  examQuestions=makeQuestionSet();
+  answers=Array(TOTAL_QUESTIONS).fill(null);
+  current=0;
+  submitted=false;
+  document.getElementById("intro").classList.add("hidden");
+  document.getElementById("historyPanel").classList.add("hidden");
+  document.getElementById("exam").classList.remove("hidden");
+  showQuestion();
+}
+
+function showQuestion(){
+  const q=examQuestions[current];
+  document.getElementById("questionCount").textContent=`Question ${current+1} of ${TOTAL_QUESTIONS}`;
+  document.getElementById("moduleName").textContent=modules[q.m];
+  document.getElementById("questionText").textContent=q.q;
+  document.getElementById("progress").style.width=((current+1)/TOTAL_QUESTIONS*100)+"%";
+  const options=document.getElementById("options");
+  options.innerHTML="";
+  q.options.forEach((option,index)=>{
+    const label=document.createElement("label");
+    label.className="option"+(answers[current]===index?" selected":"");
+    const radio=document.createElement("input");
+    radio.type="radio";
+    radio.name="answer";
+    radio.checked=answers[current]===index;
+    radio.addEventListener("change",()=>{
+      answers[current]=index;
+      showQuestion();
+    });
+    const span=document.createElement("span");
+    span.textContent=String.fromCharCode(65+index)+". "+option.text;
+    label.append(radio,span);
+    options.appendChild(label);
+  });
+  document.getElementById("previousBtn").disabled=current===0;
+  document.getElementById("nextBtn").classList.toggle("hidden",current===TOTAL_QUESTIONS-1);
+  document.getElementById("submitBtn").classList.toggle("hidden",current!==TOTAL_QUESTIONS-1);
+  const count=answers.filter(a=>a!==null).length;
+  document.getElementById("answeredCount").textContent=`Answered: ${count} of ${TOTAL_QUESTIONS}`;
+}
+
+function previousQuestion(){
+  if(current>0){current--;showQuestion();}
+}
+function nextQuestion(){
+  if(current<TOTAL_QUESTIONS-1){current++;showQuestion();}
+}
+
+function submitExam(){
+  const unanswered=answers.filter(a=>a===null).length;
+  if(unanswered>0 && !confirm(`You have ${unanswered} unanswered question(s). Submit anyway?`))return;
+
+  let score=0;
+  const moduleScores=[0,0,0,0];
+  const moduleTotals=[0,0,0,0];
+
+  examQuestions.forEach((q,i)=>{
+    moduleTotals[q.m]++;
+    if(answers[i]!==null && q.options[answers[i]].correct){
+      score++;
+      moduleScores[q.m]++;
+    }
+  });
+
+  const percentage=Math.round(score/TOTAL_QUESTIONS*100);
+  const passed=percentage>=PASS_MARK;
+  latestResult={student,score,percentage,passed,moduleScores,moduleTotals,date:new Date().toLocaleString()};
+  saveAttempt(latestResult);
+  showResults();
+}
+
+function saveAttempt(result){
+  const history=JSON.parse(localStorage.getItem(HISTORY_KEY)||"[]");
+  history.unshift(result);
+  localStorage.setItem(HISTORY_KEY,JSON.stringify(history.slice(0,30)));
+}
+
+function showResults(){
+  submitted=true;
+  document.getElementById("exam").classList.add("hidden");
+  document.getElementById("results").classList.remove("hidden");
+  document.getElementById("resultStudent").textContent=`Student: ${latestResult.student} | Date: ${latestResult.date}`;
+  document.getElementById("scoreDisplay").textContent=`${latestResult.score}/${TOTAL_QUESTIONS}`;
+  document.getElementById("statusDisplay").textContent=latestResult.passed?"PASSED":"NOT PASSED";
+  document.getElementById("statusDisplay").className=latestResult.passed?"result-pass":"result-fail";
+  document.getElementById("percentageDisplay").textContent=`Percentage: ${latestResult.percentage}% | Pass mark: ${PASS_MARK}%`;
+  const breakdown=document.getElementById("moduleBreakdown");
+  breakdown.innerHTML="";
+  modules.forEach((name,i)=>{
+    const p=document.createElement("p");
+    p.textContent=`${name}: ${latestResult.moduleScores[i]} out of ${latestResult.moduleTotals[i]}`;
+    breakdown.appendChild(p);
+  });
+  buildReview();
+  renderHistory();
+}
+
+function buildReview(){
+  const area=document.getElementById("reviewContent");
+  area.innerHTML="";
+  examQuestions.forEach((q,i)=>{
+    const item=document.createElement("div");
+    item.className="review-item";
+    const heading=document.createElement("strong");
+    heading.textContent=`${i+1}. ${q.q}`;
+    const module=document.createElement("p");
+    module.className="muted";
+    module.textContent=modules[q.m];
+    const your=document.createElement("p");
+    const selected=answers[i]===null?"Not answered":q.options[answers[i]].text;
+    const correct=q.options.find(o=>o.correct).text;
+    const isCorrect=answers[i]!==null && q.options[answers[i]].correct;
+    your.className=isCorrect?"correct":"incorrect";
+    your.textContent=`Your answer: ${selected} ${isCorrect?"— Correct":"— Incorrect"}`;
+    const answer=document.createElement("p");
+    answer.className="correct";
+    answer.textContent=`Correct answer: ${correct}`;
+    item.append(heading,module,your,answer);
+    area.appendChild(item);
+  });
+}
+
+function toggleReview(){
+  document.getElementById("review").classList.toggle("hidden");
+}
+
+function renderHistory(){
+  const history=JSON.parse(localStorage.getItem(HISTORY_KEY)||"[]");
+  const area=document.getElementById("history");
+  if(!history.length){
+    area.textContent="No attempts have been recorded on this device.";
+    return;
+  }
+  const table=document.createElement("table");
+  const thead=document.createElement("thead");
+  thead.innerHTML="<tr><th>Student</th><th>Score</th><th>Percentage</th><th>Result</th><th>Date</th></tr>";
+  table.appendChild(thead);
+  const tbody=document.createElement("tbody");
+  history.forEach(attempt=>{
+    const tr=document.createElement("tr");
+    [attempt.student,`${attempt.score}/32`,`${attempt.percentage}%`,attempt.passed?"Passed":"Not passed",attempt.date].forEach(value=>{
+      const td=document.createElement("td");
+      td.textContent=value;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  area.innerHTML="";
+  area.appendChild(table);
+}
+
+function clearHistory(){
+  if(confirm("Are you sure you want to clear all Psychology assessment attempts on this device?")){
+    localStorage.removeItem(HISTORY_KEY);
+    renderHistory();
+  }
+}
+
+function newAttempt(){
+  document.getElementById("results").classList.add("hidden");
+  document.getElementById("intro").classList.remove("hidden");
+  document.getElementById("historyPanel").classList.remove("hidden");
+  document.getElementById("studentName").value=student;
+  document.getElementById("review").classList.add("hidden");
+  renderHistory();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+renderHistory();
+</script>
+</body>
+</html>

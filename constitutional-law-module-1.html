@@ -1,0 +1,1295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+
+<title>Module 1: Introduction to Constitutional Law | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#192b4c;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --border:#e2e7ef;
+  --green:#23845b;
+  --red:#b83c3c;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:17px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.brand {
+  font-size:19px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.brand span {
+  color:var(--gold);
+}
+
+header a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+
+header a:hover {
+  color:var(--gold);
+}
+
+.hero {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:48px 7%;
+}
+
+.hero-inner {
+  max-width:900px;
+  margin:auto;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font-size:clamp(29px,5vw,42px);
+  line-height:1.2;
+  margin:12px 0;
+}
+
+.hero p {
+  color:#dce3ef;
+  max-width:750px;
+}
+
+.container {
+  width:88%;
+  max-width:1050px;
+  margin:35px auto 60px;
+}
+
+.layout {
+  display:grid;
+  grid-template-columns:250px minmax(0,1fr);
+  gap:25px;
+  align-items:start;
+}
+
+.sidebar {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:20px;
+  position:sticky;
+  top:20px;
+}
+
+.sidebar h3 {
+  color:var(--navy);
+  font-size:15px;
+  margin-bottom:12px;
+}
+
+.sidebar a {
+  display:block;
+  color:var(--muted);
+  font-size:13px;
+  text-decoration:none;
+  padding:8px 0;
+  border-bottom:1px solid #f0f2f6;
+}
+
+.sidebar a:hover {
+  color:#a47b2c;
+}
+
+.lesson {
+  min-width:0;
+}
+
+.lesson-section {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:27px;
+  margin-bottom:20px;
+  scroll-margin-top:20px;
+}
+
+.lesson-section h2 {
+  color:var(--navy);
+  font-size:22px;
+  margin-bottom:14px;
+  line-height:1.35;
+}
+
+.lesson-section h3 {
+  color:var(--navy2);
+  font-size:17px;
+  margin:20px 0 8px;
+}
+
+.lesson-section p {
+  margin-bottom:13px;
+  font-size:14px;
+}
+
+.lesson-section ul,
+.lesson-section ol {
+  padding-left:23px;
+  margin:10px 0 16px;
+}
+
+.lesson-section li {
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+.callout {
+  background:#f8f4e9;
+  border-left:4px solid var(--gold);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+
+.example {
+  background:#f0f4fa;
+  border-left:4px solid var(--navy2);
+  padding:17px;
+  border-radius:5px;
+  margin:18px 0;
+  font-size:14px;
+}
+
+.definition {
+  background:#f6f7fa;
+  padding:16px;
+  border-radius:7px;
+  margin:15px 0;
+  font-size:14px;
+}
+
+.tag {
+  display:inline-block;
+  color:#8a6826;
+  background:#fbf3df;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.objectives {
+  background:#f3f7f5;
+  border:1px solid #dcebe2;
+  padding:18px;
+  border-radius:8px;
+}
+
+.objectives h3 {
+  margin-top:0;
+  color:var(--green);
+}
+
+.quiz-question {
+  padding:18px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.quiz-question:last-child {
+  border-bottom:none;
+}
+
+.quiz-question p {
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.option {
+  display:block;
+  padding:8px 10px;
+  margin:6px 0;
+  background:#f7f8fb;
+  border:1px solid var(--border);
+  border-radius:6px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.option:hover {
+  border-color:var(--gold);
+}
+
+.option input {
+  margin-right:8px;
+}
+
+.feedback {
+  font-size:13px;
+  margin-top:8px;
+  font-weight:bold;
+}
+
+.correct {
+  color:var(--green);
+}
+
+.incorrect {
+  color:var(--red);
+}
+
+.action-button {
+  border:none;
+  background:var(--navy);
+  color:white;
+  padding:12px 20px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:14px;
+  margin-top:12px;
+}
+
+.action-button:hover {
+  background:var(--navy2);
+}
+
+.complete-button {
+  background:var(--green);
+}
+
+.complete-button:hover {
+  background:#176b48;
+}
+
+.result {
+  display:none;
+  background:#f0f7f2;
+  border:1px solid #cfe5d5;
+  border-radius:8px;
+  padding:17px;
+  margin-top:18px;
+}
+
+.navigation {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+.navigation a {
+  display:inline-block;
+  text-decoration:none;
+  background:var(--navy);
+  color:white;
+  padding:11px 17px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.navigation a:hover {
+  background:var(--navy2);
+}
+
+.completion-area {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:25px;
+  text-align:center;
+  margin-top:20px;
+}
+
+.completion-area h2 {
+  color:var(--navy);
+  margin-bottom:8px;
+}
+
+.completion-area p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+footer {
+  background:var(--navy);
+  color:#dce3ef;
+  text-align:center;
+  padding:25px;
+  font-size:13px;
+}
+
+footer span {
+  color:var(--gold);
+}
+
+@media(max-width:800px) {
+  .layout {
+    grid-template-columns:1fr;
+  }
+
+  .sidebar {
+    position:static;
+  }
+
+  .sidebar nav {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:0 15px;
+  }
+
+  .container {
+    width:92%;
+  }
+
+  .lesson-section {
+    padding:21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <a href="constitutional-law-home.html">← Back to Course</a>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Constitutional Law • First Year</div>
+    <h1>Module 1: Introduction to Constitutional Law</h1>
+    <p>
+      An introduction to the meaning, nature, characteristics,
+      scope and functions of constitutions and Constitutional Law.
+    </p>
+  </div>
+</section>
+
+<main class="container">
+
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <nav>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#meaning">Meaning of a Constitution</a>
+    <a href="#definitions">Definitions</a>
+    <a href="#nature">Nature of a Constitution</a>
+    <a href="#characteristics">Characteristics</a>
+    <a href="#scope">Scope of Constitutional Law</a>
+    <a href="#functions">Functions of a Constitution</a>
+    <a href="#zambia">Zambian Context</a>
+    <a href="#relationship">Constitution and Constitutional Law</a>
+    <a href="#summary">Module Summary</a>
+    <a href="#revision">Revision Questions</a>
+    <a href="#quiz">Knowledge Check</a>
+  </nav>
+</aside>
+
+<div class="lesson">
+
+<section class="lesson-section" id="objectives">
+  <span class="tag">Start Here</span>
+  <h2>Learning Objectives</h2>
+
+  <div class="objectives">
+    <h3>By the end of this module, you should be able to:</h3>
+    <ul>
+      <li>Explain the meaning of a constitution.</li>
+      <li>Describe the meaning and importance of Constitutional Law.</li>
+      <li>Identify the main characteristics of a constitution.</li>
+      <li>Explain the nature and scope of Constitutional Law.</li>
+      <li>Discuss the major functions performed by a constitution.</li>
+      <li>Relate constitutional principles to the Zambian legal system.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lesson-section" id="introduction">
+  <span class="tag">Topic 1</span>
+  <h2>1. Introduction to Constitutional Law</h2>
+
+  <p>
+    Every organised state requires rules that establish how public
+    authority is created, exercised and controlled. A country needs
+    institutions through which decisions are made, laws are passed,
+    disputes are resolved and public affairs are managed.
+  </p>
+
+  <p>
+    These arrangements cannot depend entirely on the personal wishes
+    of political leaders. There must be recognised legal rules that
+    guide government and define the relationship between the state
+    and the people.
+  </p>
+
+  <p>
+    Constitutional Law studies these rules and principles. It examines
+    the structure of government, the powers of public institutions,
+    the limits placed on those powers and the rights and responsibilities
+    recognised within a constitutional system.
+  </p>
+
+  <div class="callout">
+    <strong>Key idea:</strong> Constitutional Law is concerned with
+    how a state is governed and how public power is organised,
+    exercised and controlled.
+  </div>
+</section>
+
+<section class="lesson-section" id="meaning">
+  <span class="tag">Topic 2</span>
+  <h2>2. Meaning of a Constitution</h2>
+
+  <p>
+    A constitution is the fundamental body of rules and principles
+    through which a state is governed. It establishes the main
+    institutions of government, explains their powers, provides
+    limits on the exercise of public authority and sets out important
+    principles upon which the state operates.
+  </p>
+
+  <p>
+    A constitution provides the legal foundation for government.
+    It explains how public offices are established, how leaders
+    obtain authority and how the different institutions of the
+    state relate to one another.
+  </p>
+
+  <p>
+    A constitution may also recognise fundamental rights and freedoms,
+    provide procedures for resolving constitutional disputes and
+    establish how constitutional changes may be made.
+  </p>
+
+  <div class="definition">
+    <strong>Working definition:</strong> A constitution is the
+    fundamental legal and political framework that establishes
+    and regulates the government of a state and defines the
+    relationship between public authority and the people.
+  </div>
+
+  <h3>Why does a country need a constitution?</h3>
+
+  <ul>
+    <li>To establish the institutions of government.</li>
+    <li>To explain the powers and responsibilities of those institutions.</li>
+    <li>To prevent public power from being exercised without legal limits.</li>
+    <li>To provide a framework for protecting rights and freedoms.</li>
+    <li>To promote stability and continuity in government.</li>
+    <li>To provide rules for resolving disputes concerning public authority.</li>
+  </ul>
+
+  <div class="example">
+    <strong>Example:</strong> In Zambia, the Constitution establishes
+    the framework within which the Executive, Legislature and Judiciary
+    operate. These institutions exercise different constitutional
+    responsibilities.
+  </div>
+</section>
+
+<section class="lesson-section" id="definitions">
+  <span class="tag">Topic 3</span>
+  <h2>3. Academic Definitions of a Constitution</h2>
+
+  <p>
+    Different constitutional scholars and political thinkers have
+    explained the meaning of a constitution from different perspectives.
+    Their definitions help students understand that a constitution
+    is more than a document containing legal rules.
+  </p>
+
+  <h3>K. C. Wheare</h3>
+
+  <p>
+    K. C. Wheare explains a constitution as the body of rules
+    governing the government of a country. His approach emphasises
+    the rules that establish and regulate government.
+  </p>
+
+  <p>
+    This understanding shows that a constitution deals with the
+    organisation of public institutions and the manner in which
+    governmental authority is exercised.
+  </p>
+
+  <h3>Aristotle</h3>
+
+  <p>
+    Aristotle examined constitutions by looking at how political
+    authority was organised and how a state was governed. His
+    approach connects the constitution with the organisation
+    of political offices and the distribution of power.
+  </p>
+
+  <h3>Thomas Paine</h3>
+
+  <p>
+    Thomas Paine emphasised that a constitution is not simply
+    the act of government. It is the body of principles and
+    arrangements that establishes the government and provides
+    the basis upon which it operates.
+  </p>
+
+  <h3>Understanding the different definitions</h3>
+
+  <p>
+    Although these thinkers approached the subject differently,
+    their ideas demonstrate that a constitution provides the
+    foundation upon which government is established and regulated.
+  </p>
+
+  <div class="callout">
+    <strong>Study note:</strong> When discussing academic definitions
+    in an examination, explain the central idea behind each definition
+    rather than simply listing the names of scholars.
+  </div>
+</section>
+
+<section class="lesson-section" id="nature">
+  <span class="tag">Topic 4</span>
+  <h2>4. Nature of a Constitution</h2>
+
+  <p>
+    The nature of a constitution refers to its fundamental character
+    and the way it operates within a state. A constitution has
+    legal, political and institutional dimensions.
+  </p>
+
+  <h3>4.1 A constitution is a legal framework</h3>
+
+  <p>
+    A constitution contains rules that have legal significance.
+    It establishes public institutions and regulates the exercise
+    of their authority. Where the constitution is supreme, ordinary
+    laws and government actions must conform to it.
+  </p>
+
+  <h3>4.2 A constitution is a political framework</h3>
+
+  <p>
+    A constitution organises political authority. It provides
+    arrangements for choosing leaders, exercising governmental
+    power and managing public affairs.
+  </p>
+
+  <h3>4.3 A constitution is an institutional framework</h3>
+
+  <p>
+    A constitution establishes or recognises important institutions
+    of the state. It determines their responsibilities and provides
+    rules governing their relationship.
+  </p>
+
+  <h3>4.4 A constitution is a framework for limiting power</h3>
+
+  <p>
+    Government institutions are not expected to exercise unlimited
+    authority. Constitutional rules provide boundaries within which
+    public power must be exercised.
+  </p>
+
+  <h3>4.5 A constitution reflects national values</h3>
+
+  <p>
+    Constitutions may express the fundamental values, aspirations
+    and principles that a country seeks to uphold. These may include
+    democracy, justice, equality, national unity and respect for
+    human rights.
+  </p>
+</section>
+
+<section class="lesson-section" id="characteristics">
+  <span class="tag">Topic 5</span>
+  <h2>5. Characteristics of a Constitution</h2>
+
+  <p>
+    Constitutions differ from one country to another, but many
+    contain common features. The following are important
+    characteristics of a constitution.
+  </p>
+
+  <h3>5.1 It establishes government institutions</h3>
+
+  <p>
+    A constitution provides for the establishment or recognition
+    of institutions responsible for governing the country. These
+    may include the Executive, Legislature and Judiciary.
+  </p>
+
+  <h3>5.2 It distributes governmental powers</h3>
+
+  <p>
+    A constitution identifies the powers and responsibilities of
+    different institutions. This helps prevent confusion about
+    which institution is legally responsible for a particular function.
+  </p>
+
+  <h3>5.3 It limits governmental authority</h3>
+
+  <p>
+    A constitution establishes legal restrictions on public power.
+    Government officials are required to act within the authority
+    given to them by law.
+  </p>
+
+  <h3>5.4 It provides for fundamental rights</h3>
+
+  <p>
+    Many constitutions recognise rights and freedoms belonging
+    to individuals. These may include equality, liberty, freedom
+    of expression and protection of the law.
+  </p>
+
+  <h3>5.5 It provides procedures for constitutional change</h3>
+
+  <p>
+    A constitution normally provides a procedure through which
+    its provisions may be amended. This allows the constitutional
+    system to respond to changing circumstances while maintaining
+    legal order.
+  </p>
+
+  <h3>5.6 It provides continuity and stability</h3>
+
+  <p>
+    A constitution provides a continuing framework for government.
+    Political leaders may change, but the institutions and legal
+    arrangements of the state continue to operate.
+  </p>
+
+  <h3>5.7 It regulates the relationship between the state and citizens</h3>
+
+  <p>
+    A constitution may define the rights of individuals and the
+    responsibilities of public institutions towards the people.
+    It also provides a framework for participation in public affairs.
+  </p>
+</section>
+
+<section class="lesson-section" id="scope">
+  <span class="tag">Topic 6</span>
+  <h2>6. Scope of Constitutional Law</h2>
+
+  <p>
+    The scope of Constitutional Law refers to the range of subjects
+    and legal questions studied under this area of law. It is a
+    broad subject because it deals with the organisation and
+    exercise of public authority.
+  </p>
+
+  <h3>6.1 Structure of government</h3>
+
+  <p>
+    Constitutional Law examines the institutions responsible
+    for governing a state and the way they are organised.
+  </p>
+
+  <h3>6.2 Distribution of governmental powers</h3>
+
+  <p>
+    It examines how powers are allocated among public institutions
+    and the legal limits within which those powers must be exercised.
+  </p>
+
+  <h3>6.3 Fundamental rights and freedoms</h3>
+
+  <p>
+    It considers the rights recognised by the constitution,
+    the circumstances in which they may be limited and the
+    legal mechanisms available for their protection.
+  </p>
+
+  <h3>6.4 Constitutional interpretation</h3>
+
+  <p>
+    Constitutional Law examines how courts and other relevant
+    institutions interpret constitutional provisions when
+    questions about their meaning arise.
+  </p>
+
+  <h3>6.5 Constitutional amendments</h3>
+
+  <p>
+    It studies the procedures through which a constitution
+    may be changed and the legal requirements that must
+    be followed when making amendments.
+  </p>
+
+  <h3>6.6 Constitutional disputes</h3>
+
+  <p>
+    It considers disputes concerning the powers of public
+    institutions, the meaning of constitutional provisions
+    and compliance with constitutional requirements.
+  </p>
+
+  <h3>6.7 The relationship between citizens and the state</h3>
+
+  <p>
+    It examines how constitutional rules regulate the relationship
+    between individuals and government, including the protection
+    of rights and the responsibilities of public institutions.
+  </p>
+</section>
+
+<section class="lesson-section" id="functions">
+  <span class="tag">Topic 7</span>
+  <h2>7. Functions of a Constitution</h2>
+
+  <p>
+    A constitution performs several important functions in a
+    state. These functions explain why constitutions are central
+    to constitutional government.
+  </p>
+
+  <h3>7.1 Establishing government</h3>
+
+  <p>
+    A constitution provides the legal foundation for the creation
+    and operation of government institutions. It identifies the
+    main organs of government and provides for their responsibilities.
+  </p>
+
+  <h3>7.2 Conferring governmental powers</h3>
+
+  <p>
+    A constitution gives public institutions the authority to
+    perform particular functions. For example, it provides the
+    framework for legislative, executive and judicial authority.
+  </p>
+
+  <h3>7.3 Limiting governmental powers</h3>
+
+  <p>
+    A constitution prevents government institutions from exercising
+    authority without legal boundaries. It requires public officials
+    to act according to constitutional rules.
+  </p>
+
+  <h3>7.4 Protecting fundamental rights</h3>
+
+  <p>
+    A constitution may recognise rights and freedoms and provide
+    legal protection against unlawful interference with those rights.
+  </p>
+
+  <h3>7.5 Providing legitimacy to government</h3>
+
+  <p>
+    A constitution provides a recognised legal framework through
+    which public institutions obtain and exercise authority.
+    It helps establish the lawful basis of government.
+  </p>
+
+  <h3>7.6 Promoting national unity</h3>
+
+  <p>
+    A constitution can provide common principles and institutions
+    that bring citizens together despite differences in language,
+    culture, religion or political opinion.
+  </p>
+
+  <h3>7.7 Providing mechanisms for resolving disputes</h3>
+
+  <p>
+    Constitutional rules help determine how disagreements about
+    public authority and constitutional responsibilities should
+    be resolved.
+  </p>
+
+  <h3>7.8 Promoting political stability</h3>
+
+  <p>
+    By providing established procedures for leadership, elections,
+    institutional responsibilities and constitutional change,
+    a constitution helps reduce uncertainty in the governance
+    of a country.
+  </p>
+
+  <div class="example">
+    <strong>Illustration:</strong> If two public institutions
+    disagree about the extent of their constitutional powers,
+    constitutional rules provide a legal framework for resolving
+    the disagreement.
+  </div>
+</section>
+
+<section class="lesson-section" id="zambia">
+  <span class="tag">Zambian Application</span>
+  <h2>8. The Constitution in the Zambian Context</h2>
+
+  <p>
+    Zambia has a written Constitution that provides the fundamental
+    legal framework for the governance of the Republic.
+  </p>
+
+  <p>
+    The Constitution of Zambia has undergone amendments over time.
+    For introductory study, students should pay particular attention
+    to the Constitution of Zambia Act No. 1 of 2016 and the
+    Constitution of Zambia (Amendment) Act No. 2 of 2016, while
+    checking subsequent amendments when dealing with current law.
+  </p>
+
+  <h3>8.1 Constitutional supremacy</h3>
+
+  <p>
+    Article 1 of the Constitution, as substituted by the
+    2016 amendment, establishes the supremacy of the Constitution.
+    It provides that the Constitution is the supreme law of the
+    Republic of Zambia.
+  </p>
+
+  <p>
+    It further provides that written law, customary law and
+    customary practice inconsistent with the Constitution are
+    void to the extent of the inconsistency.
+  </p>
+
+  <h3>8.2 The Constitution binds public institutions and individuals</h3>
+
+  <p>
+    Article 1 also provides that the Constitution binds all
+    persons in Zambia, State organs and State institutions.
+    This demonstrates that constitutional obligations are
+    not limited to political leaders.
+  </p>
+
+  <h3>8.3 Defence of the Constitution</h3>
+
+  <p>
+    Article 2 recognises that every person has a right and duty
+    to defend the Constitution and to resist or prevent unlawful
+    attempts to overthrow, suspend or illegally abrogate it.
+  </p>
+
+  <div class="callout">
+    <strong>Important legal point:</strong> Article 1 establishes
+    constitutional supremacy. Therefore, an ordinary law or
+    customary practice cannot validly operate in a manner
+    inconsistent with the Constitution.
+  </div>
+
+  <p>
+    These provisions demonstrate that the Zambian Constitution
+    is not merely a description of government institutions.
+    It is a legally binding framework that regulates public
+    authority and the conduct of persons and institutions.
+  </p>
+
+  <p>
+    <strong>Primary legal reading:</strong>
+    <a href="https://zambialii.org/akn/zm/act/2016/1/eng@2016-01-05"
+       target="_blank" rel="noopener">
+      Constitution of Zambia Act No. 1 of 2016
+    </a>
+    and
+    <a href="https://zambialii.org/akn/zm/act/2016/2/eng@2016-01-05"
+       target="_blank" rel="noopener">
+      Constitution of Zambia (Amendment) Act No. 2 of 2016
+    </a>.
+  </p>
+</section>
+
+<section class="lesson-section" id="relationship">
+  <span class="tag">Topic 8</span>
+  <h2>9. Difference Between a Constitution and Constitutional Law</h2>
+
+  <p>
+    The terms Constitution and Constitutional Law are closely
+    related, but they do not mean exactly the same thing.
+  </p>
+
+  <h3>Constitution</h3>
+
+  <p>
+    A constitution refers to the fundamental body of rules and
+    principles that establishes and regulates the government
+    of a state.
+  </p>
+
+  <h3>Constitutional Law</h3>
+
+  <p>
+    Constitutional Law refers to the area of law that studies,
+    explains and applies constitutional rules and principles.
+    It includes the interpretation of constitutional provisions,
+    the exercise of governmental powers and the protection
+    of constitutional rights.
+  </p>
+
+  <div class="example">
+    <strong>Example:</strong> Article 1 of the Constitution of
+    Zambia is a constitutional provision. The study of its
+    meaning, application and legal consequences forms part
+    of Constitutional Law.
+  </div>
+
+  <p>
+    In simple terms, the Constitution provides the fundamental
+    rules, while Constitutional Law is the field of law concerned
+    with understanding and applying those rules.
+  </p>
+</section>
+
+<section class="lesson-section" id="summary">
+  <span class="tag">Revision Summary</span>
+  <h2>10. Module Summary</h2>
+
+  <p>
+    This module introduced the basic meaning and importance of
+    Constitutional Law. A constitution is the fundamental
+    framework through which a state is governed.
+  </p>
+
+  <p>
+    It establishes public institutions, distributes governmental
+    powers, limits the exercise of authority and may recognise
+    fundamental rights and freedoms.
+  </p>
+
+  <p>
+    Constitutional Law studies the rules and principles that
+    regulate constitutional government. Its scope includes
+    government institutions, constitutional powers, rights,
+    constitutional interpretation, amendments and disputes.
+  </p>
+
+  <p>
+    In Zambia, Article 1 of the Constitution establishes
+    constitutional supremacy and binds persons, State organs
+    and State institutions.
+  </p>
+
+  <div class="callout">
+    <strong>Remember:</strong> A constitution is both a framework
+    for establishing government and a legal instrument for
+    regulating and limiting governmental authority.
+  </div>
+</section>
+
+<section class="lesson-section" id="revision">
+  <span class="tag">Independent Study</span>
+  <h2>11. Revision Questions</h2>
+
+  <ol>
+    <li>Define a constitution and explain its importance in a state.</li>
+    <li>Discuss the nature of a constitution.</li>
+    <li>Explain six characteristics of a constitution.</li>
+    <li>Examine the scope of Constitutional Law.</li>
+    <li>Discuss the major functions performed by a constitution.</li>
+    <li>Distinguish between a constitution and Constitutional Law.</li>
+    <li>Explain the importance of Article 1 of the Constitution of Zambia.</li>
+  </ol>
+
+  <div class="example">
+    <strong>Examination guidance:</strong> For questions that use
+    words such as "discuss" or "examine", explain the relevant
+    principle, develop your points and support them with examples.
+    Where appropriate, refer to relevant constitutional provisions.
+  </div>
+</section>
+
+<section class="lesson-section" id="quiz">
+  <span class="tag">Knowledge Check</span>
+  <h2>12. Test Your Understanding</h2>
+
+  <p>
+    Answer the following questions to check your understanding
+    of this module. Select one answer for each question and
+    submit your responses.
+  </p>
+
+  <form id="quizForm">
+
+    <div class="quiz-question">
+      <p>1. What is the main purpose of a constitution?</p>
+      <label class="option"><input type="radio" name="q1" value="a"> To establish and regulate government.</label>
+      <label class="option"><input type="radio" name="q1" value="b"> To regulate private businesses only.</label>
+      <label class="option"><input type="radio" name="q1" value="c"> To replace all ordinary laws.</label>
+      <label class="option"><input type="radio" name="q1" value="d"> To appoint every public employee.</label>
+      <div class="feedback" id="feedback1"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>2. Constitutional Law mainly studies:</p>
+      <label class="option"><input type="radio" name="q2" value="a"> The rules of international trade only.</label>
+      <label class="option"><input type="radio" name="q2" value="b"> The organisation and exercise of public authority.</label>
+      <label class="option"><input type="radio" name="q2" value="c"> The management of private companies.</label>
+      <label class="option"><input type="radio" name="q2" value="d"> The rules of family inheritance only.</label>
+      <div class="feedback" id="feedback2"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>3. Which of the following is a function of a constitution?</p>
+      <label class="option"><input type="radio" name="q3" value="a"> Giving unlimited power to leaders.</label>
+      <label class="option"><input type="radio" name="q3" value="b"> Preventing citizens from participating in government.</label>
+      <label class="option"><input type="radio" name="q3" value="c"> Establishing and limiting governmental powers.</label>
+      <label class="option"><input type="radio" name="q3" value="d"> Replacing the Judiciary with the Executive.</label>
+      <div class="feedback" id="feedback3"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>4. Which article of the Zambian Constitution establishes constitutional supremacy?</p>
+      <label class="option"><input type="radio" name="q4" value="a"> Article 1</label>
+      <label class="option"><input type="radio" name="q4" value="b"> Article 2</label>
+      <label class="option"><input type="radio" name="q4" value="c"> Article 3</label>
+      <label class="option"><input type="radio" name="q4" value="d"> Article 4</label>
+      <div class="feedback" id="feedback4"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>5. What is the difference between a constitution and Constitutional Law?</p>
+      <label class="option"><input type="radio" name="q5" value="a"> They have no relationship.</label>
+      <label class="option"><input type="radio" name="q5" value="b"> A constitution provides fundamental rules, while Constitutional Law studies and applies them.</label>
+      <label class="option"><input type="radio" name="q5" value="c"> Constitutional Law is always superior to the Constitution.</label>
+      <label class="option"><input type="radio" name="q5" value="d"> A constitution deals only with criminal offences.</label>
+      <div class="feedback" id="feedback5"></div>
+    </div>
+
+    <div class="quiz-question">
+      <p>6. Which of the following is a characteristic of a constitution?</p>
+      <label class="option"><input type="radio" name="q6" value="a"> It gives government unlimited authority.</label>
+      <label class="option"><input type="radio" name="q6" value="b"> It has no relationship with public institutions.</label>
+      <label class="option"><input type="radio" name="q6" value="c"> It establishes institutions and regulates their powers.</label>
+      <label class="option"><input type="radio" name="q6" value="d"> It applies only during elections.</label>
+      <div class="feedback" id="feedback6"></div>
+    </div>
+
+    <button type="submit" class="action-button">
+      Submit Answers
+    </button>
+
+  </form>
+
+  <div class="result" id="quizResult">
+    <h3 id="resultHeading"></h3>
+    <p id="resultText"></p>
+    <button type="button" class="action-button" onclick="resetQuiz()">
+      Try Again
+    </button>
+  </div>
+</section>
+
+<div class="completion-area">
+  <h2>Module Completion</h2>
+  <p>
+    Once you have studied the lesson and attempted the knowledge
+    check, mark this module as completed.
+  </p>
+
+  <button
+    type="button"
+    class="action-button complete-button"
+    id="completeButton"
+    onclick="completeModule()">
+    Mark Module as Completed ✓
+  </button>
+
+  <p id="completionMessage" style="margin-top:12px;font-weight:bold;"></p>
+</div>
+
+<div class="navigation">
+  <a href="constitutional-law-home.html">← Course Homepage</a>
+  <a href="constitutional-law-module-2.html">Next: Module 2 →</a>
+</div>
+
+</div>
+</div>
+</main>
+
+<footer>
+  <p>© 2026 <span>LAWBRIDGE ZAMBIA</span>. Learn the Law. Understand Justice.</p>
+</footer>
+
+<script>
+const correctAnswers = {
+  q1: {
+    answer:"a",
+    explanation:"A constitution establishes the framework through which government is created and regulated."
+  },
+  q2: {
+    answer:"b",
+    explanation:"Constitutional Law studies the organisation, powers and limits of public authority."
+  },
+  q3: {
+    answer:"c",
+    explanation:"A constitution establishes governmental powers and places legal limits on their exercise."
+  },
+  q4: {
+    answer:"a",
+    explanation:"Article 1 of the Constitution of Zambia establishes constitutional supremacy."
+  },
+  q5: {
+    answer:"b",
+    explanation:"The Constitution provides the fundamental rules, while Constitutional Law studies and applies those rules."
+  },
+  q6: {
+    answer:"c",
+    explanation:"A constitution establishes or recognises public institutions and regulates their powers."
+  }
+};
+
+document.getElementById("quizForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  let score = 0;
+  let unanswered = [];
+
+  for (let i = 1; i <= 6; i++) {
+    const questionName = "q" + i;
+    const selected = document.querySelector(
+      'input[name="' + questionName + '"]:checked'
+    );
+
+    const feedback = document.getElementById("feedback" + i);
+
+    if (!selected) {
+      unanswered.push(i);
+      feedback.textContent = "Please answer this question.";
+      feedback.className = "feedback incorrect";
+      continue;
+    }
+
+    if (selected.value === correctAnswers[questionName].answer) {
+      score++;
+      feedback.textContent = "Correct. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback correct";
+    } else {
+      feedback.textContent = "Incorrect. " + correctAnswers[questionName].explanation;
+      feedback.className = "feedback incorrect";
+    }
+  }
+
+  if (unanswered.length > 0) {
+    document.getElementById("quizResult").style.display = "block";
+    document.getElementById("resultHeading").textContent = "Some questions are unanswered.";
+    document.getElementById("resultText").textContent =
+      "Please answer all six questions before submitting again.";
+    return;
+  }
+
+  const percentage = Math.round((score / 6) * 100);
+
+  document.getElementById("quizResult").style.display = "block";
+  document.getElementById("resultHeading").textContent =
+    "Your Score: " + score + " / 6 (" + percentage + "%)";
+
+  let message;
+
+  if (percentage >= 80) {
+    message = "Excellent work. You have demonstrated a strong understanding of this module.";
+  } else if (percentage >= 50) {
+    message = "Good effort. Review the explanations and strengthen the areas you missed.";
+  } else {
+    message = "Keep studying. Revisit the lesson and try the assessment again.";
+  }
+
+  document.getElementById("resultText").textContent = message;
+
+  document.getElementById("quizResult").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+});
+
+function resetQuiz() {
+  document.getElementById("quizForm").reset();
+
+  for (let i = 1; i <= 6; i++) {
+    const feedback = document.getElementById("feedback" + i);
+    feedback.textContent = "";
+    feedback.className = "feedback";
+  }
+
+  document.getElementById("quizResult").style.display = "none";
+}
+
+function completeModule() {
+  let completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (!completed.includes(1)) {
+    completed.push(1);
+  }
+
+  localStorage.setItem(
+    "lawbridge_constitutional_done",
+    JSON.stringify(completed)
+  );
+
+  document.getElementById("completeButton").textContent =
+    "Module Completed ✓";
+
+  document.getElementById("completionMessage").textContent =
+    "Your progress has been saved. You can return to the course homepage.";
+
+  document.getElementById("completeButton").disabled = true;
+  document.getElementById("completeButton").style.opacity = "0.75";
+}
+
+(function checkCompletion() {
+  const completed = JSON.parse(
+    localStorage.getItem("lawbridge_constitutional_done") || "[]"
+  );
+
+  if (completed.includes(1)) {
+    document.getElementById("completeButton").textContent =
+      "Module Completed ✓";
+
+    document.getElementById("completeButton").disabled = true;
+    document.getElementById("completeButton").style.opacity = "0.75";
+
+    document.getElementById("completionMessage").textContent =
+      "You have already completed this module.";
+  }
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+
+<title>Legal Process | LAWBRIDGE ZAMBIA</title>
+
+<style>
+:root {
+  --navy: #102b46;
+  --blue: #174d70;
+  --gold: #d6ad63;
+  --light: #f4f7fa;
+  --text: #263747;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(120deg, #102b46, #20577a);
+  color: white;
+  text-align: center;
+  padding: 75px 8%;
+}
+
+.hero .eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 15px 0;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: auto;
+  color: #e0eaf1;
+}
+
+section {
+  padding: 50px 8%;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--navy);
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: #647382;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 9px;
+  border: 1px solid #e3e9ee;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(16,43,70,.08);
+}
+
+.card .number {
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: #637384;
+  font-size: 14px;
+  min-height: 65px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.practical {
+  background: white;
+}
+
+.assessment {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  padding: 35px 25px;
+  margin-top: 30px;
+}
+
+.assessment h3 {
+  color: var(--gold);
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.assessment p {
+  max-width: 650px;
+  margin: 0 auto 20px;
+  color: #e0eaf1;
+}
+
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #e7c47e;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  section {
+    padding: 40px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">⚖ LAWBRIDGE <span>ZAMBIA</span></div>
+
+  <nav>
+    <a href="index.html">Main Homepage</a>
+    <a href="#modules">Modules</a>
+    <a href="#assessment">Assessment</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">LAWBRIDGE STUDY CENTRE</div>
+
+  <h1>LEGAL PROCESS</h1>
+
+  <p>
+    Explore the foundations of the Zambian legal system,
+    understand the administration of justice and develop
+    essential legal skills and methods.
+  </p>
+</section>
+
+<section id="modules">
+
+  <h2 class="section-title">Course Modules</h2>
+
+  <p class="section-intro">
+    The course consists of six learning modules.
+    Select a module below to begin or continue your studies.
+  </p>
+
+  <div class="course-grid">
+
+    <article class="card">
+      <div class="number">MODULE 01</div>
+      <h3>Law, an Introduction</h3>
+      <p>
+        Understand the meaning, purposes and functions
+        of law and its relationship with society.
+      </p>
+      <a href="legal-process-module-1.html">Open Module →</a>
+    </article>
+
+    <article class="card">
+      <div class="number">MODULE 02</div>
+      <h3>World Legal Systems</h3>
+      <p>
+        Explore the major legal systems and their
+        historical development and characteristics.
+      </p>
+      <a href="legal-process-module-2.html">Open Module →</a>
+    </article>
+
+    <article class="card">
+      <div class="number">MODULE 03</div>
+      <h3>Historical Development of the Zambian Legal System</h3>
+      <p>
+        Study the historical development and influences
+        that shaped Zambia's legal system.
+      </p>
+      <a href="legal-process-module-3.html">Open Module →</a>
+    </article>
+
+    <article class="card">
+      <div class="number">MODULE 04</div>
+      <h3>Sources of Law in Zambia</h3>
+      <p>
+        Examine the Constitution, legislation, judicial
+        decisions, customary law and other sources.
+      </p>
+      <a href="legal-process-module-4.html">Open Module →</a>
+    </article>
+
+    <article class="card">
+      <div class="number">MODULE 05</div>
+      <h3>The Zambian Court System and Legal Profession</h3>
+      <p>
+        Understand the court structure, jurisdiction,
+        judicial independence and legal profession.
+      </p>
+      <a href="legal-process-module-5.html">Open Module →</a>
+    </article>
+
+    <article class="card">
+      <div class="number">MODULE 06</div>
+      <h3>Legal Skills and Methods</h3>
+      <p>
+        Develop skills in statutory interpretation,
+        legal research, precedent and legal writing.
+      </p>
+      <a href="legal-process-module-6.html">Open Module →</a>
+    </article>
+
+  </div>
+
+</section>
+
+
+  </div>
+
+</section>
+
+<section id="assessment">
+
+  <h2 class="section-title">Course Assessment</h2>
+
+  <p class="section-intro">
+    Test your understanding of Legal Process and assess
+    your progress across the course.
+  </p>
+
+  <div class="assessment">
+    <h3>Comprehensive Legal Process Assessment</h3>
+
+    <p>
+      Complete the assessment covering the six learning
+      modules and demonstrate your understanding of
+      the Zambian legal system and legal methods.
+    </p>
+
+    <a class="button" href="legal-process-assessment.html">
+      Start Assessment →
+    </a>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <p><span>LAWBRIDGE ZAMBIA</span> © 2026</p>
+  <p>Learn the Law. Understand Justice.</p>
+  <p>Educational resource platform.</p>
+</footer>
+
+</body>
+</html>

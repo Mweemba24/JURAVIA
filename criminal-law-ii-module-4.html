@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<meta name="description" content="JURAVIA Criminal Law II Module 4: Comprehensive study of offences against property under Zambian criminal law.">
+<title>Module 4: Offences Against Property | JURAVIA</title>
+
+<style>
+:root{
+  --navy:#101b35;
+  --navy2:#172747;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#fff;
+  --ink:#202b3c;
+  --muted:#64748b;
+  --line:#dce3ed;
+  --blue:#eaf3ff;
+  --green:#e9f8ef;
+  --purple:#f2edff;
+  --orange:#fff3e5;
+  --red:#fff0ef;
+  --teal:#e5f5f5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.7
+}
+header{
+  background:linear-gradient(135deg,var(--navy),#203b62);
+  color:white;padding:25px 5%;border-bottom:4px solid var(--gold)
+}
+.brand{font-size:14px;letter-spacing:3px;color:var(--gold);font-weight:bold}
+header h1{margin:8px 0;font-size:clamp(25px,4vw,38px)}
+header p{margin:4px 0;color:#dce6f5}
+.container{max-width:1200px;margin:25px auto;padding:0 18px}
+.layout{display:grid;grid-template-columns:270px 1fr;gap:22px;align-items:start}
+.sidebar,.content-card{
+  background:white;border:1px solid var(--line);border-radius:14px;
+  box-shadow:0 5px 18px rgba(16,27,53,.05)
+}
+.sidebar{padding:18px;position:sticky;top:15px}
+.sidebar h3{margin:0 0 10px;color:var(--navy)}
+.progress-track{height:9px;background:#e8edf4;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--gold);transition:.3s}
+.progress-text{font-size:12px;color:var(--muted);margin:7px 0 15px}
+#topicList{display:grid;gap:6px}
+.topic-link{
+  border:0;background:#f4f6fa;text-align:left;padding:10px 12px;
+  border-radius:8px;cursor:pointer;color:var(--ink);font-size:13px
+}
+.topic-link:hover,.topic-link.active{background:var(--navy);color:white}
+.topic-link.completed{border-left:4px solid #299b60}
+.sidebar-note{font-size:12px;color:var(--muted);margin-top:15px}
+.content-card{padding:clamp(18px,3vw,34px);min-height:650px}
+.eyebrow{font-size:12px;color:#9a762e;letter-spacing:2px;font-weight:bold}
+h2{color:var(--navy);font-size:27px;line-height:1.3;margin:8px 0 18px}
+h3{color:var(--navy);margin-top:25px}
+h4{margin:0 0 8px;color:var(--navy)}
+p{margin:10px 0}
+.lead{font-size:17px;color:#43536b}
+.info-box,.example-box,.warning-box,.exam-box{
+  padding:17px 19px;border-radius:11px;margin:18px 0
+}
+.info-box{background:var(--blue);border-left:5px solid #3978c9}
+.example-box{background:var(--green);border-left:5px solid #299b60}
+.warning-box{background:var(--orange);border-left:5px solid #df963b}
+.exam-box{background:var(--purple);border-left:5px solid #8062c7}
+
+/* ONE LARGE CASE BOX WITH SIX SMALL COLOURED BOXES */
+.case-study{
+  border:2px solid #d6ad55;
+  border-radius:15px;
+  overflow:hidden;
+  margin:28px 0;
+  background:#fffdf7;
+  box-shadow:0 5px 16px rgba(16,27,53,.07)
+}
+.case-heading{
+  background:linear-gradient(110deg,#101b35,#344b70);
+  color:white;padding:18px 20px;font-weight:bold;font-size:17px
+}
+.case-heading small{
+  display:block;color:#e7d39d;font-weight:normal;font-size:12px;margin-top:4px
+}
+.case-body{padding:17px;display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.case-part{padding:14px 15px;border-radius:9px;border:1px solid transparent}
+.case-part:nth-child(1){background:#eaf3ff;border-color:#b8d4f4}
+.case-part:nth-child(2){background:#fff3e5;border-color:#f0d3ad}
+.case-part:nth-child(3){background:#e9f8ef;border-color:#b8e3c7}
+.case-part:nth-child(4){background:#f2edff;border-color:#d5c8fa}
+.case-part:nth-child(5){background:#fff0ef;border-color:#f3c4c0}
+.case-part:nth-child(6){background:#e5f5f5;border-color:#b6dddd}
+.case-part strong{
+  display:block;color:#172747;margin-bottom:6px;font-size:13px;
+  letter-spacing:.4px
+}
+.case-part p{margin:0;font-size:14px}
+.case-note{
+  background:#fff8df;border-top:1px solid #eadcae;
+  padding:12px 17px;font-size:13px;color:#5c4b21
+}
+.statute{
+  display:inline-block;background:#172747;color:white;padding:3px 8px;
+  border-radius:5px;font-size:12px;font-weight:bold;margin:2px
+}
+ul,ol{padding-left:23px}
+li{margin:6px 0}
+.topic-footer{
+  display:flex;justify-content:space-between;gap:10px;
+  border-top:1px solid var(--line);padding-top:20px;margin-top:30px
+}
+button{
+  cursor:pointer;border:0;border-radius:8px;padding:11px 16px;
+  font-weight:bold;font-size:13px
+}
+.primary{background:var(--navy);color:white}
+.secondary{background:#e9edf4;color:var(--navy)}
+.gold{background:var(--gold);color:#172747}
+button:disabled{opacity:.4;cursor:not-allowed}
+.question{
+  border:1px solid var(--line);padding:17px;border-radius:10px;margin:15px 0
+}
+.question label{
+  display:block;padding:8px;margin:6px 0;background:#f5f7fa;
+  border-radius:6px;cursor:pointer
+}
+.question label:hover{background:#eaf1fb}
+.feedback{font-weight:bold;margin-top:9px;font-size:13px}
+.correct{color:#16834b}
+.incorrect{color:#c0392b}
+#assessmentResult{padding:16px;border-radius:10px;background:#eef3fa;margin-top:18px}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:12px}
+a{color:#1c5c9b}
+@media(max-width:850px){
+ .layout{grid-template-columns:1fr}
+ .sidebar{position:static}
+ #topicList{grid-template-columns:1fr 1fr}
+ .content-card{min-height:500px}
+}
+@media(max-width:600px){
+ .case-body{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+ #topicList{grid-template-columns:1fr}
+ .topic-footer{flex-direction:column}
+ .topic-footer button{width:100%}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="brand">JURAVIA</div>
+  <h1>CRIMINAL LAW II</h1>
+  <p>Module 4: Offences Against Property</p>
+  <p><em>Learn the Law. Understand Justice.</em></p>
+</header>
+
+<div class="container">
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module contents</h3>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="progress-text" id="progressText">0 of 12 topics completed</div>
+  <div id="topicList"></div>
+  <p class="sidebar-note">Your progress is saved on this device. Complete each topic after studying it.</p>
+  <button class="secondary" style="width:100%;margin-top:12px" onclick="resetProgress()">Reset module progress</button>
+</aside>
+
+<main class="content-card">
+  <div id="lesson"></div>
+</main>
+
+</div>
+</div>
+
+<footer>
+  JURAVIA | Criminal Law II | Module 4: Offences Against Property<br>
+  Learn the Law. Understand Justice.
+</footer>
+
+<script>
+const STORAGE_KEY="juravia_crim2_property_done";
+const LEGACY_KEY="lawbridge_crim2_property_done";
+
+function caseStudy(name,citation,facts,issue,holding,reasoning,principle,application,note=""){
+ return `
+ <div class="case-study">
+  <div class="case-heading">
+   CASE STUDY: ${name}
+   <small>${citation}</small>
+  </div>
+  <div class="case-body">
+   <div class="case-part"><strong>1. FACTS</strong><p>${facts}</p></div>
+   <div class="case-part"><strong>2. ISSUE</strong><p>${issue}</p></div>
+   <div class="case-part"><strong>3. HOLDING</strong><p>${holding}</p></div>
+   <div class="case-part"><strong>4. COURT'S REASONING</strong><p>${reasoning}</p></div>
+   <div class="case-part"><strong>5. LEGAL PRINCIPLE</strong><p>${principle}</p></div>
+   <div class="case-part"><strong>6. PRACTICAL APPLICATION</strong><p>${application}</p></div>
+  </div>
+  ${note?`<div class="case-note">${note}</div>`:""}
+ </div>`;
+}
+
+function caseLawNote(offence,explanation){
+ return caseStudy(
+  "Zambian case-law note: "+offence,
+  "Research note – no specific reported Zambian appellate decision verified for this precise offence",
+  "The relevant offence is created by the Penal Code. A case-study discussion must be based on an actual judgment and not on an invented case name or assumed court decision.",
+  "What authority can a student safely cite when discussing this particular offence?",
+  "No reported Zambian appellate judgment applying this exact offence has been verified for inclusion in this module.",
+  "A legal writer must distinguish statutory interpretation from judicial precedent. The statutory provision remains the starting point. A related case may illustrate a general principle, but it must not be presented as a decision on an offence it did not decide.",
+  "A case must only be cited for a proposition that its judgment actually supports. Where no specific authority is verified, state the statutory rule honestly and explain its elements.",
+  explanation,
+  "Academic integrity note: this is a transparent case-law research note, not a judicial precedent."
+ );
+}
+
+const topics=[
+
+{
+title:"Introduction to Offences Against Property",
+content:`
+<p class="lead">Offences against property are crimes that interfere with another person's legally protected interest in property. They include dishonest taking, fraudulent conversion, obtaining property by deception, robbery, unlawful entry and intentional damage.</p>
+
+<h3>1. What is property?</h3>
+<p>Property includes movable things such as phones, money, vehicles, livestock and household goods. It may also include legally recognised interests in property. The Penal Code determines which things are capable of being stolen and the circumstances in which interference with property becomes criminal.</p>
+
+<p>Criminal law does not protect only the person whose name appears on a purchase receipt. A person with lawful possession or a special interest in property may also be protected.</p>
+
+<h3>2. Main categories of property offences</h3>
+<ul>
+<li><b>Theft:</b> Fraudulent taking or conversion of property without a claim of right.</li>
+<li><b>Receiving stolen property:</b> Dishonestly receiving or dealing with property that has been stolen, with the knowledge or belief required by law.</li>
+<li><b>Robbery:</b> Theft accompanied by actual or threatened violence in the circumstances specified by the Penal Code.</li>
+<li><b>Aggravated robbery:</b> Robbery committed in the aggravated circumstances set out in section 294.</li>
+<li><b>Burglary and housebreaking:</b> Breaking and entering a dwelling house with the intention required by the relevant provision.</li>
+<li><b>False pretences:</b> Obtaining property or a financial advantage through a knowingly false representation.</li>
+<li><b>Malicious injury to property:</b> Wilfully and unlawfully destroying or damaging property.</li>
+</ul>
+
+<h3>3. Why does criminal law protect property?</h3>
+<p>Property provides shelter, livelihood, personal security and economic independence. Theft of a farmer's livestock can affect an entire household. Damage to a shop can destroy a person's source of income.</p>
+
+<div class="info-box"><b>Important distinction:</b> Not every disagreement about property is a criminal offence. Some disputes concern ownership, contracts, debts or boundaries and may require civil proceedings. Criminal liability depends on proof of the elements of a specific offence.</div>
+
+<h3>4. The prosecution's burden</h3>
+<p>The prosecution must prove every essential ingredient of the offence beyond reasonable doubt. An accused person does not become guilty simply because property is missing or because the complainant suspects them.</p>
+
+<div class="example-box"><b>Practical example:</b> A neighbour claims that another neighbour took a bicycle. Suspicion is not enough. The prosecution must establish the relevant elements connecting the accused to the alleged unlawful taking.</div>
+
+<h3>5. Learning objectives</h3>
+<p>By the end of this module, you should be able to identify the principal property offences, explain their statutory elements, distinguish related offences and apply Zambian case law to factual problems.</p>
+`
+},
+
+{
+title:"The Meaning and Elements of Theft",
+content:`
+<p class="lead">Theft is one of the central offences against property. It involves a fraudulent taking or conversion of something capable of being stolen, without a claim of right.</p>
+
+<h3>1. The statutory foundation</h3>
+<p><span class="statute">Penal Code Act, s 264</span> identifies things capable of being stolen. It includes movable property belonging to a person, certain animals and other property described in the section.</p>
+<p><span class="statute">Penal Code Act, s 265</span> defines stealing. A person steals when they fraudulently and without claim of right take something capable of being stolen, or fraudulently convert it to the use of someone other than its general or special owner.</p>
+<p><span class="statute">Penal Code Act, s 272</span> provides the general punishment provision for theft, subject to special offences and amendments.</p>
+
+<h3>2. The elements of theft</h3>
+<ol>
+<li><b>Property capable of being stolen:</b> The item must fall within section 264.</li>
+<li><b>Taking or conversion:</b> The accused must take the item or convert it to another person's use.</li>
+<li><b>Fraudulent conduct:</b> The conduct must be fraudulent within the meaning of section 265.</li>
+<li><b>Absence of claim of right:</b> The accused must not have the relevant genuine claim of right.</li>
+<li><b>Required intention:</b> The circumstances must satisfy the statutory requirements concerning fraudulent taking or conversion.</li>
+</ol>
+
+<h3>3. Understanding conversion</h3>
+<p>Conversion occurs where a person deals with property in a way that treats it as their own or uses it for another person's benefit contrary to the rights of the owner or special owner.</p>
+<p>An employee entrusted with business money may unlawfully convert it by secretly using it for personal expenses. The fact that the employee initially had lawful access does not necessarily prevent theft.</p>
+
+<h3>4. Claim of right</h3>
+<p>A genuine claim of right may arise where a person honestly believes that they have a legal entitlement to the property. It is different from simply wanting the property or believing that the owner has behaved unfairly.</p>
+
+<div class="warning-box"><b>Common mistake:</b> Do not assume that every unauthorised use automatically proves theft. Examine the statutory definition, the property, the taking or conversion, fraud and any genuine claim of right.</div>
+
+${caseStudy(
+ "Chabala v The People",
+ "(1976) ZR 14 (SC) | Supreme Court of Zambia | 27 January 1976",
+ "The appellant was convicted of burglary and theft. The main evidence connecting him to the offences was that shortly after the offences, most of the stolen property was found in his house. He explained on oath that a friend had brought the property to him and that he did not know it was stolen.",
+ "Whether the trial court could infer that the appellant committed burglary and theft from possession of recently stolen property, and whether the accused had to prove his explanation.",
+ "The Supreme Court allowed the appeal and set aside the conviction and sentence. It held that the trial court had wrongly treated the accused as bearing an onus to prove his explanation.",
+ "The Court explained that recent possession may support an inference of guilt, but the inference must be the only reasonable inference from all the circumstances. The trial court had failed to consider whether the appellant's explanation might reasonably be true. The accused did not carry a legal burden to prove the explanation.",
+ "Possession of recently stolen property is an evidential circumstance, not an automatic presumption of guilt. The court must consider whether the explanation might reasonably be true. The prosecution retains the burden of proof.",
+ "If a student is found with a recently stolen laptop and says that a friend gave it to them, the court must evaluate that explanation together with all the evidence. It cannot convict merely because the student has failed to prove who gave them the laptop."
+)}
+
+<h3>5. How to answer a theft problem</h3>
+<p>Identify the item, establish that it is capable of being stolen, explain the taking or conversion, examine fraud and intention, consider any claim of right, and conclude whether the prosecution can prove every element beyond reasonable doubt.</p>
+`
+},
+
+{
+title:"Receiving Stolen Property and Recent Possession",
+content:`
+<p class="lead">A person who receives or possesses stolen property may be criminally responsible even if they were not the person who originally stole it. The prosecution must nevertheless prove the ingredients of the receiving offence.</p>
+
+<h3>1. Theft and receiving are different</h3>
+<p>Theft focuses on the original fraudulent taking or conversion. Receiving stolen property concerns a later dealing with property that has already been stolen.</p>
+<p>The prosecution must establish that the property was stolen and prove the accused's conduct and the required knowledge or belief under the applicable statutory provision.</p>
+
+<h3>2. Recent possession</h3>
+<p>Recent possession is an evidential principle. A court may draw an inference from possession of recently stolen property, depending on the circumstances. The inference must be evaluated carefully and cannot replace proof beyond reasonable doubt.</p>
+
+${caseStudy(
+ "Kantukomwe v The People",
+ "(1981) ZR 125 (SC) | SCZ Judgment No. 11 of 1981",
+ "The appellant was convicted of stealing a motor vehicle. The vehicle had been stolen and the appellant was later seen sitting in the driver's seat. The trial court accepted the evidence that he was in possession of the vehicle.",
+ "Whether possession of a recently stolen motor vehicle necessarily proved that the appellant was the person who originally stole it.",
+ "The Supreme Court concluded that the evidence did not necessarily establish the original theft. It substituted a conviction for receiving stolen property, knowing it to have been stolen.",
+ "The Court explained that where recently stolen property is found in an accused person's possession, the court must ask whether theft is the only reasonable inference. Another explanation may be that the accused received the property after it had been stolen. The evidence established possession but did not necessarily establish that the appellant was the original thief.",
+ "Recent possession does not automatically prove that the accused committed the original theft. The court must consider whether the evidence supports theft or a different offence, such as receiving stolen property.",
+ "A person found driving a stolen vehicle may be guilty of receiving rather than the original theft, depending on the evidence and the elements of the charge."
+)}
+
+<h3>3. The difference between the cases</h3>
+<div class="info-box">
+<b>Chabala v The People:</b> The court must consider whether the explanation for recent possession might reasonably be true. The accused does not have to prove it.
+
+<br><br>
+<b>Kantukomwe v The People:</b> Possession may support a receiving conviction without necessarily proving that the accused committed the original theft.
+</div>
+
+<h3>4. What the prosecution must establish</h3>
+<ul>
+<li>That the property was stolen.</li>
+<li>That the accused received or possessed it in circumstances covered by the relevant offence.</li>
+<li>That the required knowledge or belief concerning its stolen character existed.</li>
+<li>That the evidence establishes guilt beyond reasonable doubt.</li>
+</ul>
+
+<div class="warning-box"><b>Exam warning:</b> Do not write that an accused person must provide a satisfactory explanation. The proper question is whether the explanation might reasonably be true and whether the prosecution has proved the charge.</div>
+`
+},
+
+{
+title:"Special Categories of Theft",
+content:`
+<p class="lead">The Penal Code contains special provisions for particular types of property and theft committed in particular relationships or circumstances.</p>
+
+<h3>1. Stock theft</h3>
+<p><span class="statute">Penal Code Act, s 275</span> deals with theft of specified livestock. Stock theft is treated seriously because livestock may be a family's principal source of wealth, food, income and agricultural support.</p>
+<p>The prosecution must still prove the identity of the animals, the relevant ownership or special interest, the accused's conduct and the required fraudulent intention.</p>
+
+<h3>2. Theft of motor vehicles</h3>
+<p><span class="statute">Penal Code Act, s 281A</span> contains a special provision concerning stealing a motor vehicle. When dealing with this offence, students should check the current statutory text and amendments rather than relying on an old textbook penalty.</p>
+
+<h3>3. Theft by employees and persons in positions of trust</h3>
+<p>Sections 277–280 contain provisions dealing with particular forms of stealing by persons in employment, public office, agency or positions of trust.</p>
+<p>These provisions recognise that a person may have access to property because of their job or responsibilities. That access does not give them permission to use the property dishonestly for themselves.</p>
+
+<h3>4. Theft by an agent</h3>
+<p>An agent may be entrusted with money or goods for a principal. If the agent dishonestly converts the property, the conduct may fall within the relevant theft provisions.</p>
+
+<div class="example-box"><b>Practical example:</b> A shop cashier receives customer payments on behalf of the business. If the cashier secretly diverts the money for personal use, the facts may disclose theft by a person in a position of trust.</div>
+
+${caseLawNote(
+ "special forms of theft",
+ "When discussing stock theft, motor vehicle theft or theft by a person in a position of trust, identify the precise subsection and prove its ingredients. Do not use a case on ordinary theft as if it automatically decided every special category."
+)}
+
+<h3>5. Why the special provisions matter</h3>
+<p>When analysing a problem, do not stop after identifying theft generally. Ask whether the facts fall within a special statutory category. The correct charge and penalty may depend on that classification.</p>
+
+<div class="exam-box"><b>Exam technique:</b> Start with sections 264 and 265, then consider section 272 and any special provision relevant to the property or the accused's relationship with it.</div>
+`
+},
+
+{
+title:"Robbery and Aggravated Robbery",
+content:`
+<p class="lead">Robbery is different from ordinary theft because it involves violence or threats of violence in connection with stealing.</p>
+
+<h3>1. Robbery under section 292</h3>
+<p><span class="statute">Penal Code Act, s 292</span> provides that a person commits robbery where they steal something and, at or immediately before or immediately after the stealing, use or threaten actual violence to a person or property for the purposes specified by the section.</p>
+
+<h3>2. Essential elements</h3>
+<ol>
+<li>There must be a stealing.</li>
+<li>Actual violence must be used or threatened in the legally required circumstances.</li>
+<li>The violence must occur at, immediately before or immediately after the stealing.</li>
+<li>The violence must be connected to obtaining or retaining the stolen property or preventing or overcoming resistance.</li>
+</ol>
+
+<h3>3. Aggravated robbery</h3>
+<p><span class="statute">Penal Code Act, s 294</span> deals with aggravated robbery. The statutory definition includes circumstances where an offender is armed with an offensive weapon or instrument, or is together with one or more other persons, and commits the relevant stealing and violence or threat of violence.</p>
+<p>Students must read the whole section, including its subsections and later amendments, before discussing the applicable penalty. Do not rely on an old penalty summary.</p>
+
+${caseStudy(
+ "Sakala v The People",
+ "(1987) ZR 23 (SC) | Supreme Court of Zambia",
+ "The appellant participated in a plan to steal money from a shop. During the robbery, another participant attacked a night watchman. The appellant argued that the agreement had been to steal money without harming the watchman.",
+ "Whether a participant in a common unlawful purpose could be held liable for violence committed by another participant.",
+ "The Supreme Court applied the principle of common-purpose liability: a participant may be liable for a confederate's act where the act is a probable consequence of carrying out the common unlawful design.",
+ "The Court considered the nature of the common purpose and whether the violence used against the watchman was a probable consequence of carrying it out. A participant cannot automatically escape liability merely because another participant personally carried out the violence.",
+ "Under section 22 of the Penal Code, liability may extend to an act committed by a confederate where the statutory requirements are met, including that the act was a probable consequence of the prosecution of the common purpose.",
+ "If several people plan a robbery and violence against a security guard is a probable consequence of carrying out their plan, a participant may face liability even if they did not personally strike the guard."
+)}
+
+<h3>4. Distinguishing theft, robbery and aggravated robbery</h3>
+<ul>
+<li><b>Theft:</b> Fraudulent taking or conversion without the additional robbery element.</li>
+<li><b>Robbery:</b> Theft accompanied by the required violence or threat of violence.</li>
+<li><b>Aggravated robbery:</b> Robbery committed in the aggravated circumstances set out in section 294.</li>
+</ul>
+
+<div class="warning-box"><b>Important:</b> Do not treat every group theft as aggravated robbery without examining section 294. The prosecution must establish the statutory ingredients of the particular offence.</div>
+
+<div class="exam-box"><b>Exam technique:</b> Identify the stealing first, then analyse the violence, timing, purpose and any aggravating circumstance. Deal separately with the liability of each participant.</div>
+`
+},
+
+{
+title:"Burglary, Housebreaking and Breaking and Entering",
+content:`
+<p class="lead">Burglary and housebreaking concern unlawful breaking and entry into a dwelling house with the required criminal intention. The Penal Code also creates related offences involving other buildings.</p>
+
+<h3>1. Breaking and entering</h3>
+<p><span class="statute">Penal Code Act, s 300</span> explains what amounts to breaking and entering. Breaking may include opening a door, window or other part of a building by unlocking, pushing, pulling, lifting or other means described by the section.</p>
+<p>A person is deemed to enter when any part of their body or an instrument used by them enters the building. The section also deals with entry obtained by threats, artifice or collusion.</p>
+
+<h3>2. Housebreaking and burglary</h3>
+<p><span class="statute">Penal Code Act, s 301</span> concerns breaking and entering a dwelling house with intent to commit a felony inside, and certain cases where a person who entered with that intention or committed a felony inside breaks out.</p>
+<p>Where the offence is committed at night, section 301 describes it as burglary. The precise statutory requirements and applicable penalty must be checked against the current version.</p>
+
+<h3>3. Entry with intent to commit a felony</h3>
+<p><span class="statute">Penal Code Act, s 302</span> addresses entering or being in a dwelling house with intent to commit a felony inside. This provision is important because the prosecution may be able to establish an entry offence even where the elements of housebreaking under section 301 are not established.</p>
+
+<h3>4. Other buildings</h3>
+<p><span class="statute">Penal Code Act, s 303</span> deals with breaking and entering a building other than a dwelling house and committing a felony inside, or breaking out after committing a felony in that building.</p>
+<p><span class="statute">Penal Code Act, s 304</span> addresses breaking into a building other than a dwelling house with intent to commit a felony.</p>
+
+${caseStudy(
+ "Chabala v The People",
+ "(1976) ZR 14 (SC) | Supreme Court of Zambia",
+ "The appellant was convicted of burglary and theft after recently stolen property was found in his house. He explained that a friend had brought the property to him and that he did not know it was stolen.",
+ "Whether possession of recently stolen property, without more, was sufficient to establish that the appellant had committed the burglary and theft.",
+ "The Supreme Court allowed the appeal and set aside the convictions because the trial court had misapplied the law on recent possession and the accused's explanation.",
+ "The Court stressed that possession of recently stolen property may support an inference of guilt, but that inference must be the only reasonable inference. The trial court had failed to consider whether the explanation might reasonably be true.",
+ "In a burglary prosecution, the prosecution must prove the statutory breaking, entry and intention. Possession of stolen property after a burglary is evidence that may support an inference, but it does not automatically prove that the accused broke into the building.",
+ "If a person is found with goods stolen from a house, the court must still examine whether the evidence proves that person entered and broke into the house with the required intention. Possession alone does not automatically establish burglary."
+)}
+
+<h3>5. The difference between trespass and burglary</h3>
+<p>Unlawful entry does not automatically amount to burglary. The prosecution must establish the relevant breaking, entry, nature of the building and criminal intention required by the specific section.</p>
+
+<div class="example-box"><b>Practical example:</b> A person enters a dwelling house at night by opening a window and intends to steal a television. The prosecution must examine section 300's definition of breaking and entry and section 301's requirements for burglary.</div>
+
+<h3>6. Questions to ask in a problem</h3>
+<ol>
+<li>Was the building a dwelling house or another type of building?</li>
+<li>Was there a breaking within the meaning of section 300?</li>
+<li>Did the accused enter the building?</li>
+<li>What was the accused's intention at the time?</li>
+<li>Was the offence committed at night where that distinction is relevant?</li>
+<li>Which statutory provision most accurately fits the facts?</li>
+</ol>
+
+<div class="exam-box"><b>Exam tip:</b> Do not confuse burglary with ordinary trespass or theft. Explain the separate elements of each offence before reaching a conclusion.</div>
+`
+},
+
+{
+title:"False Pretences and Obtaining Property by Deception",
+content:`
+<p class="lead">Not all property offences involve physically taking property. A person may obtain property or a financial advantage by deliberately deceiving another person.</p>
+
+<h3>1. False pretence under section 308</h3>
+<p><span class="statute">Penal Code Act, s 308</span> defines a false pretence as a representation made by words, writing or conduct about a matter of fact or law, past or present, including a representation about present intention, which is false in fact and which the person making it knows to be false or does not believe to be true.</p>
+
+<h3>2. Main features of a false pretence</h3>
+<ul>
+<li>A representation is made through words, writing or conduct.</li>
+<li>The representation concerns a matter recognised by section 308.</li>
+<li>The representation is false in fact.</li>
+<li>The person making it knows it is false or does not believe it to be true.</li>
+</ul>
+
+<h3>3. Obtaining goods by false pretences</h3>
+<p><span class="statute">Penal Code Act, s 309</span> deals with obtaining goods by false pretences. The prosecution must establish the statutory requirements, including the relevant false representation and obtaining of the goods with intent to defraud.</p>
+
+<h3>4. Obtaining a pecuniary advantage</h3>
+<p><span class="statute">Penal Code Act, s 309A</span> addresses obtaining a pecuniary advantage by false pretences. This provision is important where the deception produces a financial advantage rather than simply the delivery of goods.</p>
+
+${caseStudy(
+ "Wilson Makasa Kapasa v The People",
+ "(1980) ZR 114 (SC) | SCZ Judgment No. 12 of 1980",
+ "The appellant and another person represented to two complainants that they could use magic to identify people who intended to harm them. They obtained money from the complainants and promised to return it after performing the supposed activity.",
+ "Whether the prosecution had proved obtaining money by false pretences and how the court should distinguish the offence from theft.",
+ "The Supreme Court considered the legal distinction between obtaining by false pretences and stealing, and applied the statutory rules governing the charge and proof.",
+ "The case demonstrates the need to examine the precise representation made, whether it was false, the accused's knowledge or belief, and whether the representation induced the complainant to part with the property. The court must apply the legal definition rather than merely label conduct dishonest.",
+ "A false pretence requires a false representation of a kind recognised by section 308, made with the required knowledge or belief. The prosecution must connect the representation to the obtaining of the property.",
+ "If a person obtains money by falsely claiming to possess a power or ability that they know they do not possess, the court must examine the representation, its falsity, the accused's state of mind and whether the money was obtained because of it."
+)}
+
+<h3>5. A broken promise is not automatically fraud</h3>
+<p>A broken promise does not automatically amount to a criminal false pretence. The court must examine whether there was a false representation within section 308 and whether the accused had the required knowledge or belief when making it.</p>
+
+<div class="example-box"><b>Practical example:</b> A seller genuinely intends to deliver goods but later fails to do so. That may be a civil dispute. A seller who knowingly lies about owning goods in order to obtain payment may commit an offence involving false pretences.</div>
+
+<div class="warning-box"><b>Common mistake:</b> Do not label every failed transaction as fraud. Identify the specific false representation, its falsity, the accused's state of mind and the statutory offence charged.</div>
+
+<div class="exam-box"><b>Exam technique:</b> Quote section 308, identify the representation, explain why it was false, establish the required knowledge or belief and show how the complainant parted with the property.</div>
+`
+},
+
+{
+title:"Criminal Damage and Malicious Injury to Property",
+content:`
+<p class="lead">Property offences also include unlawful destruction and damage. A person does not need to steal property to commit an offence against it.</p>
+
+<h3>1. General offence under section 335</h3>
+<p><span class="statute">Penal Code Act, s 335(1)</span> provides that a person who wilfully and unlawfully destroys or damages property commits an offence. The section contains additional provisions for particular kinds of damage and property.</p>
+
+<h3>2. Elements to examine</h3>
+<ol>
+<li>There must be property.</li>
+<li>The property must have been destroyed or damaged.</li>
+<li>The conduct must have been wilful.</li>
+<li>The destruction or damage must have been unlawful.</li>
+<li>The prosecution must prove the required criminal responsibility beyond reasonable doubt.</li>
+</ol>
+
+<h3>3. What amounts to damage?</h3>
+<p>Damage may include physical destruction or impairment of property. The nature and seriousness of the damage depend on the evidence and the relevant statutory provision.</p>
+
+<h3>4. Special forms of malicious injury</h3>
+<p>Section 335 contains additional provisions for particular forms of damage, including damage involving specified buildings, vessels, public infrastructure, wills and registers. The exact subsection must be considered where the facts involve such property.</p>
+
+${caseLawNote(
+ "malicious injury to property",
+ "For a charge under section 335, analyse the physical damage, whether it was wilful, whether it was unlawful and whether the accused caused it. Do not invent a reported case or attribute a decision on a different offence to section 335."
+)}
+
+<h3>5. Criminal damage and civil liability</h3>
+<p>A person may face criminal proceedings for unlawful damage and may also face a civil claim for compensation. The two processes serve different purposes: criminal proceedings determine criminal responsibility, while civil proceedings may determine compensation or other remedies.</p>
+
+<div class="example-box"><b>Practical example:</b> A person intentionally smashes the windows of a neighbour's shop during an argument. If the destruction is wilful and unlawful, section 335 may apply. The prosecution must still prove the relevant elements.</div>
+
+<div class="warning-box"><b>Important distinction:</b> Accidental damage is not automatically criminal damage under section 335. The statutory requirement that the conduct be wilful and unlawful must be addressed.</div>
+`
+},
+
+{
+title:"Participation, Common Purpose and Property Offences",
+content:`
+<p class="lead">Property offences may involve several participants. Criminal responsibility is not limited to the person who physically takes the property.</p>
+
+<h3>1. Principal offenders</h3>
+<p><span class="statute">Penal Code Act, s 21</span> addresses principal offenders. A person may be treated as a principal offender where their conduct falls within the statutory rules, even if they do not personally perform every physical act constituting the offence.</p>
+
+<h3>2. Common purpose under section 22</h3>
+<p><span class="statute">Penal Code Act, s 22</span> concerns offences committed by joint offenders in prosecution of a common purpose. It may extend liability to criminal acts committed by another participant where the statutory requirements are satisfied.</p>
+
+<h3>3. Counselling another person</h3>
+<p><span class="statute">Penal Code Act, s 23</span> deals with counselling another person to commit an offence. The law therefore recognises forms of participation beyond personally carrying out the offence.</p>
+
+${caseStudy(
+ "Sakala v The People",
+ "(1987) ZR 23 (SC) | Supreme Court of Zambia",
+ "The appellant participated in a common plan to steal money from a shop. Another participant used violence against a night watchman during the robbery. The appellant disputed responsibility for the violence.",
+ "Whether a participant could be held liable for an act committed by another person in carrying out the common unlawful purpose.",
+ "The Court applied the principle that a participant may be liable for a confederate's act where that act is a probable consequence of the common unlawful design.",
+ "The Court examined the nature of the common plan and whether the further criminal act was a probable consequence of carrying it out. The analysis was not based simply on the fact that the participants knew one another; it depended on their common unlawful purpose and the applicable statutory rule.",
+ "Section 22 may extend liability to acts of a confederate where the act is a probable consequence of the prosecution of the common purpose and the statutory requirements are satisfied.",
+ "If three people agree to rob a shop, one acts as a lookout, another enters and takes the money, and another drives the getaway vehicle, each person's participation must be examined under the statutory rules. The person who did not physically take the money may still be liable."
+)}
+
+<h3>4. Limits of common-purpose liability</h3>
+<p>Common purpose is not a rule that makes every participant automatically responsible for every act committed by another. The court must examine the agreed unlawful purpose, the conduct of the participants and whether the further criminal act falls within the statutory rule.</p>
+
+<div class="warning-box"><b>Common mistake:</b> Do not say that every person present at the scene is automatically guilty. Presence, association and participation are different matters.</div>
+
+<div class="exam-box"><b>Exam technique:</b> Identify each participant, explain their individual conduct, apply sections 21–23 and discuss whether the additional criminal act was within the scope of the common purpose.</div>
+`
+},
+
+{
+title:"Defences and Issues in Property Offences",
+content:`
+<p class="lead">The prosecution must prove the offence. Depending on the facts, an accused person may raise a defence or challenge whether an essential element has been established.</p>
+
+<h3>1. Claim of right</h3>
+<p>Section 8 of the Penal Code recognises a bona fide claim of right in the circumstances provided by law. It is particularly relevant to theft where the accused genuinely believes they have a legal entitlement to the property.</p>
+
+<h3>2. Mistake of fact</h3>
+<p>Section 10 addresses mistake of fact. A genuine and legally relevant mistake may affect criminal responsibility where the statutory requirements are met.</p>
+
+<h3>3. Intention and motive</h3>
+<p>Section 9 distinguishes intention from motive. A person's motive may explain why they acted, but it is not automatically a defence. The court must examine the mental element required by the specific offence.</p>
+
+<h3>4. Honest belief and false pretences</h3>
+<p>Where a false pretence is alleged, the prosecution must establish the knowledge or belief element in section 308. A genuine belief that a representation is true may be relevant to whether that definition is satisfied.</p>
+
+<h3>5. Identification and ownership</h3>
+<p>The accused may challenge whether the prosecution has proved that the property belonged to another person or that the accused was the person who took or damaged it. The evidence must be evaluated as a whole.</p>
+
+<h3>6. Reasonable doubt</h3>
+<p>The prosecution must prove every essential ingredient beyond reasonable doubt. A court should not convict merely because an accused person appears suspicious or cannot explain every circumstance.</p>
+
+${caseStudy(
+ "Chabala v The People",
+ "(1976) ZR 14 (SC) | Supreme Court of Zambia",
+ "Recently stolen property was found in the appellant's house. He said that a friend had brought it there and that he did not know it was stolen.",
+ "Whether the accused was required to prove that his explanation was true.",
+ "The Supreme Court allowed the appeal because the trial court had wrongly suggested that the accused bore an onus to prove the explanation.",
+ "The Court explained that the inference of guilt must be the only reasonable inference. The court was required to consider whether the explanation might reasonably be true.",
+ "The prosecution retains the burden of proving guilt beyond reasonable doubt. The accused does not have to prove an explanation for recent possession.",
+ "A person found with recently stolen goods cannot be convicted simply because they cannot produce the person who gave them the goods."
+)}
+
+<div class="warning-box"><b>Remember:</b> A defence must be analysed in relation to the actual offence and its statutory elements. Do not apply a defence mechanically without considering the facts.</div>
+`
+},
+
+{
+title:"Problem Questions and Legal Analysis",
+content:`
+<p class="lead">A good criminal law answer does more than identify an offence. It explains the law, applies the facts and reaches a reasoned conclusion.</p>
+
+<h3>1. The IRAC method</h3>
+<ul>
+<li><b>Issue:</b> Identify the legal question.</li>
+<li><b>Rule:</b> State the relevant statutory provision and legal principle.</li>
+<li><b>Application:</b> Apply each element to the facts.</li>
+<li><b>Conclusion:</b> State the likely legal outcome, subject to the evidence.</li>
+</ul>
+
+<h3>2. Worked problem: The missing phone</h3>
+<div class="info-box"><b>Scenario:</b> A phone disappears from a classroom. Later, another student is found using it. The student says that a friend gave it to them and that they did not know it was stolen.</div>
+
+<p><b>Issue:</b> Whether the student committed theft or another property offence.</p>
+<p><b>Rule:</b> Sections 264 and 265 of the Penal Code address property capable of being stolen and the definition of theft. The principle in <i>Chabala v The People</i> applies to the inference that may be drawn from recent possession.</p>
+<p><b>Application:</b> The court must determine whether the phone was stolen, whether the student was in possession of it, how recently it was stolen, and whether the student's explanation might reasonably be true. Possession alone does not automatically prove that the student was the original thief.</p>
+<p><b>Conclusion:</b> The appropriate charge depends on the evidence. The court must distinguish theft from receiving stolen property and must not reverse the burden of proof.</p>
+
+<h3>3. Worked problem: The shop robbery</h3>
+<div class="info-box"><b>Scenario:</b> Two people enter a shop. One threatens the shopkeeper and takes money while the other waits outside as a driver.</div>
+
+<p><b>Issue:</b> Whether the conduct amounts to robbery and whether both participants may be criminally responsible.</p>
+<p><b>Rule:</b> Section 292 defines robbery. Sections 21 and 22 address principal offenders and common purpose.</p>
+<p><b>Application:</b> The prosecution must prove the theft and the required violence or threat. It must also establish the driver's participation and whether the conduct falls within the relevant rules of joint liability.</p>
+<p><b>Conclusion:</b> The person who takes the money may be guilty of robbery if all elements are proved. The driver's liability depends on the evidence of participation and the statutory rules.</p>
+
+<h3>4. Worked problem: False pretences</h3>
+<div class="info-box"><b>Scenario:</b> A person advertises a vehicle for sale, falsely claims to be its owner and receives a deposit from a buyer. The seller knows that the vehicle belongs to someone else.</div>
+
+<p><b>Issue:</b> Whether the seller obtained money by false pretences.</p>
+<p><b>Rule:</b> Sections 308 and 309 of the Penal Code address the definition of false pretence and obtaining goods by false pretences. Section 309A concerns obtaining a pecuniary advantage.</p>
+<p><b>Application:</b> The prosecution must establish the representation, its falsity, the seller's knowledge or belief and the connection between the representation and the payment.</p>
+<p><b>Conclusion:</b> If the elements are proved, the conduct may amount to an offence involving false pretences.</p>
+
+<h3>5. Common examination mistakes</h3>
+<ul>
+<li>Confusing theft with robbery.</li>
+<li>Assuming that recent possession automatically proves theft.</li>
+<li>Failing to distinguish burglary from trespass.</li>
+<li>Calling every broken promise a false pretence.</li>
+<li>Ignoring the accused's state of mind.</li>
+<li>Listing statutory provisions without applying them to the facts.</li>
+<li>Assuming every participant is automatically liable for every act of another participant.</li>
+</ul>
+
+<div class="exam-box"><b>How to earn stronger marks:</b> Quote the correct section, identify the legal elements, explain a relevant Zambian case, apply the facts carefully and reach a balanced conclusion.</div>
+`
+},
+
+{
+title:"Revision, Case Studies and Assessment",
+content:`
+<p class="lead">This final topic consolidates the main principles in the module. Use the revision guide before attempting the assessment.</p>
+
+<h3>1. Statutory revision guide</h3>
+<ul>
+<li><b>Sections 264–265:</b> Things capable of being stolen and definition of theft.</li>
+<li><b>Section 272:</b> General punishment provision for theft.</li>
+<li><b>Section 275:</b> Stock theft.</li>
+<li><b>Sections 277–280:</b> Certain forms of theft by persons in positions of trust or employment.</li>
+<li><b>Section 281A:</b> Theft of motor vehicles.</li>
+<li><b>Section 292:</b> Robbery.</li>
+<li><b>Section 294:</b> Aggravated robbery.</li>
+<li><b>Sections 300–304:</b> Breaking and entering, housebreaking, burglary and related offences.</li>
+<li><b>Sections 308–309A:</b> False pretences and obtaining goods or pecuniary advantage.</li>
+<li><b>Section 335:</b> Malicious injuries to property.</li>
+<li><b>Sections 21–23:</b> Principal offenders, common purpose and counselling.</li>
+<li><b>Sections 8–10:</b> Claim of right, intention and mistake of fact.</li>
+</ul>
+
+<h3>2. Cases to remember</h3>
+<ul>
+<li><b><i>Chabala v The People</i> (1976) ZR 14 (SC):</b> Recent possession is an inference, not an automatic presumption. A reasonably possible explanation must be considered.</li>
+<li><b><i>Kantukomwe v The People</i> (1981) ZR 125 (SC):</b> Recent possession may support receiving stolen property rather than proof that the accused committed the original theft.</li>
+<li><b><i>Wilson Makasa Kapasa v The People</i> (1980) ZR 114 (SC):</b> A false-pretence problem must be analysed by reference to the representation and the statutory requirements.</li>
+<li><b><i>Sakala v The People</i> (1987) ZR 23 (SC):</b> Common-purpose liability may extend to a confederate's act that is a probable consequence of the common unlawful design.</li>
+</ul>
+
+<h3>3. Final revision checklist</h3>
+<ul>
+<li>Can you explain the elements of theft?</li>
+<li>Can you distinguish theft from receiving stolen property?</li>
+<li>Can you explain the recent possession principle?</li>
+<li>Can you distinguish theft, robbery and aggravated robbery?</li>
+<li>Can you explain the difference between burglary and housebreaking?</li>
+<li>Can you identify a false pretence under section 308?</li>
+<li>Can you explain the elements of criminal damage?</li>
+<li>Can you apply sections 21–23 to joint participation?</li>
+<li>Can you use IRAC to answer a problem question?</li>
+</ul>
+
+<div class="warning-box"><b>Legal research note:</b> The statutory references in this module are a study guide, not a substitute for checking the current official consolidated legislation and later amendments. In particular, do not rely on old textbook penalty summaries for offences whose penalties have been amended.</div>
+
+<div class="info-box">
+<b>Assessment instructions</b>
+<p>The assessment contains 12 randomly selected questions from the module question bank. Each question carries one mark. The recommended pass mark is 50%.</p>
+<p>Read each question carefully and select the best answer. Your result will appear when you submit.</p>
+</div>
+
+<button class="gold" onclick="startAssessment()">Start Module 4 Assessment</button>
+<div id="assessmentArea"></div>
+`
+}
+];
+
+const questions=[
+{q:"Which section of the Penal Code identifies things capable of being stolen?",o:["Section 264","Section 272","Section 292","Section 335"],a:0,e:"Section 264 deals with things capable of being stolen."},
+{q:"Which section defines stealing?",o:["Section 265","Section 275","Section 300","Section 308"],a:0,e:"Section 265 defines stealing through fraudulent taking or conversion without claim of right."},
+{q:"What is the general punishment provision for theft?",o:["Section 272","Section 292","Section 301","Section 335"],a:0,e:"Section 272 provides the general punishment provision for theft, subject to special provisions."},
+{q:"What is the central additional feature of robbery compared with ordinary theft?",o:["A civil dispute","Violence or threat of violence in the statutory circumstances","A written contract","Possession for more than one week"],a:1,e:"Robbery involves theft accompanied by the legally required violence or threat."},
+{q:"Which section deals with aggravated robbery?",o:["Section 294","Section 265","Section 308","Section 335"],a:0,e:"Aggravated robbery is addressed by section 294."},
+{q:"Which case explains the proper approach to recent possession and a reasonably possible explanation?",o:["Chabala v The People","Sakala v The People","Kantukomwe v The People","Mwewa Murono v The People"],a:0,e:"Chabala v The People (1976) ZR 14 (SC) explains the recent possession inference."},
+{q:"What was the important distinction in Kantukomwe v The People?",o:["Theft and receiving stolen property","Murder and manslaughter","Assault and battery","Forgery and perjury"],a:0,e:"The Supreme Court distinguished the original theft from receiving stolen property."},
+{q:"Which section defines breaking and entering?",o:["Section 300","Section 292","Section 308","Section 335"],a:0,e:"Section 300 defines breaking and entering."},
+{q:"Which section deals with housebreaking and burglary?",o:["Section 301","Section 265","Section 309","Section 275"],a:0,e:"Section 301 addresses housebreaking and burglary."},
+{q:"Which section defines a false pretence?",o:["Section 308","Section 335","Section 264","Section 22"],a:0,e:"Section 308 defines false pretences."},
+{q:"Which section deals with malicious injury to property?",o:["Section 335","Section 292","Section 301","Section 272"],a:0,e:"Section 335 deals with malicious injuries to property."},
+{q:"What principle is associated with Sakala v The People?",o:["Common-purpose liability","The definition of theft","The meaning of false pretence","The definition of burglary"],a:0,e:"Sakala concerns liability for acts of confederates that are probable consequences of a common unlawful design."},
+{q:"Which provision addresses common purpose?",o:["Section 22","Section 264","Section 272","Section 308"],a:0,e:"Section 22 addresses offences committed by joint offenders in prosecution of a common purpose."},
+{q:"Does recent possession automatically prove that the accused committed the original theft?",o:["Yes, always","No, it is an inference assessed with all the circumstances","Only where the property is expensive","Only where the accused is unemployed"],a:1,e:"Recent possession is an evidential inference, not an automatic presumption."},
+{q:"What must the prosecution prove in a criminal case?",o:["Every element beyond reasonable doubt","Only that the accused was suspected","That the accused has no witnesses","That the complainant is wealthy"],a:0,e:"The prosecution bears the burden of proving every essential element beyond reasonable doubt."},
+{q:"Which section addresses stealing of motor vehicles?",o:["Section 281A","Section 335","Section 308","Section 300"],a:0,e:"Section 281A deals with stealing of motor vehicles."},
+{q:"Which section addresses stock theft?",o:["Section 275","Section 292","Section 301","Section 309A"],a:0,e:"Section 275 contains special provisions for stock theft."},
+{q:"Which section addresses obtaining a pecuniary advantage by false pretences?",o:["Section 309A","Section 264","Section 294","Section 335"],a:0,e:"Section 309A deals with obtaining a pecuniary advantage by false pretences."},
+{q:"A broken promise automatically amounts to a false pretence. True or false?",o:["True","False"],a:1,e:"A broken promise alone is not enough. The statutory definition and required state of mind must be proved."},
+{q:"Which section deals with counselling another person to commit an offence?",o:["Section 23","Section 335","Section 301","Section 275"],a:0,e:"Section 23 addresses counselling another person to commit an offence."},
+{q:"Which statement best describes a claim of right?",o:["A genuine belief in a legal entitlement to property","A desire to own property","A refusal to answer questions","A promise to return stolen property"],a:0,e:"A bona fide claim of right concerns a genuine belief in a legal entitlement."},
+{q:"Which case involved a motor vehicle found in the appellant's possession and a substituted receiving conviction?",o:["Kantukomwe v The People","Chabala v The People","Sakala v The People","Chiyambeni and Anor v People"],a:0,e:"Kantukomwe v The People (1981) ZR 125 (SC)."},
+{q:"What is the key mental element in the definition of false pretence under section 308?",o:["Knowledge that the representation is false or not believing it to be true","A desire to become famous","An intention to enter a building","A failure to pay a debt"],a:0,e:"Section 308 requires the representation to be false and made with the specified knowledge or belief."},
+{q:"Which of these is not automatically criminal damage under section 335?",o:["Accidental damage without the required wilful conduct","Wilfully breaking a neighbour's window unlawfully","Intentionally destroying another person's property unlawfully","Wilfully damaging property without lawful justification"],a:0,e:"Section 335(1) requires wilful and unlawful destruction or damage."},
+{q:"A person who waits outside as a driver during a planned theft may face liability. Which provisions are relevant?",o:["Sections 21–23","Sections 308–309A only","Section 335 only","Section 264 only"],a:0,e:"Sections 21–23 address principal offenders, common purpose and counselling."},
+{q:"What is the main difference between burglary and ordinary trespass?",o:["Burglary requires the statutory breaking, entry and criminal intention","Trespass always involves violence","Burglary only concerns vehicles","There is no legal difference"],a:0,e:"Burglary under section 301 has specific statutory ingredients."},
+{q:"Which case explains that a participant may be liable for a confederate's act that is a probable consequence of the common unlawful design?",o:["Sakala v The People","Chabala v The People","Kantukomwe v The People","Chiyambeni and Anor v People"],a:0,e:"Sakala v The People (1987) ZR 23 (SC)."},
+{q:"Which of the following best describes conversion?",o:["Dishonestly dealing with property for another's use contrary to the owner's rights","Simply looking at property","Borrowing property with permission","Reporting missing property"],a:0,e:"Conversion involves dealing with property in a manner inconsistent with the rights of the owner or special owner."},
+{q:"What is the correct approach when analysing a property offence problem?",o:["Identify the offence, state the law, apply the facts and conclude","State only the punishment","Assume the accused is guilty","Discuss unrelated offences"],a:0,e:"A sound answer identifies the issue, states the rule, applies it and reaches a reasoned conclusion."},
+{q:"Which provision addresses the general offence of robbery?",o:["Section 292","Section 294","Section 301","Section 335"],a:0,e:"Section 292 defines robbery."},
+{q:"Which provision addresses the definition of false pretence?",o:["Section 308","Section 309","Section 309A","Section 313"],a:0,e:"Section 308 defines false pretence."},
+{q:"What is the legal status of an explanation given by an accused found with recently stolen property?",o:["It must be considered if it might reasonably be true","It must always be rejected","The accused must prove it beyond reasonable doubt","It is irrelevant"],a:0,e:"Chabala requires the court to consider whether the explanation might reasonably be true."},
+{q:"Which provision concerns wilful and unlawful destruction or damage of property?",o:["Section 335","Section 272","Section 292","Section 300"],a:0,e:"Section 335 addresses malicious injuries to property."},
+{q:"Theft may involve conversion even where the accused was initially lawfully entrusted with property. True or false?",o:["True","False"],a:0,e:"Section 265 includes fraudulent conversion, which may arise after lawful possession."},
+{q:"What is the main focus of section 301?",o:["Housebreaking and burglary","False pretences","Stock theft","Criminal damage"],a:0,e:"Section 301 concerns housebreaking and burglary."},
+{q:"Which section deals with principal offenders?",o:["Section 21","Section 22","Section 23","Section 24"],a:0,e:"Section 21 addresses principal offenders."},
+{q:"Which Supreme Court case is associated with false pretences involving representations about magic?",o:["Kapasa v The People","Chabala v The People","Kantukomwe v The People","Sakala v The People"],a:0,e:"Wilson Makasa Kapasa v The People (1980) ZR 114 (SC)."}
+];
+
+let currentTopic=0;
+let completed=[];
+
+try{
+ const saved=localStorage.getItem(STORAGE_KEY);
+ const legacy=localStorage.getItem(LEGACY_KEY);
+ completed=JSON.parse(saved||legacy||"[]");
+ if(!Array.isArray(completed))completed=[];
+}catch(e){completed=[];}
+
+let assessmentAnswers={};
+let assessmentQuestions=[];
+let submitted=false;
+
+function saveProgress(){
+ localStorage.setItem(STORAGE_KEY,JSON.stringify(completed));
+ localStorage.setItem(LEGACY_KEY,JSON.stringify(completed));
+ updateProgress();
+}
+
+function updateProgress(){
+ const count=completed.length;
+ document.getElementById("progressFill").style.width=(count/topics.length*100)+"%";
+ document.getElementById("progressText").textContent=count+" of "+topics.length+" topics completed";
+ document.querySelectorAll(".topic-link").forEach((b,i)=>{
+  b.classList.toggle("completed",completed.includes(i));
+  b.classList.toggle("active",i===currentTopic);
+  b.textContent=(completed.includes(i)?"✓ ":"")+(i+1)+". "+topics[i].title;
+ });
+}
+
+function buildNavigation(){
+ const list=document.getElementById("topicList");
+ list.innerHTML="";
+ topics.forEach((topic,i)=>{
+  const b=document.createElement("button");
+  b.className="topic-link";
+  b.type="button";
+  b.onclick=()=>showTopic(i);
+  list.appendChild(b);
+ });
+ updateProgress();
+}
+
+function showTopic(index){
+ if(index<0||index>=topics.length)return;
+ currentTopic=index;
+ const topic=topics[index];
+ document.getElementById("lesson").innerHTML=`
+ <div class="eyebrow">CRIMINAL LAW II · TOPIC ${index+1} OF ${topics.length}</div>
+ <h2>${topic.title}</h2>
+ ${topic.content}
+ <div class="topic-footer">
+  <button class="secondary" ${index===0?"disabled":""} onclick="showTopic(${index-1})">← Previous topic</button>
+  <button class="gold" onclick="completeTopic(${index})">${completed.includes(index)?"✓ Completed":"Mark topic complete"}</button>
+  <button class="primary" ${index===topics.length-1?"disabled":""} onclick="showTopic(${index+1})">Next topic →</button>
+ </div>`;
+ updateProgress();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function completeTopic(index){
+ if(!completed.includes(index)){
+  completed.push(index);
+  saveProgress();
+ }
+ showTopic(index);
+}
+
+function resetProgress(){
+ if(confirm("Are you sure you want to reset all Module 4 topic progress on this device?")){
+  completed=[];
+  saveProgress();
+  showTopic(currentTopic);
+ }
+}
+
+function shuffle(array){
+ const a=[...array];
+ for(let i=a.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [a[i],a[j]]=[a[j],a[i]];
+ }
+ return a;
+}
+
+function startAssessment(){
+ assessmentQuestions=shuffle(questions).slice(0,12).map(q=>{
+  const opts=q.o.map((text,index)=>({text,correct:index===q.a}));
+  const mixed=shuffle(opts);
+  return {...q,options:mixed,correct:mixed.findIndex(x=>x.correct)};
+ });
+ assessmentAnswers={};
+ submitted=false;
+ renderAssessment();
+}
+
+function renderAssessment(){
+ const area=document.getElementById("assessmentArea");
+ area.innerHTML=`
+ <h3>Module 4 Assessment</h3>
+ <p>12 questions · 1 mark each · Recommended pass mark: 50%</p>
+ <div id="questionList"></div>
+ <button class="primary" id="submitAssessment" onclick="submitAssessment()">Submit assessment</button>
+ <div id="assessmentResult"></div>`;
+ const qList=document.getElementById("questionList");
+ assessmentQuestions.forEach((q,i)=>{
+  const div=document.createElement("div");
+  div.className="question";
+  const heading=document.createElement("b");
+  heading.textContent=(i+1)+". "+q.q;
+  div.appendChild(heading);
+  q.options.forEach((o,j)=>{
+   const label=document.createElement("label");
+   const input=document.createElement("input");
+   input.type="radio";
+   input.name="q"+i;
+   input.value=j;
+   input.onchange=()=>{assessmentAnswers[i]=j;};
+   label.appendChild(input);
+   label.append(" "+String.fromCharCode(65+j)+". "+o.text);
+   div.appendChild(label);
+  });
+  const feedback=document.createElement("div");
+  feedback.className="feedback";
+  feedback.id="feedback"+i;
+  div.appendChild(feedback);
+  qList.appendChild(div);
+ });
+}
+
+function submitAssessment(){
+ if(submitted)return;
+ const unanswered=assessmentQuestions.filter((q,i)=>assessmentAnswers[i]===undefined).length;
+ if(unanswered>0){
+  alert("Please answer all questions before submitting. Unanswered: "+unanswered);
+  return;
+ }
+ submitted=true;
+ let score=0;
+ assessmentQuestions.forEach((q,i)=>{
+  const correct=assessmentAnswers[i]===q.correct;
+  if(correct)score++;
+  const feedback=document.getElementById("feedback"+i);
+  feedback.className="feedback "+(correct?"correct":"incorrect");
+  feedback.textContent=(correct?"Correct. ":"Incorrect. ")+q.e;
+  document.querySelectorAll('input[name="q'+i+'"]').forEach(input=>{
+   input.disabled=true;
+  });
+ });
+ const percent=Math.round(score/assessmentQuestions.length*100);
+ const passed=percent>=50;
+ document.getElementById("assessmentResult").innerHTML=`
+ <h3>${passed?"Assessment passed":"Assessment not passed"}</h3>
+ <p><b>Your score: ${score} / 12 (${percent}%)</b></p>
+ <p>${passed?"Well done. You have reached the recommended pass mark.":"Review the topics and attempt another assessment to strengthen your understanding."}</p>
+ <button class="gold" onclick="startAssessment()">Attempt a new random assessment</button>`;
+ document.getElementById("submitAssessment").disabled=true;
+ document.getElementById("assessmentResult").scrollIntoView({behavior:"smooth"});
+}
+
+buildNavigation();
+showTopic(0);
+</script>
+</body>
+</html>

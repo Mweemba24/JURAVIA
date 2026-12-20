@@ -1,0 +1,779 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology Module 3 | LAWBRIDGE Zambia</title>
+<style>
+:root {
+  --navy:#101d35;
+  --navy2:#182b4b;
+  --gold:#d6ad54;
+  --light:#f4f6fa;
+  --white:#ffffff;
+  --text:#263247;
+  --muted:#68758a;
+  --border:#e1e6ee;
+  --green:#16865b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--light);color:var(--text);line-height:1.7}
+header{background:var(--navy);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:21px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--gold)}
+header small{color:#d8deea}
+.layout{display:grid;grid-template-columns:280px 1fr;min-height:calc(100vh - 75px)}
+aside{background:var(--navy2);color:white;padding:25px 18px}
+aside h3{color:var(--gold);font-size:14px;text-transform:uppercase;letter-spacing:1px}
+aside button{display:block;width:100%;text-align:left;background:transparent;color:#e6eaf1;border:0;border-radius:7px;padding:10px 12px;margin:3px 0;cursor:pointer;font-size:14px}
+aside button:hover,aside button.active{background:#2b4165;color:white}
+aside button.completed::after{content:" ✓";color:#65d6a1}
+.progress-wrap{margin:20px 5px;padding:14px;background:#213657;border-radius:9px}
+.progress-track{height:8px;background:#52627b;border-radius:10px;overflow:hidden;margin-top:8px}
+.progress-fill{height:100%;width:0;background:var(--gold);transition:.3s}
+main{padding:35px 5%;max-width:1150px;width:100%;margin:auto}
+.hero{background:var(--navy);color:white;padding:32px;border-radius:14px;margin-bottom:25px}
+.hero h1{margin:0 0 8px;font-size:29px}
+.hero p{color:#dbe3f0;margin:5px 0}
+.tag{display:inline-block;background:#344966;color:var(--gold);padding:5px 11px;border-radius:20px;font-size:12px;margin-bottom:12px}
+.lesson{display:none;background:white;border:1px solid var(--border);border-radius:12px;padding:28px;margin-bottom:20px}
+.lesson.active{display:block}
+.lesson h2{color:var(--navy);margin-top:0;font-size:24px}
+.lesson h3{color:#203b62;margin-top:25px}
+.lesson h4{color:#344b6c;margin-bottom:5px}
+.lesson p{margin:10px 0}
+.lesson li{margin:7px 0}
+.callout{background:#f0f4fa;border-left:4px solid var(--gold);padding:15px 18px;margin:18px 0;border-radius:5px}
+.example{background:#f1f8f5;border-left:4px solid var(--green);padding:15px 18px;margin:18px 0;border-radius:5px}
+.warning{background:#fff8e9;border-left:4px solid #d6ad54;padding:15px 18px;margin:18px 0;border-radius:5px}
+.casebox{border:1px solid var(--border);padding:16px;border-radius:9px;margin:15px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:11px;text-align:left;vertical-align:top}
+th{background:#edf1f7;color:var(--navy)}
+.actions{display:flex;justify-content:space-between;gap:10px;margin-top:25px;flex-wrap:wrap}
+.btn{border:0;padding:11px 19px;border-radius:7px;cursor:pointer;font-weight:700}
+.primary{background:var(--navy);color:white}
+.secondary{background:#e8edf5;color:var(--navy)}
+.gold{background:var(--gold);color:var(--navy)}
+.question{padding:15px;border:1px solid var(--border);border-radius:8px;margin:15px 0}
+.question label{display:block;margin:7px 0;cursor:pointer}
+.result{padding:15px;background:#edf7f1;border-radius:8px;margin-top:15px}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:800px){
+.layout{grid-template-columns:1fr}
+aside{padding:15px}
+aside nav{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+main{padding:20px 4%}
+.hero{padding:23px}
+.lesson{padding:20px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+  <small>Learn the Law. Understand Justice.</small>
+</header>
+
+<div class="layout">
+<aside>
+  <h3>Psychology | Module 3</h3>
+  <p style="font-size:13px;color:#c8d2e2">Approaches and Theoretical Perspectives</p>
+  <div class="progress-wrap">
+    <strong id="progressText">0 of 9 topics completed</strong>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+  <nav id="topiclist">
+    <button class="active" data-topic="0">1. Introduction to Approaches</button>
+    <button data-topic="1">2. Behavioural Approach</button>
+    <button data-topic="2">3. Social Learning Approach</button>
+    <button data-topic="3">4. Cognitive Approach</button>
+    <button data-topic="4">5. Biological Approach</button>
+    <button data-topic="5">6. Psychodynamic Approach</button>
+    <button data-topic="6">7. Humanistic Approach</button>
+    <button data-topic="7">8. Sociocultural Approach</button>
+    <button data-topic="8">9. Comparison and Application</button>
+  </nav>
+  <hr style="border-color:#40516c;margin:20px 0">
+  <button onclick="location.href='psychology-module-2.html'">← Module 2</button>
+  <button onclick="location.href='psychology-home.html'">Course Homepage</button>
+  <button onclick="location.href='psychology-module-4.html'">Next Module →</button>
+</aside>
+
+<main>
+<div class="hero">
+  <span class="tag">FIRST YEAR PSYCHOLOGY</span>
+  <h1>Module 3: Approaches and Theoretical Perspectives in Psychology</h1>
+  <p>Understanding the different ways psychologists explain human behaviour and mental processes.</p>
+  <p><strong>Learning objective:</strong> Explain, compare and apply the major approaches used in psychology.</p>
+</div>
+
+<section class="lesson active">
+<h2>1. Introduction to Psychological Approaches</h2>
+<h3>Meaning of a psychological approach</h3>
+<p>A psychological approach is a general way of explaining human behaviour and mental processes. It provides a particular point of view through which psychologists study why people think, feel and behave in certain ways.</p>
+<p>Human behaviour is complex. A person's actions may be influenced by their environment, thoughts, biological processes, past experiences, personal choices and the society in which they live. Different psychological approaches concentrate on different parts of this explanation.</p>
+
+<div class="example">
+<strong>Example: A student who performs poorly in examinations</strong>
+<p>Different psychologists may explain the same poor performance differently:</p>
+<ul>
+<li>A behavioural psychologist may investigate the student's study habits and rewards or punishments.</li>
+<li>A social learning psychologist may investigate the people the student observes and imitates.</li>
+<li>A cognitive psychologist may examine the student's memory, attention and understanding.</li>
+<li>A biological psychologist may consider sleep, brain functioning and other biological influences.</li>
+<li>A psychodynamic psychologist may explore unconscious conflicts and earlier experiences.</li>
+<li>A humanistic psychologist may consider the student's personal goals, confidence and motivation.</li>
+<li>A sociocultural psychologist may examine family expectations, culture, poverty and social pressures.</li>
+</ul>
+</div>
+
+<h3>Why are there different approaches?</h3>
+<p>No single explanation can fully account for every aspect of human behaviour. Different approaches developed because psychologists asked different questions and used different methods to understand people.</p>
+<p>Some psychologists concentrated on observable actions. Others examined thinking, unconscious processes, the brain, personal development or social relationships.</p>
+
+<h3>Approach and school of psychology</h3>
+<p>A school of psychology is a recognised tradition or system of thought that influenced the development of the discipline. An approach is a broader way of explaining behaviour and mental processes. The terms can overlap, and some schools have influenced modern approaches.</p>
+
+<div class="callout">
+<strong>Important distinction:</strong> Module 2 examined the historical schools of psychology. This module concentrates on how different perspectives explain behaviour and how those explanations can be applied.
+</div>
+
+<h3>Learning outcomes</h3>
+<p>By the end of this module, a student should be able to:</p>
+<ul>
+<li>Define a psychological approach.</li>
+<li>Explain the behavioural and social learning approaches.</li>
+<li>Describe the cognitive and biological approaches.</li>
+<li>Explain the psychodynamic and humanistic approaches.</li>
+<li>Discuss the sociocultural approach.</li>
+<li>Compare the approaches using examples of human behaviour.</li>
+<li>Apply psychological approaches to everyday situations.</li>
+</ul>
+</section>
+
+<section class="lesson">
+<h2>2. The Behavioural Approach</h2>
+<h3>Meaning and central idea</h3>
+<p>The behavioural approach, also called behaviourism, explains behaviour by concentrating on actions that can be observed and studied. It emphasises the influence of the environment and learning experiences on behaviour.</p>
+<p>Behaviourists argue that many behaviours are learned through interaction with the environment. They therefore study how experiences, conditioning, rewards and punishments influence the way people act.</p>
+
+<h3>Key psychologists</h3>
+<div class="casebox">
+<h4>John B. Watson</h4>
+<p>Watson was an important figure in the development of behaviourism. He argued that psychology should concentrate on observable behaviour rather than depending mainly on the study of private mental experiences.</p>
+<h4>Ivan Pavlov</h4>
+<p>Pavlov's experiments with dogs helped explain classical conditioning. His work demonstrated that an organism can learn to associate one stimulus with another.</p>
+<h4>B. F. Skinner</h4>
+<p>Skinner developed influential work on operant conditioning. He examined how consequences following behaviour can influence whether that behaviour is repeated.</p>
+</div>
+
+<h3>Classical conditioning</h3>
+<p>Classical conditioning is a form of learning in which an organism learns to associate two stimuli. A stimulus that previously did not produce a particular response can eventually produce that response after repeated association with another stimulus.</p>
+<p>Pavlov demonstrated this process through experiments involving dogs, food and a sound. Food naturally produced salivation. After the sound was repeatedly associated with food, the sound alone could produce salivation.</p>
+<h4>Important terms</h4>
+<ul>
+<li><strong>Unconditioned stimulus:</strong> A stimulus that naturally produces a response, such as food.</li>
+<li><strong>Unconditioned response:</strong> A natural response, such as salivation when food is presented.</li>
+<li><strong>Neutral stimulus:</strong> A stimulus that initially does not produce the target response, such as a sound before conditioning.</li>
+<li><strong>Conditioned stimulus:</strong> A previously neutral stimulus that produces a learned response after association.</li>
+<li><strong>Conditioned response:</strong> The learned response to the conditioned stimulus.</li>
+</ul>
+
+<div class="example">
+<strong>Everyday example:</strong>
+A child repeatedly experiences fear whenever a particular sound is followed by a frightening event. Eventually, the sound alone may cause the child to feel afraid. This illustrates how associations can influence emotional responses.
+</div>
+
+<h3>Operant conditioning</h3>
+<p>Operant conditioning is learning through the consequences of behaviour. Behaviour may become more or less likely depending on what follows it.</p>
+<ul>
+<li><strong>Positive reinforcement:</strong> Adding something desirable to increase a behaviour. For example, praising a student for completing assignments.</li>
+<li><strong>Negative reinforcement:</strong> Removing something unpleasant to increase a behaviour. For example, a student completes work to avoid repeated reminders.</li>
+<li><strong>Positive punishment:</strong> Adding an unpleasant consequence to reduce a behaviour.</li>
+<li><strong>Negative punishment:</strong> Removing something desirable to reduce a behaviour.</li>
+</ul>
+<div class="warning">
+<strong>Do not confuse negative reinforcement with punishment.</strong> Reinforcement increases the likelihood of behaviour. Punishment aims to decrease it. Positive means something is added; negative means something is removed.
+</div>
+
+<h3>Application of the behavioural approach</h3>
+<p>The behavioural approach can be applied in schools, homes, workplaces and behaviour-management programmes.</p>
+<p>For example, a teacher may encourage regular attendance by recognising students who attend consistently. A parent may encourage a child to complete household responsibilities through praise. In both examples, consequences are used to influence behaviour.</p>
+
+<h3>Strengths</h3>
+<ul>
+<li>It encourages systematic observation and scientific investigation.</li>
+<li>It explains how environmental experiences can shape behaviour.</li>
+<li>It has practical applications in education and behaviour modification.</li>
+<li>Conditioning provides useful explanations for certain learned responses and habits.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>It may give insufficient attention to thoughts, emotions and other internal processes.</li>
+<li>It can underestimate biological influences on behaviour.</li>
+<li>Human behaviour is not always explained by conditioning alone.</li>
+<li>People can make decisions and interpret experiences differently even in similar environments.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> The behavioural approach explains behaviour mainly through observable actions, environmental influences and learning through conditioning.</div>
+</section>
+
+<section class="lesson">
+<h2>3. The Social Learning Approach</h2>
+<h3>Meaning</h3>
+<p>The social learning approach explains that people can learn behaviour by observing other people. Learning does not always require a person to experience a reward or punishment directly. People may watch what others do and learn from the consequences those people receive.</p>
+<p>This approach recognises the importance of observation, imitation and modelling in human learning.</p>
+
+<h3>Albert Bandura</h3>
+<p>Albert Bandura is closely associated with social learning theory. His work challenged the idea that learning takes place only through direct conditioning. He demonstrated that observation of other people can also influence behaviour.</p>
+
+<h3>Bandura's Bobo doll experiment</h3>
+<p>Bandura investigated whether children would imitate aggressive behaviour after observing adults behaving aggressively towards an inflatable toy known as a Bobo doll.</p>
+<p>Children who observed aggressive adult behaviour were more likely to reproduce similar actions. The experiment is commonly used to explain observational learning and the influence of role models.</p>
+<div class="callout">
+<strong>Importance of the experiment:</strong> It demonstrated that children can acquire behaviour by observing others. They do not always need to be directly rewarded before learning a behaviour.
+</div>
+
+<h3>Processes involved in observational learning</h3>
+<ol>
+<li><strong>Attention:</strong> The learner must pay attention to the behaviour being demonstrated.</li>
+<li><strong>Retention:</strong> The learner must remember what was observed.</li>
+<li><strong>Reproduction:</strong> The learner must have the ability to reproduce the behaviour.</li>
+<li><strong>Motivation:</strong> The learner must have a reason or motivation to perform the behaviour.</li>
+</ol>
+
+<h3>Role of models</h3>
+<p>A model is a person whose behaviour is observed and may be copied by another person. Models can include parents, teachers, friends, community leaders, celebrities and people presented through television or social media.</p>
+<div class="example">
+<strong>Example:</strong> A young person regularly watches a respected footballer demonstrate discipline, training and respect for teammates. The young person may imitate these behaviours because the footballer is seen as a role model.
+</div>
+
+<h3>Vicarious reinforcement</h3>
+<p>Vicarious reinforcement occurs when a person observes another person being rewarded for a particular behaviour. The observer may become more likely to perform that behaviour because they have seen its positive consequences.</p>
+<p>Vicarious punishment occurs when a person observes another person receiving an unpleasant consequence for an action. The observer may become less likely to perform that action.</p>
+
+<h3>Application</h3>
+<ul>
+<li>Children may learn manners by observing adults.</li>
+<li>Students may develop study habits by observing successful classmates.</li>
+<li>People may imitate behaviour displayed in films and on social media.</li>
+<li>Teachers can demonstrate appropriate conduct for learners to follow.</li>
+</ul>
+
+<h3>Strengths</h3>
+<ul>
+<li>It explains learning that occurs without direct rewards or punishments.</li>
+<li>It recognises the influence of family, peers and society.</li>
+<li>It helps explain how children acquire social behaviour.</li>
+<li>It has useful applications in education and public behaviour programmes.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>Not everyone imitates the same model.</li>
+<li>People may observe behaviour without reproducing it.</li>
+<li>Personal differences and biological influences may affect imitation.</li>
+<li>Observation alone may not explain every type of learning.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> Social learning emphasises observation, imitation, modelling and learning from the consequences experienced by other people.</div>
+</section>
+
+<section class="lesson">
+<h2>4. The Cognitive Approach</h2>
+<h3>Meaning</h3>
+<p>The cognitive approach studies mental processes involved in acquiring, processing, storing and using information. It examines how people think, remember, perceive, pay attention, understand language, solve problems and make decisions.</p>
+<p>Unlike an approach that concentrates mainly on observable actions, the cognitive approach recognises that internal mental processes are important in explaining behaviour.</p>
+
+<h3>Main areas of study</h3>
+<ul>
+<li><strong>Perception:</strong> How people organise and interpret information received through their senses.</li>
+<li><strong>Attention:</strong> How people concentrate on selected information while other information may be ignored.</li>
+<li><strong>Memory:</strong> How information is encoded, stored and retrieved.</li>
+<li><strong>Thinking:</strong> Mental activity involved in reasoning and understanding.</li>
+<li><strong>Problem-solving:</strong> The process of identifying problems and finding possible solutions.</li>
+<li><strong>Language:</strong> How people understand and use words and symbols to communicate.</li>
+<li><strong>Decision-making:</strong> How people evaluate information and select courses of action.</li>
+</ul>
+
+<h3>Important psychologists</h3>
+<div class="casebox">
+<h4>Jean Piaget</h4>
+<p>Piaget is associated with cognitive development. His work examined how children's thinking develops as they grow. He proposed stages of cognitive development and explained how children actively construct knowledge through interaction with their surroundings.</p>
+<h4>Lev Vygotsky</h4>
+<p>Vygotsky emphasised the importance of social interaction and culture in cognitive development. He explained that learning can be supported through guidance from adults and more knowledgeable people.</p>
+</div>
+
+<h3>How the cognitive approach explains behaviour</h3>
+<p>The cognitive approach suggests that people do not simply react automatically to events. They interpret information, remember experiences, form beliefs and make decisions. These mental processes can influence their behaviour.</p>
+<div class="example">
+<strong>Example: Fear of public speaking</strong>
+<p>Two students may be asked to address the same audience. One student thinks, "I have prepared well and I can do this." The other thinks, "Everyone will laugh at me if I make a mistake." Their different interpretations may influence their confidence and behaviour.</p>
+<p>The cognitive approach would examine the thoughts, expectations and beliefs contributing to their reactions.</p>
+</div>
+
+<h3>Information processing</h3>
+<p>A useful way of understanding cognition is to compare the mind to an information-processing system. Information is received, attended to, interpreted, stored and later retrieved when needed.</p>
+<p>For example, a law student listens to a lecture, concentrates on important points, connects them with existing knowledge, stores information in memory and retrieves it when answering an examination question.</p>
+
+<h3>Applications</h3>
+<ul>
+<li>Education: understanding memory, attention and learning difficulties.</li>
+<li>Problem-solving: helping people examine how they approach difficult situations.</li>
+<li>Psychological interventions: identifying unhelpful patterns of thinking.</li>
+<li>Communication: understanding how people interpret information and messages.</li>
+</ul>
+
+<h3>Strengths</h3>
+<ul>
+<li>It gives importance to internal mental processes.</li>
+<li>It helps explain memory, thinking, perception and decision-making.</li>
+<li>It has practical value in education and psychological treatment.</li>
+<li>Many cognitive processes can be investigated through systematic research.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>Some mental processes are difficult to observe directly.</li>
+<li>Comparing the mind to a computer may oversimplify human experience.</li>
+<li>It may not give enough attention to emotions, culture or biological influences if used alone.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> The cognitive approach explains behaviour by examining the mental processes through which people receive, interpret, remember and use information.</div>
+</section>
+
+<section class="lesson">
+<h2>5. The Biological Approach</h2>
+<h3>Meaning</h3>
+<p>The biological approach explains behaviour and mental processes by examining the biological systems of the human body. It focuses particularly on the brain, nervous system, genes, hormones and neurotransmitters.</p>
+<p>It recognises that human thoughts, feelings and actions are connected to physical processes within the body.</p>
+
+<h3>Main areas of investigation</h3>
+<h4>1. The brain</h4>
+<p>The brain is a central organ of the nervous system. It is involved in processes such as memory, emotions, movement, language, reasoning and decision-making. Different areas of the brain have specialised functions, although many activities involve communication between several areas.</p>
+
+<h4>2. The nervous system</h4>
+<p>The nervous system receives information, processes it and helps coordinate responses. It includes the central nervous system, consisting of the brain and spinal cord, and the peripheral nervous system, which connects the central nervous system to the rest of the body.</p>
+
+<h4>3. Genetics</h4>
+<p>Genes are units of heredity that contribute to biological characteristics. Genetic factors may influence certain aspects of behaviour, temperament and vulnerability to some psychological conditions. However, genes do not operate in isolation; environmental experiences also matter.</p>
+
+<h4>4. Hormones</h4>
+<p>Hormones are chemical messengers produced by glands. They travel through the bloodstream and influence bodily processes. Hormonal activity can be associated with changes in mood, stress responses, growth and other aspects of human functioning.</p>
+
+<h4>5. Neurotransmitters</h4>
+<p>Neurotransmitters are chemical substances that help nerve cells communicate. They play important roles in processes involving mood, attention, movement and other functions.</p>
+
+<div class="example">
+<strong>Example: Stress during examinations</strong>
+<p>When a student experiences stress, the body may activate systems involved in the stress response. Changes in bodily activity may influence alertness, concentration and emotional reactions. The biological approach examines these physical processes and how they relate to behaviour.</p>
+</div>
+
+<h3>How the biological approach explains behaviour</h3>
+<p>Suppose a person experiences difficulties with sleep, concentration and mood. A biological psychologist may investigate sleep patterns, brain activity, medical factors, hormonal influences and other biological processes. This does not mean that every difficulty has a purely biological cause. Social and psychological factors may also contribute.</p>
+
+<h3>Applications</h3>
+<ul>
+<li>Understanding the relationship between brain functioning and behaviour.</li>
+<li>Research into neurological and psychological conditions.</li>
+<li>Studying sleep, stress and emotional responses.</li>
+<li>Investigating the effects of genetics and hormones on behaviour.</li>
+</ul>
+
+<h3>Strengths</h3>
+<ul>
+<li>It provides scientific explanations based on biological processes.</li>
+<li>It helps explain the relationship between the brain and behaviour.</li>
+<li>It contributes to medical and psychological research.</li>
+<li>It helps explain why biological differences may influence individual behaviour.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>It may overemphasise biological explanations if used alone.</li>
+<li>It cannot fully explain the influence of culture, relationships and personal experiences.</li>
+<li>Biological associations do not always prove that a biological factor directly caused a behaviour.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> The biological approach investigates how the brain, nervous system, genes, hormones and neurotransmitters influence behaviour and mental processes.</div>
+</section>
+
+<section class="lesson">
+<h2>6. The Psychodynamic Approach</h2>
+<h3>Meaning</h3>
+<p>The psychodynamic approach explains behaviour by examining unconscious mental processes, internal conflicts and the influence of earlier experiences. It is historically associated with Sigmund Freud's psychoanalytic theory.</p>
+<p>The central idea is that some influences on behaviour operate outside a person's immediate conscious awareness. A person may therefore act or feel in ways that are influenced by thoughts, desires or conflicts they do not fully recognise.</p>
+
+<h3>Sigmund Freud</h3>
+<p>Freud was an influential figure in the development of psychoanalysis. He argued that unconscious processes and childhood experiences could influence adult personality and behaviour.</p>
+
+<h3>Levels of awareness</h3>
+<p>Freud used the concepts of conscious, preconscious and unconscious mental activity to explain different levels of awareness.</p>
+<ul>
+<li><strong>Conscious:</strong> Thoughts and experiences a person is currently aware of.</li>
+<li><strong>Preconscious:</strong> Information that is not currently in awareness but can be brought into awareness.</li>
+<li><strong>Unconscious:</strong> Mental processes and wishes that are outside ordinary conscious awareness but may influence behaviour.</li>
+</ul>
+
+<h3>Freud's structure of personality</h3>
+<h4>The id</h4>
+<p>The id represents basic instinctual drives and seeks immediate satisfaction. It operates according to the pleasure principle and does not normally consider social rules or long-term consequences.</p>
+<h4>The ego</h4>
+<p>The ego operates according to the reality principle. It attempts to balance the demands of the id with the limitations of the external world.</p>
+<h4>The superego</h4>
+<p>The superego represents internalised moral standards, values and rules. It influences a person's sense of right and wrong.</p>
+
+<div class="example">
+<strong>Example: Temptation to cheat in an examination</strong>
+<p>A student is tempted to cheat because it may help them obtain a high mark. The id may be understood as seeking immediate satisfaction. The superego may represent the student's internalised moral standards against dishonesty. The ego attempts to deal with the conflict while considering reality and consequences.</p>
+<p>This is an illustration of Freud's theoretical model, not a scientifically established description of every decision.</p>
+</div>
+
+<h3>Defence mechanisms</h3>
+<p>In psychoanalytic theory, defence mechanisms are psychological processes through which the ego attempts to manage anxiety or internal conflict. Examples include:</p>
+<ul>
+<li><strong>Repression:</strong> Keeping distressing thoughts or experiences outside conscious awareness.</li>
+<li><strong>Denial:</strong> Refusing to accept an uncomfortable reality.</li>
+<li><strong>Projection:</strong> Attributing one's own unacceptable feelings or thoughts to another person.</li>
+<li><strong>Rationalisation:</strong> Giving an acceptable explanation for behaviour when the actual motive may be uncomfortable.</li>
+<li><strong>Displacement:</strong> Directing feelings towards a different and often safer target.</li>
+</ul>
+
+<h3>Importance of childhood experiences</h3>
+<p>The psychodynamic approach gives considerable importance to early childhood experiences. Freud believed that early relationships and experiences could influence personality development and later behaviour.</p>
+
+<h3>Applications</h3>
+<ul>
+<li>Exploring emotional conflicts and personal experiences in therapy.</li>
+<li>Examining the influence of early relationships on later behaviour.</li>
+<li>Studying unconscious motives and emotional reactions.</li>
+</ul>
+
+<h3>Strengths</h3>
+<ul>
+<li>It drew attention to unconscious mental processes.</li>
+<li>It highlighted the possible influence of childhood experiences.</li>
+<li>It contributed to the development of talking therapies and personality theory.</li>
+<li>It encouraged attention to emotional conflicts and personal history.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>Some of Freud's ideas are difficult to test scientifically.</li>
+<li>His theories have been criticised for relying on limited evidence and interpretation.</li>
+<li>Some explanations may give excessive importance to unconscious conflicts and childhood experiences.</li>
+<li>Modern psychology does not accept all Freudian claims as established scientific facts.</li>
+</ul>
+<div class="warning"><strong>Academic caution:</strong> Freud's theories are historically influential, but they remain subject to debate and criticism. Explain them as theoretical contributions rather than treating every claim as proven fact.</div>
+<div class="callout"><strong>Key point:</strong> The psychodynamic approach emphasises unconscious processes, internal conflicts and the possible influence of early experiences on behaviour.</div>
+</section>
+
+<section class="lesson">
+<h2>7. The Humanistic Approach</h2>
+<h3>Meaning</h3>
+<p>The humanistic approach emphasises human dignity, personal choice, free will, individual experience and the ability of people to develop their potential.</p>
+<p>It developed partly as a response to approaches that were seen as giving too much attention to abnormal behaviour, unconscious conflict or environmental control. Humanistic psychologists placed greater emphasis on positive human development and personal growth.</p>
+
+<h3>Key psychologists</h3>
+<div class="casebox">
+<h4>Abraham Maslow</h4>
+<p>Maslow developed the hierarchy of needs, which explains human motivation through different levels of needs. He was interested in how people can move towards personal growth and self-actualisation.</p>
+<h4>Carl Rogers</h4>
+<p>Rogers emphasised personal experience, self-concept and the importance of supportive relationships. His work included the person-centred approach to counselling.</p>
+<h4>Clark Moustakas</h4>
+<p>Moustakas was among the humanistic thinkers associated with the development of a positive approach to understanding human experience and potential.</p>
+</div>
+
+<h3>Maslow's hierarchy of needs</h3>
+<p>Maslow proposed that human motivation can be understood through a hierarchy of needs. His model is commonly presented in five levels:</p>
+<ol>
+<li><strong>Physiological needs:</strong> Basic needs necessary for survival, such as food, water, rest and shelter.</li>
+<li><strong>Safety needs:</strong> Protection, security, stability and freedom from danger.</li>
+<li><strong>Love and belonging:</strong> Friendship, affection, family relationships and acceptance.</li>
+<li><strong>Esteem needs:</strong> Respect, confidence, achievement and recognition.</li>
+<li><strong>Self-actualisation:</strong> Developing one's abilities and striving to achieve personal potential.</li>
+</ol>
+
+<div class="example">
+<strong>Example: A university student</strong>
+<p>A student who lacks food and secure accommodation may find it difficult to concentrate on academic development. Once basic needs and security are addressed, the student may focus more on friendships, achievement, confidence and reaching personal academic goals.</p>
+</div>
+
+<h3>Self-actualisation</h3>
+<p>Self-actualisation refers to the process of developing and realising one's potential. It involves using personal abilities, pursuing meaningful goals and striving to become the best version of oneself.</p>
+
+<h3>Carl Rogers and personal development</h3>
+<p>Rogers placed importance on the self-concept, which refers to how a person understands and views themselves. He argued that supportive relationships can help individuals develop in a healthy way.</p>
+<p>Three important ideas associated with his person-centred approach are:</p>
+<ul>
+<li><strong>Genuineness:</strong> Being genuine and honest in a helping relationship.</li>
+<li><strong>Empathy:</strong> Making an effort to understand another person's experiences and feelings.</li>
+<li><strong>Unconditional positive regard:</strong> Showing acceptance and respect without making a person's worth depend on meeting certain conditions.</li>
+</ul>
+
+<h3>Applications</h3>
+<ul>
+<li>Guidance and counselling.</li>
+<li>Education that encourages student development and confidence.</li>
+<li>Personal development and goal setting.</li>
+<li>Supportive relationships in families and workplaces.</li>
+</ul>
+
+<h3>Strengths</h3>
+<ul>
+<li>It recognises personal choice and human dignity.</li>
+<li>It focuses on positive growth and individual potential.</li>
+<li>It encourages supportive and respectful relationships.</li>
+<li>It has influenced counselling and educational practice.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>Some concepts, such as self-actualisation, can be difficult to measure precisely.</li>
+<li>It may place too much emphasis on personal choice while overlooking social and economic restrictions.</li>
+<li>Not all people follow the same order of needs or development.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> The humanistic approach emphasises free will, personal responsibility, dignity, growth and the development of human potential.</div>
+</section>
+
+<section class="lesson">
+<h2>8. The Sociocultural Approach</h2>
+<h3>Meaning</h3>
+<p>The sociocultural approach explains behaviour by examining the influence of society, culture, social relationships and the environment in which people live.</p>
+<p>It recognises that human beings do not develop or behave in isolation. Their beliefs, values, language, traditions, family relationships and social institutions can influence how they think and act.</p>
+
+<h3>Culture and behaviour</h3>
+<p>Culture refers to shared beliefs, values, customs, practices, knowledge and ways of life within a group or society. Culture can influence how people communicate, express emotions, understand responsibility and relate to others.</p>
+<div class="example">
+<strong>Example:</strong> In one family or community, young people may be expected to consult older relatives before making important decisions. In another setting, young people may be encouraged to make independent decisions. These differences may influence behaviour and expectations.
+</div>
+
+<h3>Social relationships</h3>
+<p>Family, friends, schools, workplaces, religious communities and other social groups can influence behaviour. People may learn social rules, expectations and acceptable conduct through interaction with others.</p>
+
+<h3>Social institutions</h3>
+<p>Social institutions are organised structures within society that shape people's lives. Examples include:</p>
+<ul>
+<li><strong>Family:</strong> Influences early socialisation, values and behaviour.</li>
+<li><strong>Education:</strong> Develops knowledge, skills, discipline and social interaction.</li>
+<li><strong>Religion:</strong> May influence moral values, beliefs and community relationships.</li>
+<li><strong>Government and law:</strong> Establish rules and institutions that influence conduct.</li>
+<li><strong>Media:</strong> Provides information and messages that may influence attitudes and behaviour.</li>
+</ul>
+
+<h3>Lev Vygotsky and social influence</h3>
+<p>Vygotsky's work on cognitive development emphasised the importance of social interaction and cultural context in learning. He argued that children develop knowledge and skills through interaction with other people and through cultural tools such as language.</p>
+<p>His work is also important to the understanding of learning through guidance and support from adults or more knowledgeable individuals.</p>
+
+<h3>Application to everyday life</h3>
+<p>The sociocultural approach can help explain differences in behaviour between individuals raised in different social environments. It can also help explain how peer pressure, family expectations, cultural values and social inequality influence people's opportunities and decisions.</p>
+
+<h3>Strengths</h3>
+<ul>
+<li>It recognises that people are influenced by their social environment.</li>
+<li>It helps explain cultural differences in behaviour.</li>
+<li>It gives importance to family, relationships and social institutions.</li>
+<li>It is useful in education and understanding community behaviour.</li>
+</ul>
+<h3>Limitations</h3>
+<ul>
+<li>It may understate individual differences and personal choice if used alone.</li>
+<li>People within the same culture do not necessarily behave in the same way.</li>
+<li>It can be difficult to separate cultural influences from biological and individual psychological factors.</li>
+</ul>
+<div class="callout"><strong>Key point:</strong> The sociocultural approach explains behaviour by examining culture, relationships, social expectations and the wider social environment.</div>
+</section>
+
+<section class="lesson">
+<h2>9. Comparing and Applying the Approaches</h2>
+<h3>Comparison of the major approaches</h3>
+<table>
+<tr><th>Approach</th><th>Main focus</th><th>Key name or contribution</th></tr>
+<tr><td>Behavioural</td><td>Observable behaviour, conditioning and environmental consequences.</td><td>Watson, Pavlov and Skinner.</td></tr>
+<tr><td>Social learning</td><td>Observation, imitation, modelling and vicarious learning.</td><td>Albert Bandura.</td></tr>
+<tr><td>Cognitive</td><td>Thinking, memory, attention, perception and problem-solving.</td><td>Jean Piaget; Lev Vygotsky's work on cognitive development.</td></tr>
+<tr><td>Biological</td><td>Brain, nervous system, genes, hormones and neurotransmitters.</td><td>Biological psychology and neuroscience.</td></tr>
+<tr><td>Psychodynamic</td><td>Unconscious processes, internal conflicts and early experiences.</td><td>Sigmund Freud.</td></tr>
+<tr><td>Humanistic</td><td>Free will, personal choice, growth and potential.</td><td>Abraham Maslow and Carl Rogers.</td></tr>
+<tr><td>Sociocultural</td><td>Culture, social relationships and social institutions.</td><td>Vygotsky's work on social and cultural influences on learning.</td></tr>
+</table>
+
+<h3>Applying the approaches to one situation</h3>
+<p>Consider a student who repeatedly misses lectures and performs poorly in examinations.</p>
+<div class="casebox">
+<h4>Behavioural explanation</h4>
+<p>The student may have developed habits through environmental reinforcement. The psychologist would investigate the consequences and routines associated with attendance and studying.</p>
+<h4>Social learning explanation</h4>
+<p>The student may be influenced by friends who regularly miss lectures. The psychologist would examine the role of imitation and peer models.</p>
+<h4>Cognitive explanation</h4>
+<p>The student may have difficulties with concentration, memory, planning or negative beliefs about academic ability.</p>
+<h4>Biological explanation</h4>
+<p>Sleep difficulties, illness or other biological factors may affect concentration and academic performance.</p>
+<h4>Psychodynamic explanation</h4>
+<p>The psychologist may explore emotional conflicts or earlier experiences that could be influencing the student's behaviour.</p>
+<h4>Humanistic explanation</h4>
+<p>The student may lack a sense of purpose, confidence or motivation to pursue personal goals.</p>
+<h4>Sociocultural explanation</h4>
+<p>Family responsibilities, financial difficulties, social expectations or the student's wider environment may affect attendance and academic performance.</p>
+</div>
+
+<h3>Why no single approach is always sufficient</h3>
+<p>Each approach offers a different explanation. In real life, behaviour may result from several interacting influences. For example, a student's poor academic performance may involve poor study habits, negative thinking, financial pressure, lack of sleep and family responsibilities.</p>
+<p>Using more than one approach can therefore provide a fuller understanding of the situation.</p>
+
+<h3>Eclectic approach</h3>
+<p>An eclectic approach involves drawing ideas and methods from different psychological approaches rather than relying entirely on one perspective. Many psychologists use ideas from different traditions depending on the problem they are investigating or addressing.</p>
+<div class="example">
+<strong>Example:</strong> When helping a student improve academic performance, a counsellor or educator may examine study habits, thinking patterns, motivation, health and family circumstances. This combines insights from different approaches.
+</div>
+
+<h3>Revision summary</h3>
+<ul>
+<li>The behavioural approach emphasises observable behaviour and conditioning.</li>
+<li>The social learning approach emphasises learning by observation and imitation.</li>
+<li>The cognitive approach studies mental processes such as memory and thinking.</li>
+<li>The biological approach examines the influence of physical and biological systems.</li>
+<li>The psychodynamic approach emphasises unconscious processes and early experiences.</li>
+<li>The humanistic approach emphasises personal choice and human potential.</li>
+<li>The sociocultural approach examines the influence of society and culture.</li>
+<li>The eclectic approach draws on more than one psychological perspective.</li>
+</ul>
+
+<h3>Short-answer revision questions</h3>
+<ol>
+<li>What is meant by a psychological approach?</li>
+<li>Explain the main idea of the behavioural approach.</li>
+<li>Distinguish between classical and operant conditioning.</li>
+<li>Explain positive and negative reinforcement.</li>
+<li>What is observational learning?</li>
+<li>Describe the importance of Bandura's Bobo doll experiment.</li>
+<li>Identify four mental processes studied by cognitive psychologists.</li>
+<li>Explain the role of the brain in the biological approach.</li>
+<li>What is meant by unconscious mental processes?</li>
+<li>Distinguish between the id, ego and superego.</li>
+<li>Explain Maslow's hierarchy of needs.</li>
+<li>What is self-actualisation?</li>
+<li>Explain how culture may influence behaviour.</li>
+<li>What is an eclectic approach?</li>
+<li>Why may different approaches be needed to explain one behaviour?</li>
+</ol>
+
+<h3>Essay questions</h3>
+<ol>
+<li>Discuss the behavioural approach to psychology, explaining its main assumptions, key contributors, applications, strengths and limitations.</li>
+<li>Explain the contribution of Albert Bandura to the understanding of social learning.</li>
+<li>Discuss the cognitive approach and its importance in understanding human behaviour.</li>
+<li>Examine the biological approach and explain how biological processes influence behaviour.</li>
+<li>Discuss Freud's psychodynamic approach, including the structure of personality and the concept of the unconscious.</li>
+<li>Explain Maslow's hierarchy of needs and discuss its relevance to human motivation.</li>
+<li>Discuss the influence of culture and social relationships on human behaviour.</li>
+<li>Compare the major psychological approaches and explain why an eclectic approach may be useful.</li>
+</ol>
+</section>
+
+<section class="lesson">
+<h2>Module 3 Assessment</h2>
+<p><strong>Instructions:</strong> Answer all 10 questions. Each question carries one mark. Select one answer for each question. A pass mark is 50%.</p>
+<div id="quiz"></div>
+<button class="btn primary" onclick="submitQuiz()">Submit Assessment</button>
+<div id="quizResult"></div>
+</section>
+
+<div class="actions">
+<button class="btn secondary" onclick="previousTopic()">← Previous Topic</button>
+<button class="btn gold" onclick="markComplete()">Mark Topic Complete ✓</button>
+<button class="btn primary" onclick="nextTopic()">Next Topic →</button>
+</div>
+</main>
+</div>
+
+<footer>
+LAWBRIDGE ZAMBIA | Learn the Law. Understand Justice.<br>
+Psychology – First Year Learning Programme
+</footer>
+
+<script>
+const STORAGE_KEY="lawbridge_psychology_done";
+const MODULE=3;
+const lessons=[...document.querySelectorAll(".lesson")];
+const navButtons=[...document.querySelectorAll("#topiclist button")];
+let current=0;
+let completed=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");
+
+function updateProgress(){
+  const done=completed[MODULE]||[];
+  document.getElementById("progressText").textContent=done.length+" of "+lessons.length+" topics completed";
+  document.getElementById("progressFill").style.width=(done.length/lessons.length*100)+"%";
+  navButtons.forEach((b,i)=>{
+    b.classList.toggle("completed",done.includes(i));
+  });
+}
+function showTopic(n){
+  current=Math.max(0,Math.min(n,lessons.length-1));
+  lessons.forEach((l,i)=>l.classList.toggle("active",i===current));
+  navButtons.forEach((b,i)=>b.classList.toggle("active",i===current));
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function nextTopic(){
+  if(current<lessons.length-1)showTopic(current+1);
+}
+function previousTopic(){
+  if(current>0)showTopic(current-1);
+}
+function markComplete(){
+  completed[MODULE]=completed[MODULE]||[];
+  if(!completed[MODULE].includes(current))completed[MODULE].push(current);
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(completed));
+  updateProgress();
+  if(current<lessons.length-1)showTopic(current+1);
+  else alert("You have completed all the lessons in Module 3. Proceed to the assessment.");
+}
+navButtons.forEach(b=>b.addEventListener("click",()=>showTopic(Number(b.dataset.topic))));
+
+const questions=[
+{q:"Which approach focuses mainly on observable behaviour and conditioning?",o:["Cognitive","Behavioural","Humanistic","Biological"],a:1},
+{q:"Who is closely associated with observational learning and the Bobo doll experiment?",o:["Sigmund Freud","William James","Albert Bandura","Abraham Maslow"],a:2},
+{q:"Which process involves learning through association between stimuli?",o:["Classical conditioning","Self-actualisation","Repression","Perception"],a:0},
+{q:"Which approach studies memory, attention and problem-solving?",o:["Biological","Psychodynamic","Cognitive","Humanistic"],a:2},
+{q:"Which of the following is a focus of the biological approach?",o:["Free will only","Brain and nervous system","Cultural traditions only","Unconscious wishes only"],a:1},
+{q:"Who developed the theory of the id, ego and superego?",o:["Carl Rogers","B. F. Skinner","Jean Piaget","Sigmund Freud"],a:3},
+{q:"Which psychologist is associated with the hierarchy of needs?",o:["Abraham Maslow","Ivan Pavlov","John Watson","Albert Bandura"],a:0},
+{q:"The sociocultural approach mainly examines the influence of:",o:["Conditioning alone","Culture and social environment","Brain structure alone","Unconscious processes alone"],a:1},
+{q:"What is negative reinforcement intended to do?",o:["Decrease behaviour","Increase behaviour by removing something unpleasant","Increase punishment","Stop all learning"],a:1},
+{q:"An eclectic approach involves:",o:["Using only one theory","Rejecting all psychological approaches","Combining ideas from different approaches","Studying only observable behaviour"],a:2}
+];
+
+function renderQuiz(){
+  const holder=document.getElementById("quiz");
+  holder.innerHTML="";
+  questions.forEach((q,i)=>{
+    const div=document.createElement("div");
+    div.className="question";
+    div.innerHTML="<strong>"+(i+1)+". "+q.q+"</strong>";
+    q.o.forEach((option,j)=>{
+      const label=document.createElement("label");
+      label.innerHTML='<input type="radio" name="q'+i+'" value="'+j+'"> '+option;
+      div.appendChild(label);
+    });
+    holder.appendChild(div);
+  });
+}
+function submitQuiz(){
+  let score=0,answered=0;
+  questions.forEach((q,i)=>{
+    const selected=document.querySelector('input[name="q'+i+'"]:checked');
+    if(selected){
+      answered++;
+      if(Number(selected.value)===q.a)score++;
+    }
+  });
+  const percent=Math.round(score/questions.length*100);
+  const passed=percent>=50;
+  document.getElementById("quizResult").innerHTML=
+    '<div class="result"><h3>Assessment Result</h3>'+
+    '<p>Questions answered: '+answered+' / '+questions.length+'</p>'+
+    '<p>Correct answers: '+score+' / '+questions.length+'</p>'+
+    '<p>Percentage: '+percent+'%</p>'+
+    '<h3>'+(passed?'PASS':'NOT YET PASSED')+'</h3>'+
+    '<p>'+(passed?'Well done. You have achieved the required pass mark.':'Review the lessons and try again.')+'</p>'+
+    '<button class="btn secondary" onclick="renderQuiz();document.getElementById(\'quizResult\').innerHTML=\'\'">Try Again</button></div>';
+  document.getElementById("quizResult").scrollIntoView({behavior:"smooth"});
+}
+renderQuiz();
+updateProgress();
+</script>
+</body>
+</html>

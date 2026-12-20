@@ -1,0 +1,1513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal Process Assessment | LAWBRIDGE ZAMBIA</title>
+<style>
+:root{
+  --navy:#10243a;
+  --navy2:#183b5b;
+  --blue:#246b9b;
+  --gold:#d5a43b;
+  --light:#f3f6fa;
+  --white:#fff;
+  --text:#263445;
+  --muted:#68788a;
+  --green:#27845b;
+  --red:#b33b3b;
+  --border:#dce4ed;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.65;
+}
+header{
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  border-bottom:5px solid var(--gold);
+  padding:27px 6%;
+}
+.header-inner{max-width:1100px;margin:auto}
+.brand{font-size:21px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--gold)}
+header h1{font-size:30px;margin:12px 0 3px}
+header p{color:#dce6ef;margin:4px 0}
+.header-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
+.header-links a{
+  color:white;text-decoration:none;border:1px solid #ffffff55;
+  padding:7px 12px;border-radius:7px;font-size:13px
+}
+.header-links a:hover{background:#ffffff18}
+.container{max-width:1100px;margin:28px auto;padding:0 5%}
+.panel{
+  background:white;border:1px solid var(--border);border-radius:12px;
+  padding:23px;margin-bottom:20px;box-shadow:0 4px 15px #10243a0a
+}
+h2,h3{color:var(--navy);margin-top:0}
+.instructions{border-top:4px solid var(--gold)}
+.instructions li{margin:7px 0}
+.instructions strong{color:var(--navy)}
+.meta-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px
+}
+.meta-item{
+  background:#f3f6fa;border-radius:8px;padding:12px;text-align:center
+}
+.meta-item strong{display:block;color:var(--navy);font-size:20px}
+.meta-item span{font-size:12px;color:var(--muted)}
+label{display:block;margin-top:8px}
+input[type="text"]{
+  width:100%;padding:13px;border:1px solid var(--border);
+  border-radius:8px;font-size:15px;margin-top:7px
+}
+input:focus{outline:2px solid #a7c7df;border-color:var(--blue)}
+button{
+  border:0;border-radius:7px;padding:11px 17px;
+  cursor:pointer;font-weight:bold;font-size:13px
+}
+button:disabled{opacity:.5;cursor:not-allowed}
+.primary{background:var(--navy);color:white}
+.secondary{background:#e8edf2;color:var(--navy)}
+.gold{background:var(--gold);color:var(--navy)}
+.danger{background:#f8eaea;color:#922e2e}
+.start-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+#studentMessage{color:var(--red);font-size:13px}
+.progress-track{
+  height:11px;background:#e8edf2;border-radius:20px;
+  overflow:hidden;margin-top:10px
+}
+.progress-fill{
+  height:100%;width:0;background:var(--green);transition:width .25s
+}
+.progress-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#timer{font-weight:bold;color:var(--navy)}
+.question-card{
+  background:white;border:1px solid var(--border);border-radius:11px;
+  padding:20px;margin-bottom:15px
+}
+.question-heading{
+  display:flex;justify-content:space-between;gap:10px;
+  flex-wrap:wrap;margin-bottom:12px
+}
+.question-number{font-weight:bold;color:var(--navy)}
+.module-chip{
+  font-size:11px;background:#eaf2f9;color:var(--blue);
+  padding:4px 9px;border-radius:20px;font-weight:bold
+}
+.question-text{font-weight:bold;font-size:16px;margin:8px 0 14px}
+.option{
+  display:flex;gap:10px;align-items:flex-start;
+  padding:11px 12px;margin:8px 0;background:#f7f9fc;
+  border:1px solid #e3e9f0;border-radius:8px;cursor:pointer
+}
+.option:hover{border-color:#9ab6ce;background:#f0f5fa}
+.option input{margin-top:5px;accent-color:var(--blue)}
+.option.selected{border-color:var(--blue);background:#eaf2f9}
+.question-card.answered{border-left:4px solid var(--green)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+#questionContainer{display:none}
+#assessmentPanel{display:none}
+#result{display:none}
+.result-score{font-size:35px;font-weight:800;color:var(--navy)}
+.result-status{font-weight:bold;font-size:17px;margin:5px 0}
+.pass{color:var(--green)}
+.fail{color:var(--red)}
+.module-result{
+  border:1px solid var(--border);border-radius:8px;
+  padding:13px;margin:10px 0
+}
+.module-result-head{display:flex;justify-content:space-between;gap:10px}
+.module-result-bar{
+  height:9px;background:#e9edf2;border-radius:20px;overflow:hidden;margin-top:9px
+}
+.module-result-bar div{height:100%;background:var(--gold);border-radius:20px}
+.feedback-item{
+  padding:14px;border:1px solid var(--border);border-radius:8px;margin:10px 0
+}
+.feedback-item.correct{border-left:4px solid var(--green)}
+.feedback-item.incorrect{border-left:4px solid var(--red)}
+.feedback-item p{margin:5px 0}
+.feedback-answer{font-size:13px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+th{background:#edf2f7;color:var(--navy)}
+.table-wrap{overflow-x:auto}
+.empty{color:var(--muted);font-size:13px}
+.small-note{font-size:12px;color:var(--muted)}
+footer{
+  background:var(--navy);color:#dce6ef;text-align:center;
+  padding:24px;font-size:12px;margin-top:35px
+}
+@media(max-width:650px){
+  .panel{padding:17px}
+  header h1{font-size:25px}
+  .meta-grid{grid-template-columns:1fr}
+  .question-card{padding:15px}
+  .actions button{flex:1}
+}
+@media print{
+  header,.instructions,#studentPanel,#progressPanel,#questionContainer,
+  #leaderboardPanel,#historyPanel,.no-print,footer{display:none!important}
+  body{background:white}
+  .container{max-width:100%;margin:0;padding:0}
+  .panel{box-shadow:none;border:0}
+  #result{display:block!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+    <h1>Legal Process</h1>
+    <p>Final Course Assessment</p>
+    <p>Test your understanding of the six modules of Legal Process.</p>
+    <div class="header-links">
+      <a href="index.html">Main Homepage</a>
+      <a href="legal-process-home.html">Course Homepage</a>
+      <a href="legal-process-module-6.html">Return to Module 6</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="panel instructions">
+  <h2>Assessment Instructions</h2>
+  <ul>
+    <li>This assessment contains 30 randomly selected questions from a bank of 60 questions.</li>
+    <li>Five questions will be selected from each of the six modules.</li>
+    <li>Each question carries one mark.</li>
+    <li>Each question has four possible answers. Select only one answer.</li>
+    <li>Both questions and answer options are randomised.</li>
+    <li>The same set of questions will not appear in two consecutive attempts.</li>
+    <li>Answer all 30 questions before submitting.</li>
+    <li>The pass mark is 50%.</li>
+  </ul>
+  <div class="meta-grid">
+    <div class="meta-item"><strong>30</strong><span>Total Questions</span></div>
+    <div class="meta-item"><strong>30</strong><span>Total Marks</span></div>
+    <div class="meta-item"><strong>50%</strong><span>Pass Mark</span></div>
+  </div>
+  <p><strong>Time guidance:</strong> 45 minutes.</p>
+</section>
+
+<section class="panel" id="studentPanel">
+  <h2>Student Details</h2>
+  <p>Enter your name before starting. Use the same name for future attempts so that your results can be grouped together on this device.</p>
+  <label for="studentName"><strong>Student name</strong></label>
+  <input type="text" id="studentName" maxlength="50" placeholder="Enter your full name" autocomplete="name">
+  <p id="studentMessage"></p>
+  <div class="start-row">
+    <button class="primary" onclick="startAssessment()">Start Assessment</button>
+  </div>
+</section>
+
+<section class="panel" id="progressPanel" style="display:none">
+  <div class="progress-top">
+    <div>
+      <h3 style="margin-bottom:3px">Assessment Progress</h3>
+      <span id="progressText">0 of 30 questions answered</span>
+    </div>
+    <div id="timer">Time guidance: 45 minutes</div>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <p class="small-note">Your selected answers are kept while you complete this attempt.</p>
+</section>
+
+<div id="questionContainer"></div>
+
+<section class="actions no-print" id="assessmentActions" style="display:none">
+  <button class="primary" id="submitBtn" onclick="submitAssessment()">Submit Assessment</button>
+  <button class="secondary" onclick="resetAnswers()">Clear All Answers</button>
+</section>
+
+<section class="panel" id="result">
+  <h2>Assessment Results</h2>
+  <div class="result-score" id="score"></div>
+  <div class="result-status" id="status"></div>
+  <p id="resultMessage"></p>
+  <p id="resultDetails"></p>
+
+  <section>
+    <h3>Performance by Module</h3>
+    <div id="modulePerformance"></div>
+  </section>
+
+  <section>
+    <h3>Answer Review and Explanations</h3>
+    <p class="small-note">Review the correct answers and explanations to identify areas requiring further study.</p>
+    <div id="feedbackContainer"></div>
+  </section>
+
+  <div class="actions no-print">
+    <button class="primary" onclick="retakeAssessment()">Take Another Attempt</button>
+    <button class="secondary" onclick="window.print()">Print Results</button>
+    <a href="legal-process-home.html"><button class="gold">Course Homepage</button></a>
+  </div>
+</section>
+
+<section class="panel" id="leaderboardPanel">
+  <h2>LAWBRIDGE Leaderboard</h2>
+  <p>Students are ranked according to their highest percentage recorded on this device.</p>
+  <div id="leaderboard"></div>
+</section>
+
+<section class="panel" id="historyPanel">
+  <h2>Assessment History</h2>
+  <p class="small-note">Previous attempts recorded on this device.</p>
+  <div id="attemptHistory"><p class="empty">No assessment attempts recorded yet.</p></div>
+</section>
+
+</main>
+
+<footer>
+  <strong>LAWBRIDGE ZAMBIA</strong><br>
+  Learn the Law. Understand Justice.
+</footer>
+
+<script>
+/* =====================================================
+   LEGAL PROCESS QUESTION BANK
+   60 QUESTIONS: 10 FROM EACH OF THE SIX MODULES
+   ===================================================== */
+
+const questionBank = [
+
+/* MODULE 1: LAW, AN INTRODUCTION */
+
+{
+id:"M1Q1",module:1,
+question:"Which statement best describes law?",
+options:[
+"A system of rules recognised and enforced by the state",
+"A collection of personal opinions",
+"Rules that apply only to government officials",
+"Any instruction given by an individual"
+],
+answer:0,
+explanation:"Law consists of rules recognised by the legal system and enforceable through recognised institutions. It regulates conduct and relationships in society."
+},
+{
+id:"M1Q2",module:1,
+question:"Which of the following is an important purpose of law?",
+options:[
+"To eliminate every disagreement in society",
+"To regulate conduct and maintain order",
+"To allow every person to make their own criminal laws",
+"To replace all social relationships"
+],
+answer:1,
+explanation:"Law regulates behaviour, protects rights, resolves disputes and promotes order. It cannot eliminate every disagreement."
+},
+{
+id:"M1Q3",module:1,
+question:"What is the main function of a court when adjudicating a dispute?",
+options:[
+"To create facts that support one party",
+"To act as a representative of the parties",
+"To determine the dispute by applying the law to the facts",
+"To negotiate a private settlement in every case"
+],
+answer:2,
+explanation:"Adjudication involves the determination of disputes by an independent court applying relevant legal rules to established facts."
+},
+{
+id:"M1Q4",module:1,
+question:"Which of the following best describes substantive law?",
+options:[
+"Rules governing how court proceedings are conducted",
+"Rules establishing rights, duties and legal responsibilities",
+"Rules dealing only with court buildings",
+"Rules governing the appointment of court clerks"
+],
+answer:1,
+explanation:"Substantive law defines legal rights, duties, offences and liabilities. Procedural law governs the processes through which legal rights are enforced."
+},
+{
+id:"M1Q5",module:1,
+question:"Procedural law is primarily concerned with:",
+options:[
+"The procedures used to enforce legal rights and determine disputes",
+"The moral beliefs of individual citizens",
+"The history of a country",
+"The personal opinions of judges"
+],
+answer:0,
+explanation:"Procedural law regulates the steps and processes followed in legal proceedings, including how claims are brought and determined."
+},
+{
+id:"M1Q6",module:1,
+question:"Which statement best explains the relationship between law and society?",
+options:[
+"Law has no connection with social relationships",
+"Society is regulated only by religious rules",
+"Law influences social conduct and is also shaped by social developments",
+"Law changes whenever an individual requests it"
+],
+answer:2,
+explanation:"Law regulates social relationships, while changing social conditions may create a need for legal development and reform."
+},
+{
+id:"M1Q7",module:1,
+question:"Alternative Dispute Resolution refers to:",
+options:[
+"Methods of resolving disputes outside ordinary court adjudication",
+"The automatic cancellation of court judgments",
+"The replacement of all written laws",
+"The punishment of every person involved in a dispute"
+],
+answer:0,
+explanation:"ADR includes processes such as negotiation, mediation and arbitration, which provide alternatives or complements to ordinary litigation."
+},
+{
+id:"M1Q8",module:1,
+question:"Which statement best distinguishes mediation from arbitration?",
+options:[
+"In mediation, the mediator normally imposes a binding decision",
+"In arbitration, the arbitrator normally makes a decision, while a mediator facilitates settlement",
+"Both processes always require a judge",
+"Neither process involves a neutral third party"
+],
+answer:1,
+explanation:"A mediator facilitates communication and settlement. An arbitrator hears the dispute and makes a decision in accordance with the applicable arbitration arrangement."
+},
+{
+id:"M1Q9",module:1,
+question:"A legal system is best understood as:",
+options:[
+"The collection of courts only",
+"The collection of police institutions only",
+"The institutions, rules and processes through which law is made, interpreted and enforced",
+"The opinions of practising lawyers"
+],
+answer:2,
+explanation:"A legal system includes legal rules, courts, law-making institutions, enforcement institutions and procedures for resolving disputes."
+},
+{
+id:"M1Q10",module:1,
+question:"Which of the following is an example of public law?",
+options:[
+"A dispute between two private individuals over a loan",
+"A dispute over ownership of a private house",
+"A criminal prosecution brought by the state",
+"A disagreement between business partners over profit"
+],
+answer:2,
+explanation:"Public law regulates the relationship between individuals and the state and includes areas such as constitutional and criminal law."
+},
+
+/* MODULE 2: WORLD LEGAL SYSTEMS */
+
+{
+id:"M2Q1",module:2,
+question:"Which legal tradition places particular importance on judicial decisions as a source of law?",
+options:[
+"Common law tradition",
+"Civil law tradition only",
+"Customary law only",
+"Religious law only"
+],
+answer:0,
+explanation:"The common law tradition gives significant importance to judicial precedent, alongside legislation and other recognised sources of law."
+},
+{
+id:"M2Q2",module:2,
+question:"Which feature is commonly associated with civil law legal systems?",
+options:[
+"Legislation and comprehensive legal codes play a central role",
+"Judicial precedent is the only source of law",
+"Courts have no role in interpreting legislation",
+"All disputes are resolved through customary leaders"
+],
+answer:0,
+explanation:"Civil law systems generally place strong emphasis on legislation and codified legal rules, although judicial interpretation remains important."
+},
+{
+id:"M2Q3",module:2,
+question:"What is a mixed legal system?",
+options:[
+"A system that has no recognised legal rules",
+"A system combining elements from different legal traditions",
+"A system in which only customary law applies",
+"A system in which courts cannot interpret legislation"
+],
+answer:1,
+explanation:"A mixed legal system contains features drawn from two or more legal traditions, such as common law, civil law, customary law or religious law."
+},
+{
+id:"M2Q4",module:2,
+question:"Which statement best describes customary law?",
+options:[
+"Rules and practices developed and recognised within a community",
+"Rules made only by foreign courts",
+"Rules contained exclusively in international treaties",
+"Rules that apply only to commercial companies"
+],
+answer:0,
+explanation:"Customary law consists of rules and practices recognised within communities. Its application remains subject to the Constitution and applicable written law."
+},
+{
+id:"M2Q5",module:2,
+question:"What is one important difference between common law and civil law traditions?",
+options:[
+"Common law systems generally place greater emphasis on judicial precedent",
+"Civil law systems have no legislation",
+"Common law systems have no courts",
+"Civil law systems do not recognise legal rights"
+],
+answer:0,
+explanation:"Common law systems traditionally place greater emphasis on precedent as a source of law, while civil law systems traditionally give central importance to codes and legislation."
+},
+{
+id:"M2Q6",module:2,
+question:"Which legal tradition is primarily based on religious texts and principles?",
+options:[
+"Common law",
+"Civil law",
+"Religious legal tradition",
+"Purely administrative law"
+],
+answer:2,
+explanation:"Religious legal traditions derive legal rules from religious texts, doctrines and recognised interpretative authorities."
+},
+{
+id:"M2Q7",module:2,
+question:"Why is comparative law important?",
+options:[
+"It requires every country to adopt identical laws",
+"It helps researchers examine similarities and differences between legal systems",
+"It removes the need to study domestic law",
+"It makes foreign judgments automatically binding"
+],
+answer:1,
+explanation:"Comparative law examines different legal systems and can assist in understanding legal development, reform and alternative approaches to legal problems."
+},
+{
+id:"M2Q8",module:2,
+question:"Which statement about foreign judicial decisions in Zambia is generally correct?",
+options:[
+"They are automatically binding on all Zambian courts",
+"They are always irrelevant",
+"They may be persuasive, depending on the issue and the authority",
+"They replace Acts of Parliament"
+],
+answer:2,
+explanation:"Foreign decisions may be persuasive where their reasoning is relevant, but they do not automatically become binding Zambian precedent."
+},
+{
+id:"M2Q9",module:2,
+question:"Which legal tradition is historically associated with the development of the English common law?",
+options:[
+"Common law",
+"Roman-Dutch law exclusively",
+"Islamic law exclusively",
+"Canon law exclusively"
+],
+answer:0,
+explanation:"The English common law developed through royal courts and judicial decisions and became influential in jurisdictions with historical links to England."
+},
+{
+id:"M2Q10",module:2,
+question:"Which statement best describes legal pluralism?",
+options:[
+"The existence or operation of more than one legal order within a society",
+"The absence of any legal system",
+"The use of one statute to resolve every dispute",
+"The automatic rejection of customary law"
+],
+answer:0,
+explanation:"Legal pluralism describes the coexistence or interaction of different legal orders, such as state law and customary law."
+},
+
+/* MODULE 3: HISTORICAL DEVELOPMENT OF THE ZAMBIAN LEGAL SYSTEM */
+
+{
+id:"M3Q1",module:3,
+question:"What was the name of the territory that became Zambia before independence?",
+options:[
+"Northern Rhodesia",
+"Southern Rhodesia",
+"Nyasaland",
+"Barotseland Protectorate"
+],
+answer:0,
+explanation:"The territory was known as Northern Rhodesia before independence and became the Republic of Zambia on 24 October 1964."
+},
+{
+id:"M3Q2",module:3,
+question:"On which date did Zambia attain independence?",
+options:[
+"1 January 1964",
+"24 October 1964",
+"10 December 1963",
+"31 December 1973"
+],
+answer:1,
+explanation:"Zambia became independent on 24 October 1964."
+},
+{
+id:"M3Q3",module:3,
+question:"Which legislation is particularly important in determining the extent to which English law applies in Zambia?",
+options:[
+"Employment Code Act",
+"English Law (Extent of Application) Act, Chapter 1",
+"Penal Code",
+"Companies Act"
+],
+answer:1,
+explanation:"The English Law (Extent of Application) Act, Chapter 1, provides for the application of specified English common law, doctrines of equity and statutes, subject to its terms and other applicable law."
+},
+{
+id:"M3Q4",module:3,
+question:"The Federation of Rhodesia and Nyasaland was established in:",
+options:[
+"1911",
+"1924",
+"1953",
+"1964"
+],
+answer:2,
+explanation:"The Federation of Rhodesia and Nyasaland was established in 1953 and was dissolved in 1963."
+},
+{
+id:"M3Q5",module:3,
+question:"Which event took place in 1924 in the history of Northern Rhodesia?",
+options:[
+"Northern Rhodesia attained independence",
+"Administration passed from the British South Africa Company to the British Government",
+"The Federation was established",
+"The Third Republic began"
+],
+answer:1,
+explanation:"In 1924, administration of Northern Rhodesia passed from the British South Africa Company to the British Government."
+},
+{
+id:"M3Q6",module:3,
+question:"Which constitutional period is commonly associated with the introduction of the one-party state in Zambia?",
+options:[
+"The 1964 constitutional period",
+"The 1973 constitutional period",
+"The 1991 constitutional period",
+"The 2016 constitutional period"
+],
+answer:1,
+explanation:"The 1973 Constitution established the Second Republic and the one-party participatory democracy system."
+},
+{
+id:"M3Q7",module:3,
+question:"What major political change took place in Zambia in 1991?",
+options:[
+"The country became a British Protectorate",
+"Multiparty politics was restored",
+"The Federation was established",
+"The country adopted its first written Constitution"
+],
+answer:1,
+explanation:"The 1991 constitutional changes restored multiparty politics and ushered in the Third Republic."
+},
+{
+id:"M3Q8",module:3,
+question:"Which principle is established by Article 1 of the Constitution of Zambia?",
+options:[
+"Parliament is above the Constitution",
+"The Constitution is supreme law",
+"All customary rules override written law",
+"Foreign judgments are automatically binding"
+],
+answer:1,
+explanation:"Article 1 establishes the supremacy of the Constitution. Any law inconsistent with it is void to the extent of the inconsistency."
+},
+{
+id:"M3Q9",module:3,
+question:"Which case is particularly associated with the constitutional protection of freedom of assembly and the public order permit requirement?",
+options:[
+"Christine Mulundika and 7 Others v The People",
+"Chibwe v Chibwe",
+"Abel Banda v The People",
+"Munungu v Legal Practitioners Disciplinary Committee"
+],
+answer:0,
+explanation:"Christine Mulundika and 7 Others v The People concerned public order permit restrictions and constitutional freedoms, including freedom of assembly."
+},
+{
+id:"M3Q10",module:3,
+question:"What is the importance of the Constitution of Zambia (Amendment) Act No. 2 of 2016?",
+options:[
+"It abolished the Constitution",
+"It amended the constitutional framework",
+"It made English law the supreme law",
+"It removed the court system"
+],
+answer:1,
+explanation:"The Constitution of Zambia (Amendment) Act No. 2 of 2016 introduced amendments to the constitutional framework. Researchers must consult the amended constitutional text."
+},
+
+/* MODULE 4: SOURCES OF LAW IN ZAMBIA */
+
+{
+id:"M4Q1",module:4,
+question:"Which is the supreme source of law in Zambia?",
+options:[
+"Customary law",
+"The Constitution",
+"Foreign judicial decisions",
+"Academic textbooks"
+],
+answer:1,
+explanation:"The Constitution is the supreme law of Zambia under Article 1."
+},
+{
+id:"M4Q2",module:4,
+question:"Which of the following is an example of primary law?",
+options:[
+"A textbook written by a law professor",
+"An academic journal article",
+"An Act of Parliament",
+"A newspaper editorial"
+],
+answer:2,
+explanation:"An Act of Parliament is primary legal material because it is enacted legislation."
+},
+{
+id:"M4Q3",module:4,
+question:"What is delegated legislation?",
+options:[
+"Legislation made by a body or person exercising authority granted by an Act",
+"A private agreement between two people",
+"A judgment delivered by a court",
+"A textbook explaining an Act"
+],
+answer:0,
+explanation:"Delegated legislation is made under powers granted by an enabling Act. It must remain within the authority conferred by that Act."
+},
+{
+id:"M4Q4",module:4,
+question:"Which statement best describes judicial precedent as a source of law?",
+options:[
+"It consists of legal principles established in judicial decisions",
+"It consists only of opinions expressed in textbooks",
+"It refers to rules made by private businesses",
+"It is another name for delegated legislation"
+],
+answer:0,
+explanation:"Judicial precedent involves legal principles established by courts and applied in later cases according to the rules of precedent."
+},
+{
+id:"M4Q5",module:4,
+question:"Which of the following is a secondary source of law?",
+options:[
+"The Constitution",
+"An Act of Parliament",
+"A judicial judgment",
+"A legal textbook"
+],
+answer:3,
+explanation:"A textbook explains and analyses law but does not itself ordinarily create binding legal rules."
+},
+{
+id:"M4Q6",module:4,
+question:"What is the role of customary law in Zambia?",
+options:[
+"It may regulate recognised community matters, subject to applicable written law and the Constitution",
+"It always overrides the Constitution",
+"It applies only to international disputes",
+"It is never recognised by Zambian courts"
+],
+answer:0,
+explanation:"Customary law is recognised in appropriate circumstances, but its application is subject to the Constitution and applicable written law."
+},
+{
+id:"M4Q7",module:4,
+question:"What is the purpose of a statutory instrument?",
+options:[
+"To provide detailed rules under authority granted by an Act",
+"To repeal the Constitution automatically",
+"To replace all judicial decisions",
+"To create a private contract"
+],
+answer:0,
+explanation:"A statutory instrument provides rules or measures made under authority delegated by an enabling Act."
+},
+{
+id:"M4Q8",module:4,
+question:"If an ordinary Act of Parliament conflicts with the Constitution, what is the constitutional position?",
+options:[
+"The Act always prevails",
+"The Constitution prevails, and the inconsistent law is void to the extent of the inconsistency",
+"The conflict is decided by a textbook",
+"The Act becomes customary law"
+],
+answer:1,
+explanation:"Article 1 establishes constitutional supremacy. A law inconsistent with the Constitution is void to the extent of the inconsistency."
+},
+{
+id:"M4Q9",module:4,
+question:"Which institution is primarily responsible for making Acts of Parliament through the legislative process?",
+options:[
+"The police",
+"The National Assembly exercising Parliament's legislative authority",
+"The Law Association of Zambia",
+"The subordinate courts"
+],
+answer:1,
+explanation:"Parliament exercises legislative authority in accordance with the Constitution. The National Assembly forms part of Parliament."
+},
+{
+id:"M4Q10",module:4,
+question:"Why must a researcher check whether legislation has been amended?",
+options:[
+"Because amendments may change the applicable legal position",
+"Because amendments are never legally effective",
+"Because older versions always prevail",
+"Because amendments apply only to textbooks"
+],
+answer:0,
+explanation:"A researcher must use the law currently in force. Amendments may alter, replace or repeal provisions relied upon in an earlier version."
+},
+
+/* MODULE 5: COURT SYSTEM AND LEGAL PROFESSION */
+
+{
+id:"M5Q1",module:5,
+question:"Which Article of the Constitution establishes the independence of the Judiciary?",
+options:[
+"Article 1",
+"Article 118",
+"Article 266",
+"Article 4"
+],
+answer:1,
+explanation:"Article 118 addresses the Judiciary and judicial authority, including principles governing the exercise of judicial authority and judicial independence."
+},
+{
+id:"M5Q2",module:5,
+question:"What is the constitutional relationship between the Supreme Court and the Constitutional Court?",
+options:[
+"The Constitutional Court is a division of the Supreme Court",
+"The Supreme Court is always superior to the Constitutional Court",
+"They are courts of equivalent rank exercising their respective jurisdictions",
+"They are both subordinate courts"
+],
+answer:2,
+explanation:"Article 121 provides for the Supreme Court and Constitutional Court as courts of equivalent rank, each exercising its constitutionally assigned jurisdiction."
+},
+{
+id:"M5Q3",module:5,
+question:"Which court has jurisdiction to interpret the Constitution and determine questions concerning its interpretation under Article 128?",
+options:[
+"The Constitutional Court",
+"The Local Court",
+"The Small Claims Court",
+"The Subordinate Court"
+],
+answer:0,
+explanation:"Article 128 gives the Constitutional Court jurisdiction over constitutional interpretation and other constitutional matters specified in that Article."
+},
+{
+id:"M5Q4",module:5,
+question:"What is the general function of the Court of Appeal?",
+options:[
+"To hear appeals within its constitutional and statutory jurisdiction",
+"To enact Acts of Parliament",
+"To investigate criminal offences",
+"To regulate all customary marriages"
+],
+answer:0,
+explanation:"The Court of Appeal exercises appellate jurisdiction over decisions from courts and bodies specified by the Constitution and applicable law."
+},
+{
+id:"M5Q5",module:5,
+question:"Which court generally exercises broad original jurisdiction in civil and criminal matters, subject to constitutional and statutory limits?",
+options:[
+"The High Court",
+"The Small Claims Court",
+"The Local Court",
+"The Court of Appeal"
+],
+answer:0,
+explanation:"The High Court has broad original jurisdiction under the Constitution, subject to constitutional provisions and legislation assigning jurisdiction elsewhere."
+},
+{
+id:"M5Q6",module:5,
+question:"What is the main purpose of a Local Court?",
+options:[
+"To exercise jurisdiction over matters assigned to it under applicable law, including customary law matters",
+"To hear every appeal from the Supreme Court",
+"To make national legislation",
+"To determine constitutional petitions exclusively"
+],
+answer:0,
+explanation:"Local Courts deal with matters within their jurisdiction, including matters involving customary law under the applicable legal framework."
+},
+{
+id:"M5Q7",module:5,
+question:"Which statement best describes the role of the Legal Practitioners Committee?",
+options:[
+"It deals with matters concerning the regulation and discipline of legal practitioners under the applicable law",
+"It makes criminal laws",
+"It determines presidential election results",
+"It replaces the Supreme Court"
+],
+answer:0,
+explanation:"The legal profession is regulated under the Legal Practitioners Act and the institutions established under it, including disciplinary mechanisms."
+},
+{
+id:"M5Q8",module:5,
+question:"Which organisation is the professional body for legal practitioners in Zambia?",
+options:[
+"Law Association of Zambia",
+"Zambia Police Service",
+"National Assembly",
+"Zambia Law Development Commission"
+],
+answer:0,
+explanation:"The Law Association of Zambia is the professional association for legal practitioners and has statutory functions under the legal framework."
+},
+{
+id:"M5Q9",module:5,
+question:"What is the central responsibility of a judicial officer?",
+options:[
+"To decide cases impartially according to the law and evidence",
+"To represent the government in every dispute",
+"To make decisions based on personal preference",
+"To act as a witness for one party"
+],
+answer:0,
+explanation:"Judicial officers must act independently and impartially, applying the law to the evidence and issues properly before the court."
+},
+{
+id:"M5Q10",module:5,
+question:"Which statement best describes the function of a prosecutor?",
+options:[
+"To present the state's case in criminal proceedings",
+"To decide the appeal in the Supreme Court",
+"To act as the judge in every criminal trial",
+"To draft every Act of Parliament"
+],
+answer:0,
+explanation:"A prosecutor presents the prosecution's case and has responsibilities concerning the fair and proper administration of criminal justice."
+},
+
+/* MODULE 6: LEGAL SKILLS AND METHODS */
+
+{
+id:"M6Q1",module:6,
+question:"What is statutory interpretation?",
+options:[
+"The process of determining the meaning and application of legislation",
+"The process of drafting private contracts only",
+"The process of appointing judges",
+"The process of recording court attendance"
+],
+answer:0,
+explanation:"Statutory interpretation involves determining the meaning of legislative words and how provisions apply to particular circumstances."
+},
+{
+id:"M6Q2",module:6,
+question:"Which approach begins with the ordinary grammatical meaning of statutory words?",
+options:[
+"The literal approach",
+"The mischief approach",
+"The historical approach",
+"The comparative approach"
+],
+answer:0,
+explanation:"The literal approach begins with the ordinary meaning of the words used in legislation."
+},
+{
+id:"M6Q3",module:6,
+question:"What is the main concern of the mischief rule?",
+options:[
+"The problem or defect that the legislation was intended to address",
+"The personal views of the judge",
+"The financial position of the parties",
+"The number of sections in an Act"
+],
+answer:0,
+explanation:"The mischief rule examines the defect or problem that Parliament intended the legislation to remedy."
+},
+{
+id:"M6Q4",module:6,
+question:"What does the doctrine of stare decisis require?",
+options:[
+"Courts should respect applicable established judicial decisions",
+"Courts should ignore all earlier decisions",
+"Judges should decide cases according to public opinion",
+"Every foreign judgment must be followed"
+],
+answer:0,
+explanation:"Stare decisis promotes consistency by requiring courts to follow applicable precedent according to the hierarchy and rules of the legal system."
+},
+{
+id:"M6Q5",module:6,
+question:"What is ratio decidendi?",
+options:[
+"The legal principle necessary for the court's decision",
+"Every statement made by a judge",
+"The final order only",
+"The arguments of the losing party"
+],
+answer:0,
+explanation:"Ratio decidendi is the legal principle necessary to decide the case and may form the binding element of a precedent."
+},
+{
+id:"M6Q6",module:6,
+question:"What is obiter dictum?",
+options:[
+"A judicial observation not necessary to decide the case",
+"The binding legal rule in every judgment",
+"The evidence given by a witness",
+"The formal name of an Act"
+],
+answer:0,
+explanation:"Obiter dicta are observations made by a judge that are not necessary to the decision. They may be persuasive but are not binding in the same way as the ratio."
+},
+{
+id:"M6Q7",module:6,
+question:"Which of the following is a primary source of law?",
+options:[
+"A journal article",
+"A legal textbook",
+"A judgment of a court",
+"A newspaper commentary"
+],
+answer:2,
+explanation:"A judicial judgment is a primary legal source. Textbooks and journal articles are secondary sources."
+},
+{
+id:"M6Q8",module:6,
+question:"What does IRAC stand for in legal problem-solving?",
+options:[
+"Interpretation, Research, Authority and Citation",
+"Issue, Rule, Application and Conclusion",
+"Investigation, Review, Appeal and Court",
+"Introduction, Reasoning, Argument and Case"
+],
+answer:1,
+explanation:"IRAC is a structured method of legal analysis: identify the Issue, state the Rule, Apply the rule to the facts and reach a Conclusion."
+},
+{
+id:"M6Q9",module:6,
+question:"What is the main purpose of legal citation?",
+options:[
+"To make an assignment longer",
+"To identify and allow verification of the legal sources relied upon",
+"To replace legal analysis",
+"To avoid reading judgments"
+],
+answer:1,
+explanation:"Citation identifies the legal sources supporting an argument and allows readers to locate and verify those sources."
+},
+{
+id:"M6Q10",module:6,
+question:"Which institution is associated with the promotion of law reform in Zambia?",
+options:[
+"Zambia Law Development Commission",
+"Zambia Police Service",
+"Electoral Commission of Zambia",
+"Bank of Zambia"
+],
+answer:0,
+explanation:"The Zambia Law Development Commission undertakes work relating to the development and reform of Zambian law."
+}
+
+];
+
+/* =====================================================
+   ASSESSMENT SETTINGS AND STORAGE
+   ===================================================== */
+
+const TOTAL_QUESTIONS = 30;
+const QUESTIONS_PER_MODULE = 5;
+const PASS_MARK = 50;
+
+const KEYS = {
+  previousSet:"lawbridge_legal_process_previous_set",
+  history:"lawbridge_legal_process_attempt_history",
+  leaderboard:"lawbridge_legal_process_leaderboard",
+  savedName:"lawbridge_legal_process_student_name"
+};
+
+let studentName = "";
+let selectedQuestions = [];
+let answers = {};
+let submitted = false;
+let started = false;
+let lastScore = null;
+
+function readStorage(key,fallback){
+  try{
+    const value = JSON.parse(localStorage.getItem(key));
+    return value === null ? fallback : value;
+  }catch(error){
+    return fallback;
+  }
+}
+
+function saveStorage(key,value){
+  try{
+    localStorage.setItem(key,JSON.stringify(value));
+  }catch(error){
+    alert("Your browser could not save this information. Check your browser storage settings.");
+  }
+}
+
+function shuffle(array){
+  const result = [...array];
+  for(let i=result.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [result[i],result[j]]=[result[j],result[i]];
+  }
+  return result;
+}
+
+function createQuestionSet(){
+  const previous = readStorage(KEYS.previousSet,[]);
+  let chosen = [];
+  let signature = "";
+  let previousSignature = [...previous].sort().join("|");
+
+  for(let attempt=0;attempt<100;attempt++){
+    chosen = [];
+
+    for(let module=1;module<=6;module++){
+      const moduleQuestions = questionBank.filter(q=>q.module===module);
+      chosen.push(...shuffle(moduleQuestions).slice(0,QUESTIONS_PER_MODULE));
+    }
+
+    chosen = shuffle(chosen);
+    signature = chosen.map(q=>q.id).sort().join("|");
+
+    if(signature !== previousSignature) break;
+  }
+
+  saveStorage(KEYS.previousSet,chosen.map(q=>q.id));
+  return chosen.map(q=>{
+    const correctText = q.options[q.answer];
+    const shuffledOptions = shuffle(q.options);
+    return {
+      ...q,
+      options:shuffledOptions,
+      answer:shuffledOptions.indexOf(correctText)
+    };
+  });
+}
+
+function startAssessment(){
+  const input = document.getElementById("studentName");
+  studentName = input.value.trim();
+
+  if(studentName.length < 2){
+    document.getElementById("studentMessage").textContent =
+      "Please enter your name before starting the assessment.";
+    input.focus();
+    return;
+  }
+
+  saveStorage(KEYS.savedName,studentName);
+  document.getElementById("studentMessage").textContent = "";
+
+  selectedQuestions = createQuestionSet();
+  answers = {};
+  submitted = false;
+  started = true;
+
+  document.getElementById("studentPanel").style.display = "none";
+  document.getElementById("progressPanel").style.display = "block";
+  document.getElementById("questionContainer").style.display = "block";
+  document.getElementById("assessmentActions").style.display = "flex";
+  document.getElementById("result").style.display = "none";
+
+  renderQuestions();
+  updateProgress();
+
+  document.getElementById("progressPanel").scrollIntoView({behavior:"smooth"});
+}
+
+function renderQuestions(){
+  const container = document.getElementById("questionContainer");
+  container.innerHTML = "";
+
+  selectedQuestions.forEach((q,index)=>{
+    const card = document.createElement("section");
+    card.className = "question-card";
+    card.id = "question-"+index;
+
+    const heading = document.createElement("div");
+    heading.className = "question-heading";
+
+    const number = document.createElement("span");
+    number.className = "question-number";
+    number.textContent = "Question "+(index+1)+" of "+TOTAL_QUESTIONS;
+
+    const module = document.createElement("span");
+    module.className = "module-chip";
+    module.textContent = "Module "+q.module;
+
+    heading.append(number,module);
+    card.appendChild(heading);
+
+    const questionText = document.createElement("p");
+    questionText.className = "question-text";
+    questionText.textContent = q.question;
+    card.appendChild(questionText);
+
+    q.options.forEach((optionIndex,optionNumber)=>{
+      const label = document.createElement("label");
+      label.className = "option";
+
+      const radio = document.createElement("input");
+      radio.type = "radio";
+      radio.name = "question-"+index;
+      radio.value = optionNumber;
+      radio.checked = answers[index] === optionNumber;
+      radio.addEventListener("change",()=>{
+        answers[index] = optionNumber;
+        card.classList.add("answered");
+        updateProgress();
+      });
+
+      const text = document.createElement("span");
+      text.textContent = String.fromCharCode(65+optionNumber)+". "+optionIndex;
+
+      label.append(radio,text);
+
+      if(answers[index] === optionNumber) label.classList.add("selected");
+
+      radio.addEventListener("change",()=>{
+        card.querySelectorAll(".option").forEach(item=>item.classList.remove("selected"));
+        label.classList.add("selected");
+      });
+
+      card.appendChild(label);
+    });
+
+    if(answers[index] !== undefined) card.classList.add("answered");
+    container.appendChild(card);
+  });
+}
+
+function updateProgress(){
+  const count = Object.keys(answers).length;
+  const percentage = Math.round((count/TOTAL_QUESTIONS)*100);
+
+  document.getElementById("progressText").textContent =
+    count+" of "+TOTAL_QUESTIONS+" questions answered";
+
+  document.getElementById("progressFill").style.width = percentage+"%";
+}
+
+function resetAnswers(){
+  if(submitted || !started) return;
+
+  if(!confirm("Are you sure you want to clear all your selected answers?")) return;
+
+  answers = {};
+  renderQuestions();
+  updateProgress();
+}
+
+function submitAssessment(){
+  if(!started || submitted) return;
+
+  const unanswered = TOTAL_QUESTIONS-Object.keys(answers).length;
+
+  if(unanswered>0){
+    const proceed = confirm(
+      "You have "+unanswered+" unanswered question(s). Do you still want to submit?"
+    );
+    if(!proceed) return;
+  }
+
+  submitted = true;
+  calculateResults();
+}
+
+function calculateResults(){
+  let score = 0;
+  const moduleScores = {};
+
+  for(let module=1;module<=6;module++){
+    moduleScores[module]={correct:0,total:0};
+  }
+
+  selectedQuestions.forEach((q,index)=>{
+    moduleScores[q.module].total++;
+    if(answers[index] === q.answer){
+      score++;
+      moduleScores[q.module].correct++;
+    }
+  });
+
+  const percentage = Math.round((score/TOTAL_QUESTIONS)*100);
+  const passed = percentage >= PASS_MARK;
+  lastScore = {score,percentage,passed,moduleScores};
+
+  const now = new Date();
+  const attempt = {
+    name:studentName,
+    score,
+    percentage,
+    passed,
+    date:now.toLocaleString(),
+    timestamp:now.getTime(),
+    modules:moduleScores
+  };
+
+  const history = readStorage(KEYS.history,[]);
+  history.push(attempt);
+  saveStorage(KEYS.history,history.slice(-100));
+
+  updateLeaderboard(attempt);
+  displayResults(attempt);
+  renderHistory();
+  renderLeaderboard();
+
+  document.getElementById("assessmentActions").style.display = "none";
+  document.getElementById("progressPanel").style.display = "none";
+  document.getElementById("questionContainer").style.display = "none";
+  document.getElementById("result").style.display = "block";
+
+  document.getElementById("result").scrollIntoView({behavior:"smooth"});
+}
+
+function updateLeaderboard(attempt){
+  const leaderboard = readStorage(KEYS.leaderboard,[]);
+  const nameKey = attempt.name.trim().toLowerCase();
+
+  const existing = leaderboard.find(item=>
+    item.name.trim().toLowerCase()===nameKey
+  );
+
+  if(existing){
+    if(attempt.percentage>existing.percentage ||
+      (attempt.percentage===existing.percentage && attempt.score>existing.score)){
+      existing.score=attempt.score;
+      existing.percentage=attempt.percentage;
+      existing.passed=attempt.passed;
+      existing.date=attempt.date;
+    }
+  }else{
+    leaderboard.push({
+      name:attempt.name,
+      score:attempt.score,
+      percentage:attempt.percentage,
+      passed:attempt.passed,
+      date:attempt.date
+    });
+  }
+
+  leaderboard.sort((a,b)=>b.percentage-a.percentage || b.score-a.score);
+  saveStorage(KEYS.leaderboard,leaderboard.slice(0,100));
+}
+
+function displayResults(attempt){
+  document.getElementById("score").textContent =
+    attempt.score+" / "+TOTAL_QUESTIONS+" ("+attempt.percentage+"%)";
+
+  const status = document.getElementById("status");
+  status.textContent = attempt.passed ? "PASS" : "NOT YET PASSED";
+  status.className = "result-status "+(attempt.passed?"pass":"fail");
+
+  document.getElementById("resultMessage").textContent =
+    attempt.passed
+      ? "Congratulations! You have achieved the required pass mark."
+      : "You have not reached the required pass mark. Review the explanations and study the relevant modules before trying again.";
+
+  document.getElementById("resultDetails").textContent =
+    "Student: "+attempt.name+" | Date: "+attempt.date+
+    " | Pass mark: "+PASS_MARK+"%";
+
+  renderModulePerformance(attempt.moduleScores);
+  renderFeedback();
+}
+
+function renderModulePerformance(moduleScores){
+  const names = {
+    1:"Law, an Introduction",
+    2:"World Legal Systems",
+    3:"Historical Development of the Zambian Legal System",
+    4:"Sources of Law in Zambia",
+    5:"The Zambian Court System and Legal Profession",
+    6:"Legal Skills and Methods"
+  };
+
+  const container = document.getElementById("modulePerformance");
+  container.innerHTML = "";
+
+  for(let module=1;module<=6;module++){
+    const data = moduleScores[module];
+    const percentage = Math.round((data.correct/data.total)*100);
+
+    const box = document.createElement("div");
+    box.className = "module-result";
+
+    const head = document.createElement("div");
+    head.className = "module-result-head";
+
+    const title = document.createElement("strong");
+    title.textContent = "Module "+module+": "+names[module];
+
+    const mark = document.createElement("strong");
+    mark.textContent = data.correct+"/"+data.total+" ("+percentage+"%)";
+
+    head.append(title,mark);
+
+    const bar = document.createElement("div");
+    bar.className = "module-result-bar";
+
+    const fill = document.createElement("div");
+    fill.style.width = percentage+"%";
+
+    bar.appendChild(fill);
+    box.append(head,bar);
+    container.appendChild(box);
+  }
+}
+
+function renderFeedback(){
+  const container = document.getElementById("feedbackContainer");
+  container.innerHTML = "";
+
+  selectedQuestions.forEach((q,index)=>{
+    const chosen = answers[index];
+    const correct = chosen === q.answer;
+
+    const box = document.createElement("div");
+    box.className = "feedback-item "+(correct?"correct":"incorrect");
+
+    const title = document.createElement("strong");
+    title.textContent = "Question "+(index+1)+": "+q.question;
+
+    const yourAnswer = document.createElement("p");
+    yourAnswer.className = "feedback-answer";
+    yourAnswer.textContent = "Your answer: "+
+      (chosen===undefined ? "Not answered" : q.options[chosen]);
+
+    const correctAnswer = document.createElement("p");
+    correctAnswer.className = "feedback-answer";
+    correctAnswer.textContent = "Correct answer: "+q.options[q.answer];
+
+    const explanation = document.createElement("p");
+    explanation.textContent = q.explanation;
+
+    const outcome = document.createElement("strong");
+    outcome.textContent = correct ? "Correct" : "Incorrect";
+    outcome.style.color = correct ? "var(--green)" : "var(--red)";
+
+    box.append(title,outcome,yourAnswer,correctAnswer,explanation);
+    container.appendChild(box);
+  });
+}
+
+function renderLeaderboard(){
+  const leaderboard = readStorage(KEYS.leaderboard,[]);
+  const container = document.getElementById("leaderboard");
+
+  if(!leaderboard.length){
+    container.innerHTML='<p class="empty">No results have been recorded yet.</p>';
+    return;
+  }
+
+  const table = document.createElement("div");
+  table.className = "table-wrap";
+
+  const rows = leaderboard.slice(0,10).map((item,index)=>`
+    <tr>
+      <td>${index+1}</td>
+      <td>${escapeHTML(item.name)}</td>
+      <td>${item.score}/30</td>
+      <td>${item.percentage}%</td>
+      <td>${item.passed?"Passed":"Not passed"}</td>
+    </tr>
+  `).join("");
+
+  table.innerHTML=`
+    <table>
+      <thead><tr>
+        <th>Rank</th><th>Student</th><th>Highest Score</th><th>Percentage</th><th>Status</th>
+      </tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+
+  container.innerHTML="";
+  container.appendChild(table);
+}
+
+function renderHistory(){
+  const history = readStorage(KEYS.history,[]);
+  const container = document.getElementById("attemptHistory");
+
+  if(!history.length){
+    container.innerHTML='<p class="empty">No assessment attempts recorded yet.</p>';
+    return;
+  }
+
+  const rows = history.slice().reverse().map((item,index)=>`
+    <tr>
+      <td>${history.length-index}</td>
+      <td>${escapeHTML(item.name)}</td>
+      <td>${item.score}/30</td>
+      <td>${item.percentage}%</td>
+      <td>${item.passed?"Passed":"Not passed"}</td>
+      <td>${escapeHTML(item.date)}</td>
+    </tr>
+  `).join("");
+
+  container.innerHTML=`
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th>Attempt</th><th>Student</th><th>Score</th><th>Percentage</th><th>Status</th><th>Date</th>
+        </tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
+}
+
+function escapeHTML(value){
+  return String(value).replace(/[&<>"']/g,char=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[char]);
+}
+
+function retakeAssessment(){
+  submitted = false;
+  started = false;
+  selectedQuestions = [];
+  answers = {};
+
+  document.getElementById("result").style.display = "none";
+  document.getElementById("studentPanel").style.display = "block";
+  document.getElementById("studentPanel").scrollIntoView({behavior:"smooth"});
+
+  document.getElementById("studentName").value = studentName;
+  document.getElementById("progressPanel").style.display = "none";
+  document.getElementById("questionContainer").style.display = "none";
+  document.getElementById("assessmentActions").style.display = "none";
+  document.getElementById("studentMessage").textContent = "";
+}
+
+renderLeaderboard();
+renderHistory();
+
+document.getElementById("studentName").value =
+  readStorage(KEYS.savedName,"");
+</script>
+
+</body>
+</html>

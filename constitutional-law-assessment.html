@@ -1,0 +1,1577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>Constitutional Law Assessment | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#192b4b;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#ffffff;
+  --ink:#202b3c;
+  --muted:#69758a;
+  --line:#e2e7ef;
+  --green:#16834b;
+  --red:#c03939;
+  --blue:#2859a5;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+}
+
+header {
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  color:white;
+  padding:24px 7%;
+  border-bottom:4px solid var(--gold);
+}
+
+.header-inner {
+  max-width:1150px;
+  margin:auto;
+}
+
+.brand {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+header h1 {
+  margin:0;
+  font-size:clamp(24px,4vw,36px);
+}
+
+header p {
+  color:#d7deeb;
+  line-height:1.6;
+  max-width:750px;
+  margin:10px 0 0;
+}
+
+.container {
+  max-width:1050px;
+  margin:30px auto;
+  padding:0 18px 50px;
+}
+
+.panel {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:24px;
+  margin-bottom:22px;
+  box-shadow:0 5px 20px rgba(16,27,53,.045);
+}
+
+.intro-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin:20px 0;
+}
+
+.stat {
+  background:#f5f7fb;
+  padding:17px;
+  border-radius:10px;
+  border:1px solid var(--line);
+}
+
+.stat strong {
+  display:block;
+  color:var(--navy);
+  font-size:23px;
+  margin-bottom:5px;
+}
+
+.stat span {
+  color:var(--muted);
+  font-size:13px;
+}
+
+h2 {
+  color:var(--navy);
+  margin-top:0;
+}
+
+h3 {
+  color:var(--navy);
+}
+
+.instructions {
+  line-height:1.8;
+  color:#4d596c;
+  padding-left:20px;
+}
+
+button {
+  border:0;
+  border-radius:8px;
+  padding:13px 20px;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.2s;
+}
+
+button:hover { transform:translateY(-1px); }
+
+.primary {
+  background:var(--gold);
+  color:var(--navy);
+}
+
+.secondary {
+  background:var(--navy);
+  color:white;
+}
+
+.light-button {
+  background:#edf1f7;
+  color:var(--navy);
+}
+
+button:disabled {
+  opacity:.55;
+  cursor:not-allowed;
+  transform:none;
+}
+
+.hidden { display:none !important; }
+
+.topline {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:15px;
+}
+
+.progress-wrap {
+  width:100%;
+  height:9px;
+  background:#e9edf4;
+  border-radius:20px;
+  overflow:hidden;
+  margin:12px 0 22px;
+}
+
+.progress-bar {
+  height:100%;
+  width:0;
+  background:var(--gold);
+  transition:width .2s;
+}
+
+.question-card {
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:21px;
+  margin:18px 0;
+  background:white;
+}
+
+.question-meta {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:13px;
+}
+
+.question-number {
+  font-size:13px;
+  font-weight:bold;
+  color:var(--blue);
+}
+
+.topic-tag {
+  background:#edf2fa;
+  color:#34527d;
+  border-radius:20px;
+  padding:5px 10px;
+  font-size:12px;
+}
+
+.question-text {
+  font-size:17px;
+  line-height:1.6;
+  font-weight:bold;
+  margin:12px 0 18px;
+}
+
+.option {
+  display:flex;
+  align-items:flex-start;
+  gap:11px;
+  padding:13px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  margin:9px 0;
+  cursor:pointer;
+  line-height:1.5;
+  transition:.15s;
+}
+
+.option:hover {
+  border-color:var(--blue);
+  background:#f8faff;
+}
+
+.option input {
+  margin-top:4px;
+  accent-color:var(--navy);
+}
+
+.option.selected {
+  border-color:var(--blue);
+  background:#eef4ff;
+}
+
+.option.correct {
+  border-color:var(--green);
+  background:#eaf7ef;
+}
+
+.option.incorrect {
+  border-color:var(--red);
+  background:#fff0f0;
+}
+
+.feedback {
+  margin-top:14px;
+  padding:13px;
+  border-radius:8px;
+  line-height:1.6;
+  font-size:14px;
+}
+
+.feedback.good {
+  background:#eaf7ef;
+  color:#17643b;
+}
+
+.feedback.bad {
+  background:#fff0f0;
+  color:#9c2929;
+}
+
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:22px;
+}
+
+#statusMessage {
+  color:var(--red);
+  font-weight:bold;
+  margin-top:12px;
+  font-size:14px;
+}
+
+.result-score {
+  font-size:48px;
+  font-weight:bold;
+  color:var(--navy);
+  margin:12px 0;
+}
+
+.result-message {
+  line-height:1.7;
+  color:#536075;
+}
+
+.result-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin:22px 0;
+}
+
+.result-box {
+  background:#f5f7fb;
+  padding:16px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.result-box strong {
+  display:block;
+  font-size:24px;
+  color:var(--navy);
+}
+
+.result-box span {
+  font-size:12px;
+  color:var(--muted);
+}
+
+.result-box.best {
+  border:1px solid var(--gold);
+}
+
+.result-label {
+  display:inline-block;
+  padding:7px 13px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:bold;
+  margin-top:8px;
+}
+
+.pass {
+  background:#e7f6ed;
+  color:#17643b;
+}
+
+.fail {
+  background:#fff0f0;
+  color:#a32e2e;
+}
+
+footer {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  padding:25px 15px;
+}
+
+@media(max-width:650px) {
+  header { padding:22px 20px; }
+  .container { margin:20px auto; }
+  .panel { padding:18px; }
+  .intro-grid,.result-grid { grid-template-columns:1fr; }
+  .question-card { padding:16px; }
+  .question-text { font-size:16px; }
+  .actions button { width:100%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">LAWBRIDGE ZAMBIA</div>
+    <h1>Constitutional Law Assessment</h1>
+    <p>Test your understanding of constitutional principles, constitutionalism, the rule of law, separation of powers, democracy and constitutional supremacy in Zambia.</p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="panel" id="introPanel">
+    <h2>Final Course Assessment</h2>
+    <p class="result-message">
+      This assessment evaluates your understanding of the six Constitutional Law learning modules. Each attempt generates a fresh selection of questions from the question bank.
+    </p>
+
+    <div class="intro-grid">
+      <div class="stat">
+        <strong>40</strong>
+        <span>Questions in the question bank</span>
+      </div>
+      <div class="stat">
+        <strong>20</strong>
+        <span>Questions per attempt</span>
+      </div>
+      <div class="stat">
+        <strong>50%</strong>
+        <span>Pass mark</span>
+      </div>
+    </div>
+
+    <h3>Assessment instructions</h3>
+    <ul class="instructions">
+      <li>Twenty questions will be selected randomly from a bank of forty questions.</li>
+      <li>The order of questions and multiple-choice answers will be shuffled.</li>
+      <li>Each question carries one mark.</li>
+      <li>Answer all questions before submitting.</li>
+      <li>Your score and explanations will appear after submission.</li>
+      <li>You may retake the assessment as many times as you wish.</li>
+      <li>Your best score will be saved on the device you are using.</li>
+    </ul>
+
+    <p id="previousBest" class="result-message"></p>
+
+    <button class="primary" id="startButton">Start Assessment</button>
+  </section>
+
+  <section class="panel hidden" id="quizPanel">
+    <div class="topline">
+      <div>
+        <strong>Constitutional Law</strong>
+        <div class="result-message" id="answeredCount">0 of 20 answered</div>
+      </div>
+      <div class="topic-tag">20 Questions</div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div id="questionsContainer"></div>
+
+    <div id="statusMessage"></div>
+
+    <div class="actions">
+      <button class="primary" id="submitButton">Submit Assessment</button>
+      <button class="light-button" id="cancelButton">Exit Assessment</button>
+    </div>
+  </section>
+
+  <section class="panel hidden" id="resultPanel">
+    <h2>Assessment Results</h2>
+    <p class="result-message" id="resultIntro"></p>
+
+    <div class="result-score" id="scoreDisplay">0/20</div>
+    <div id="passStatus"></div>
+
+    <div class="result-grid">
+      <div class="result-box">
+        <strong id="correctCount">0</strong>
+        <span>Correct answers</span>
+      </div>
+      <div class="result-box">
+        <strong id="wrongCount">0</strong>
+        <span>Incorrect answers</span>
+      </div>
+      <div class="result-box best">
+        <strong id="bestScore">0%</strong>
+        <span>Best percentage</span>
+      </div>
+    </div>
+
+    <p class="result-message" id="resultMessage"></p>
+
+    <div class="actions">
+      <button class="primary" id="retakeButton">Retake Assessment</button>
+      <button class="secondary" id="reviewButton">Review Answers</button>
+      <button class="light-button" id="homeButton">Course Homepage</button>
+    </div>
+  </section>
+
+  <section class="panel hidden" id="reviewPanel">
+    <h2>Review Your Answers</h2>
+    <p class="result-message">
+      Study the explanations carefully. Understanding why an answer is correct is just as important as getting the mark.
+    </p>
+    <div id="reviewContainer"></div>
+    <div class="actions">
+      <button class="primary" id="reviewRetakeButton">Try Another Assessment</button>
+      <button class="light-button" id="backToResultsButton">Back to Results</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  LAWBRIDGE ZAMBIA · Learn the Law. Understand Justice.
+</footer>
+
+<script>
+/* =====================================================
+   CONSTITUTIONAL LAW QUESTION BANK
+   40 questions covering all six course modules.
+===================================================== */
+
+const questionBank = [
+
+  // MODULE 1: INTRODUCTION TO CONSTITUTIONAL LAW
+
+  {
+    id:1,
+    topic:"Introduction to Constitutional Law",
+    question:"What is the primary function of a constitution in a State?",
+    options:[
+      "To establish the framework of government and limit public power",
+      "To regulate only private business transactions",
+      "To replace every other law in the country",
+      "To determine the personal beliefs of citizens"
+    ],
+    correct:"To establish the framework of government and limit public power",
+    explanation:"A constitution establishes the structure, powers and responsibilities of government institutions. It also places legal limits on the exercise of public authority and protects fundamental rights."
+  },
+
+  {
+    id:2,
+    topic:"Introduction to Constitutional Law",
+    question:"Which statement best describes constitutional law?",
+    options:[
+      "The law governing the organisation and powers of the State and the relationship between the State and individuals",
+      "The law dealing exclusively with commercial agreements",
+      "The law governing only criminal trials",
+      "The law regulating private family relationships alone"
+    ],
+    correct:"The law governing the organisation and powers of the State and the relationship between the State and individuals",
+    explanation:"Constitutional law deals with the organisation of government, distribution of public power, constitutional limitations and the protection of rights."
+  },
+
+  {
+    id:3,
+    topic:"Introduction to Constitutional Law",
+    question:"What does the term 'sovereignty of the people' generally mean?",
+    options:[
+      "Political authority ultimately derives from the people",
+      "The President has unlimited authority",
+      "Courts may make laws without constitutional limits",
+      "Only elected Members of Parliament possess political rights"
+    ],
+    correct:"Political authority ultimately derives from the people",
+    explanation:"Popular sovereignty means that the authority of government is derived from the people. Public institutions exercise power under the Constitution rather than possessing unlimited personal authority."
+  },
+
+  {
+    id:4,
+    topic:"Introduction to Constitutional Law",
+    question:"Which of the following is a central subject of constitutional law?",
+    options:[
+      "The distribution and limitation of governmental powers",
+      "The calculation of private business profits",
+      "The regulation of sporting competitions only",
+      "The management of personal household expenses"
+    ],
+    correct:"The distribution and limitation of governmental powers",
+    explanation:"Constitutional law establishes how State power is distributed among institutions and provides mechanisms for controlling the exercise of that power."
+  },
+
+  {
+    id:5,
+    topic:"Introduction to Constitutional Law",
+    question:"Why is a constitution important in a democratic State?",
+    options:[
+      "It provides the legal foundation for government and protects constitutional rights",
+      "It removes the need for elections",
+      "It gives government unlimited authority",
+      "It prevents courts from interpreting the law"
+    ],
+    correct:"It provides the legal foundation for government and protects constitutional rights",
+    explanation:"A constitution establishes the legal framework of the State, defines public institutions and protects rights. It helps ensure that democratic government operates within the law."
+  },
+
+  {
+    id:6,
+    topic:"Introduction to Constitutional Law",
+    question:"Which institution is primarily responsible for interpreting legislation in the course of deciding legal disputes?",
+    options:[
+      "The courts",
+      "Political parties",
+      "Private companies",
+      "Traditional ceremonies"
+    ],
+    correct:"The courts",
+    explanation:"Courts interpret and apply legislation when resolving disputes. Their role includes interpreting constitutional provisions and determining the legality of government action within their jurisdiction."
+  },
+
+  // MODULE 2: CLASSIFICATION AND SOURCES OF CONSTITUTIONS
+
+  {
+    id:7,
+    topic:"Classification and Sources",
+    question:"A written constitution is best described as one whose principal constitutional rules are:",
+    options:[
+      "Set out in an identifiable written constitutional document or documents",
+      "Found exclusively in unwritten customs",
+      "Determined entirely by the President",
+      "Contained only in court decisions"
+    ],
+    correct:"Set out in an identifiable written constitutional document or documents",
+    explanation:"A written constitution has its principal constitutional rules recorded in formal written instruments. It may still operate alongside legislation, judicial decisions and constitutional conventions."
+  },
+
+  {
+    id:8,
+    topic:"Classification and Sources",
+    question:"What is a rigid constitution?",
+    options:[
+      "A constitution that requires a special procedure for amendment",
+      "A constitution that cannot ever be amended",
+      "A constitution that is not recognised by courts",
+      "A constitution that changes whenever government changes"
+    ],
+    correct:"A constitution that requires a special procedure for amendment",
+    explanation:"A rigid constitution requires a more demanding amendment procedure than ordinary legislation. Rigidity does not mean that amendment is completely impossible."
+  },
+
+  {
+    id:9,
+    topic:"Classification and Sources",
+    question:"Which of the following is an example of a source of constitutional law?",
+    options:[
+      "The Constitution",
+      "A private shopping receipt",
+      "An informal personal promise",
+      "A commercial advertisement"
+    ],
+    correct:"The Constitution",
+    explanation:"The Constitution is the principal source of constitutional law. Other relevant sources include legislation, judicial decisions, constitutional conventions and historical constitutional instruments."
+  },
+
+  {
+    id:10,
+    topic:"Classification and Sources",
+    question:"What is a constitutional convention?",
+    options:[
+      "An established political practice generally followed by constitutional actors",
+      "A criminal offence created by the police",
+      "A private contract between citizens",
+      "A court order issued in every constitutional case"
+    ],
+    correct:"An established political practice generally followed by constitutional actors",
+    explanation:"Constitutional conventions are established practices governing constitutional conduct. They are generally political rather than directly enforceable legal rules, although they may influence constitutional interpretation."
+  },
+
+  {
+    id:11,
+    topic:"Classification and Sources",
+    question:"Which statement best describes an uncodified constitution?",
+    options:[
+      "Its constitutional rules are found across different sources rather than one single comprehensive constitutional document",
+      "It contains no constitutional rules",
+      "It is automatically invalid",
+      "It cannot contain written laws"
+    ],
+    correct:"Its constitutional rules are found across different sources rather than one single comprehensive constitutional document",
+    explanation:"An uncodified constitution is not contained in one single comprehensive document. Its rules may be found in statutes, judicial decisions, conventions and other sources."
+  },
+
+  {
+    id:12,
+    topic:"Classification and Sources",
+    question:"What is the main distinction between a unitary State and a federal State?",
+    options:[
+      "A unitary State has constitutionally centralised ultimate legislative authority, while a federal State constitutionally distributes powers between levels of government",
+      "A unitary State has no courts",
+      "A federal State has no national government",
+      "A unitary State has no written laws"
+    ],
+    correct:"A unitary State has constitutionally centralised ultimate legislative authority, while a federal State constitutionally distributes powers between levels of government",
+    explanation:"A unitary system places ultimate constitutional authority in the central State structure, although powers may be delegated. A federal system constitutionally divides governmental powers between different levels of government."
+  },
+
+  // MODULE 3: CONSTITUTIONALISM
+
+  {
+    id:13,
+    topic:"Constitutionalism",
+    question:"What is the central idea behind constitutionalism?",
+    options:[
+      "Government must exercise power according to constitutional limits",
+      "Government officials are above the law",
+      "Parliament may ignore the Constitution whenever it wishes",
+      "Courts must always support executive decisions"
+    ],
+    correct:"Government must exercise power according to constitutional limits",
+    explanation:"Constitutionalism requires government to operate within constitutional limits. It involves limited government, accountability, protection of rights and respect for the rule of law."
+  },
+
+  {
+    id:14,
+    topic:"Constitutionalism",
+    question:"Which of the following is most inconsistent with constitutionalism?",
+    options:[
+      "Arbitrary exercise of public power without legal authority",
+      "Government accountability",
+      "Respect for fundamental rights",
+      "Independent judicial decision-making"
+    ],
+    correct:"Arbitrary exercise of public power without legal authority",
+    explanation:"Constitutionalism rejects arbitrary government. Public power must be exercised lawfully, reasonably and within constitutional boundaries."
+  },
+
+  {
+    id:15,
+    topic:"Constitutionalism",
+    question:"Why is an independent judiciary important to constitutionalism?",
+    options:[
+      "It helps courts decide disputes impartially and enforce constitutional limits",
+      "It allows judges to make political decisions for government",
+      "It removes the need for legislation",
+      "It allows courts to ignore constitutional provisions"
+    ],
+    correct:"It helps courts decide disputes impartially and enforce constitutional limits",
+    explanation:"Judicial independence allows courts to decide disputes without improper interference. This supports the enforcement of constitutional rights and limitations on government power."
+  },
+
+  {
+    id:16,
+    topic:"Constitutionalism",
+    question:"Which of the following is an important safeguard against abuse of public power?",
+    options:[
+      "Accountability and effective legal oversight",
+      "Unlimited executive discretion",
+      "Removal of judicial independence",
+      "Secret and unreviewable government decisions"
+    ],
+    correct:"Accountability and effective legal oversight",
+    explanation:"Accountability mechanisms, judicial oversight, transparency and constitutional limitations help prevent the abuse of public authority."
+  },
+
+  {
+    id:17,
+    topic:"Constitutionalism",
+    question:"In Webby Mulubisha v Attorney-General [2019] ZMCC 17, what was the central constitutional significance of the decision?",
+    options:[
+      "Legislation inconsistent with the Constitution could be declared unconstitutional and void",
+      "The President may disregard every constitutional provision",
+      "Traditional institutions have no constitutional recognition",
+      "Parliament has unlimited legislative authority"
+    ],
+    correct:"Legislation inconsistent with the Constitution could be declared unconstitutional and void",
+    explanation:"The Constitutional Court declared sections 3 to 7 of the Chiefs Act unconstitutional because they conflicted with Article 165. The decision illustrates constitutional supremacy and the requirement that ordinary legislation conform to the Constitution."
+  },
+
+  {
+    id:18,
+    topic:"Constitutionalism",
+    question:"Which statement best describes limited government?",
+    options:[
+      "Government authority is restricted by law and the Constitution",
+      "Government may exercise any power it considers useful",
+      "Government officials cannot be held accountable",
+      "Only the judiciary is subject to the Constitution"
+    ],
+    correct:"Government authority is restricted by law and the Constitution",
+    explanation:"Limited government means that public institutions possess only the authority granted to them by law and must exercise it within constitutional limits."
+  },
+
+  // MODULE 4: THE RULE OF LAW
+
+  {
+    id:19,
+    topic:"The Rule of Law",
+    question:"What is the central meaning of the rule of law?",
+    options:[
+      "Everyone, including government authorities, is subject to the law",
+      "Only ordinary citizens must obey the law",
+      "The President may suspend the law at personal discretion",
+      "Political parties determine the meaning of every law"
+    ],
+    correct:"Everyone, including government authorities, is subject to the law",
+    explanation:"The rule of law requires that all persons and institutions, including government, are accountable under the law. It rejects arbitrary power."
+  },
+
+  {
+    id:20,
+    topic:"The Rule of Law",
+    question:"Which of the following is a recognised element of the rule of law?",
+    options:[
+      "Equality before the law",
+      "Arbitrary detention without legal authority",
+      "Selective application of criminal laws",
+      "Unrestricted government punishment"
+    ],
+    correct:"Equality before the law",
+    explanation:"Equality before the law is a central element of the rule of law. Legal rules should apply fairly, and public officials should not enjoy arbitrary immunity."
+  },
+
+  {
+    id:21,
+    topic:"The Rule of Law",
+    question:"Why is access to an independent and impartial court important under the rule of law?",
+    options:[
+      "It allows disputes to be resolved according to law and fair procedures",
+      "It ensures that every claimant automatically wins",
+      "It prevents people from challenging government decisions",
+      "It gives political parties authority over judicial decisions"
+    ],
+    correct:"It allows disputes to be resolved according to law and fair procedures",
+    explanation:"Access to independent courts enables people to seek remedies, challenge unlawful conduct and have disputes determined through fair legal procedures."
+  },
+
+  {
+    id:22,
+    topic:"The Rule of Law",
+    question:"What is meant by the principle of legality?",
+    options:[
+      "Public authorities must have lawful authority for their actions",
+      "Government may act without legal authority during ordinary circumstances",
+      "Only Parliament is required to obey the law",
+      "Citizens must obtain permission before relying on any law"
+    ],
+    correct:"Public authorities must have lawful authority for their actions",
+    explanation:"The principle of legality requires public authorities to act within powers granted by law. An official cannot lawfully exercise a power simply because they consider it desirable."
+  },
+
+  {
+    id:23,
+    topic:"The Rule of Law",
+    question:"Which situation best illustrates arbitrary government action?",
+    options:[
+      "A public officer punishes a person without legal authority or fair procedure",
+      "A court gives a reasoned judgment",
+      "An election is conducted under established legal rules",
+      "A public institution follows a lawful procedure"
+    ],
+    correct:"A public officer punishes a person without legal authority or fair procedure",
+    explanation:"Arbitrary action occurs where public power is exercised without lawful authority, proper justification or fair procedure. This conflicts with the rule of law."
+  },
+
+  {
+    id:24,
+    topic:"The Rule of Law",
+    question:"Which of the following best supports legal certainty?",
+    options:[
+      "Laws should be accessible, understandable and reasonably predictable",
+      "Laws should be secret and applied retrospectively without justification",
+      "Officials should change legal rules without notice",
+      "Courts should decide cases without applying legal principles"
+    ],
+    correct:"Laws should be accessible, understandable and reasonably predictable",
+    explanation:"Legal certainty requires people to be able to understand the law and reasonably foresee the legal consequences of their conduct."
+  },
+
+  // MODULE 5: SEPARATION OF POWERS
+
+  {
+    id:25,
+    topic:"Separation of Powers",
+    question:"Which three principal branches of government are commonly identified under the doctrine of separation of powers?",
+    options:[
+      "Legislature, Executive and Judiciary",
+      "Police, Army and political parties",
+      "President, voters and traditional leaders",
+      "Courts, churches and private companies"
+    ],
+    correct:"Legislature, Executive and Judiciary",
+    explanation:"The traditional doctrine identifies the legislature, executive and judiciary as the three principal branches of government, each performing different constitutional functions."
+  },
+
+  {
+    id:26,
+    topic:"Separation of Powers",
+    question:"What is the primary legislative function?",
+    options:[
+      "Making laws",
+      "Conducting criminal prosecutions in every case",
+      "Interpreting every court judgment",
+      "Administering all government departments"
+    ],
+    correct:"Making laws",
+    explanation:"The legislature's central function is to make laws. In Zambia, legislative authority is exercised within the constitutional framework."
+  },
+
+  {
+    id:27,
+    topic:"Separation of Powers",
+    question:"What is the primary function of the Executive?",
+    options:[
+      "Implementing laws and administering government",
+      "Determining the constitutionality of every Act",
+      "Making final judicial decisions",
+      "Conducting all parliamentary debates"
+    ],
+    correct:"Implementing laws and administering government",
+    explanation:"The Executive implements laws, develops and administers government policy, and manages public administration subject to constitutional and legal limits."
+  },
+
+  {
+    id:28,
+    topic:"Separation of Powers",
+    question:"Which of the following is primarily a judicial function?",
+    options:[
+      "Interpreting and applying the law when resolving disputes",
+      "Preparing the national budget",
+      "Conducting general elections",
+      "Managing political party campaigns"
+    ],
+    correct:"Interpreting and applying the law when resolving disputes",
+    explanation:"The judiciary interprets and applies the law in disputes. It also exercises constitutionally assigned powers, including determining certain constitutional questions."
+  },
+
+  {
+    id:29,
+    topic:"Separation of Powers",
+    question:"What is the purpose of checks and balances?",
+    options:[
+      "To prevent any one branch of government from exercising unchecked power",
+      "To give the Executive unlimited authority",
+      "To remove all institutional cooperation",
+      "To make courts subordinate to political parties"
+    ],
+    correct:"To prevent any one branch of government from exercising unchecked power",
+    explanation:"Checks and balances allow institutions to scrutinise or limit the exercise of power by other institutions. They help prevent concentration and abuse of public power."
+  },
+
+  {
+    id:30,
+    topic:"Separation of Powers",
+    question:"Which statement about separation of powers is most accurate?",
+    options:[
+      "It promotes institutional independence while allowing constitutionally authorised checks and cooperation",
+      "It requires complete isolation between all government institutions",
+      "It gives every branch identical powers",
+      "It prevents courts from reviewing unlawful government action"
+    ],
+    correct:"It promotes institutional independence while allowing constitutionally authorised checks and cooperation",
+    explanation:"Separation of powers does not require complete institutional isolation. Modern constitutional systems combine distinct functions with checks, balances and lawful cooperation."
+  },
+
+  {
+    id:31,
+    topic:"Separation of Powers",
+    question:"Why should courts be protected from improper political interference?",
+    options:[
+      "To preserve impartial adjudication and judicial independence",
+      "To enable judges to campaign for political office",
+      "To allow courts to control political parties",
+      "To make judicial decisions subject to private instructions"
+    ],
+    correct:"To preserve impartial adjudication and judicial independence",
+    explanation:"Judicial independence protects the ability of judges to decide cases according to law and evidence without improper pressure from other branches or outside actors."
+  },
+
+  // MODULE 6: DEMOCRACY AND CONSTITUTIONAL SUPREMACY
+
+  {
+    id:32,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"What does Article 1 of the Constitution of Zambia establish?",
+    options:[
+      "The Constitution is the supreme law of Zambia",
+      "Parliament is above the Constitution",
+      "The Executive may suspend the Constitution at will",
+      "Customary law always overrides written law"
+    ],
+    correct:"The Constitution is the supreme law of Zambia",
+    explanation:"Article 1 establishes constitutional supremacy. Written law, customary law or customary practice inconsistent with the Constitution is void to the extent of the inconsistency."
+  },
+
+  {
+    id:33,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"What is the effect of Article 1 on a law that is inconsistent with the Constitution?",
+    options:[
+      "It is void to the extent of the inconsistency",
+      "It automatically becomes superior to the Constitution",
+      "It can never be challenged in court",
+      "It remains valid merely because Parliament enacted it"
+    ],
+    correct:"It is void to the extent of the inconsistency",
+    explanation:"Article 1 provides that inconsistent written law, customary law or customary practice is void to the extent of the inconsistency. The Constitution is binding on persons, State organs and institutions."
+  },
+
+  {
+    id:34,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"In Godfrey Malembeka v Attorney-General and Electoral Commission of Zambia, what constitutional issue was central to the case?",
+    options:[
+      "The exclusion of eligible persons in lawful custody from voter registration and voting",
+      "The appointment of traditional chiefs",
+      "The constitutional qualification of presidential candidates",
+      "The regulation of commercial banking"
+    ],
+    correct:"The exclusion of eligible persons in lawful custody from voter registration and voting",
+    explanation:"The case concerned statutory provisions that excluded persons in lawful custody, particularly remandees who had not been convicted, from the electoral process. The Constitutional Court held the challenged provisions inconsistent with the constitutional right to vote."
+  },
+
+  {
+    id:35,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"Which constitutional provision protects the right of a Zambian citizen aged eighteen years or older to register and vote by secret ballot?",
+    options:[
+      "Article 46",
+      "Article 8",
+      "Article 60",
+      "Article 165"
+    ],
+    correct:"Article 46",
+    explanation:"Article 46 protects the right of a citizen aged eighteen years or older to register as a voter and to vote by secret ballot, subject to the Constitution."
+  },
+
+  {
+    id:36,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"What is the main significance of Article 45 of the Constitution of Zambia?",
+    options:[
+      "It provides principles governing the electoral system and electoral process",
+      "It establishes the Supreme Court",
+      "It regulates the appointment of traditional leaders",
+      "It gives the President unlimited legislative powers"
+    ],
+    correct:"It provides principles governing the electoral system and electoral process",
+    explanation:"Article 45 sets out principles including political rights, universal adult suffrage, equality of the vote, fair representation, free and fair elections, transparency and timely resolution of electoral disputes."
+  },
+
+  {
+    id:37,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"Following the Constitution of Zambia (Amendment) Act No. 13 of 2025, what electoral system is provided for National Assembly elections under Article 47?",
+    options:[
+      "A mixed-member proportional representation system",
+      "A system in which all Members of Parliament are appointed by the President",
+      "A system based exclusively on hereditary succession",
+      "A system in which only proportional representation is used for every seat"
+    ],
+    correct:"A mixed-member proportional representation system",
+    explanation:"The 2025 constitutional amendments introduced a mixed-member proportional representation framework for National Assembly elections. It combines constituency-based first-past-the-post representation with proportional representation seats for women, youths and persons with disabilities."
+  },
+
+  {
+    id:38,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"In Legal Resources Foundation Limited v Attorney-General [2026] ZMCC 9, what did the Constitutional Court declare?",
+    options:[
+      "The failure to enact legislation required by Article 60(4) was unconstitutional",
+      "Political parties were prohibited from participating in elections",
+      "The Constitution did not recognise political parties",
+      "The Societies Act was automatically void in its entirety"
+    ],
+    correct:"The failure to enact legislation required by Article 60(4) was unconstitutional",
+    explanation:"The Constitutional Court held that the failure to enact legislation required by Article 60(4), dealing with political party regulation, was unconstitutional. It ordered appropriate legislative measures within twelve months of the judgment delivered on 2 April 2026."
+  },
+
+  {
+    id:39,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"What is the central lesson from Akashambatwa Mbikusita Lewanika and Others v Chiluba (1998) Z.R. 49 (S.C.) concerning elections?",
+    options:[
+      "Electoral irregularities must be assessed in their overall effect and supported by evidence",
+      "Every minor electoral irregularity automatically invalidates an election",
+      "Election results can never be challenged in court",
+      "A presidential election is valid regardless of the evidence"
+    ],
+    correct:"Electoral irregularities must be assessed in their overall effect and supported by evidence",
+    explanation:"The Supreme Court considered the evidence and the overall effect of the alleged irregularities. The decision illustrates that not every electoral error automatically invalidates an election; the evidence must demonstrate a legally sufficient basis for that outcome."
+  },
+
+  {
+    id:40,
+    topic:"Democracy and Constitutional Supremacy",
+    question:"Under Article 128(3), which institution may be petitioned by a person alleging that an Act, statutory instrument, action, measure, decision, act or omission violates the Constitution?",
+    options:[
+      "The Constitutional Court, subject to the constitutional allocation of jurisdiction",
+      "The Electoral Commission in every case",
+      "The National Assembly Speaker alone",
+      "A political party disciplinary committee"
+    ],
+    correct:"The Constitutional Court, subject to the constitutional allocation of jurisdiction",
+    explanation:"Article 128(3) provides a route for petitioning the Constitutional Court over alleged constitutional violations. This must be read together with the wider constitutional allocation of jurisdiction, including Article 28 concerning enforcement of the Bill of Rights."
+  }
+
+];
+
+
+/* =====================================================
+   ASSESSMENT SETTINGS
+===================================================== */
+
+const QUESTIONS_PER_ATTEMPT = 20;
+const PASS_MARK = 50;
+
+const BEST_KEY = "lawbridge_constitutional_assessment_best";
+const LAST_SET_KEY = "lawbridge_constitutional_assessment_last_set";
+
+let currentQuestions = [];
+let answers = {};
+let submitted = false;
+let currentScore = 0;
+let currentPercentage = 0;
+
+
+/* =====================================================
+   ELEMENTS
+===================================================== */
+
+const introPanel = document.getElementById("introPanel");
+const quizPanel = document.getElementById("quizPanel");
+const resultPanel = document.getElementById("resultPanel");
+const reviewPanel = document.getElementById("reviewPanel");
+
+const questionsContainer = document.getElementById("questionsContainer");
+const progressBar = document.getElementById("progressBar");
+const answeredCount = document.getElementById("answeredCount");
+const statusMessage = document.getElementById("statusMessage");
+
+
+/* =====================================================
+   STORAGE HELPERS
+===================================================== */
+
+function readBestScore() {
+  try {
+    return Number(localStorage.getItem(BEST_KEY)) || 0;
+  } catch (error) {
+    return 0;
+  }
+}
+
+function saveBestScore(score) {
+  try {
+    const previous = readBestScore();
+    if (score > previous) {
+      localStorage.setItem(BEST_KEY, String(score));
+      return true;
+    }
+  } catch (error) {
+    // Assessment still works if browser storage is unavailable.
+  }
+  return false;
+}
+
+function readPreviousSet() {
+  try {
+    return JSON.parse(localStorage.getItem(LAST_SET_KEY) || "[]");
+  } catch (error) {
+    return [];
+  }
+}
+
+
+/* =====================================================
+   RANDOMISATION
+===================================================== */
+
+function shuffleArray(array) {
+  const result = [...array];
+
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+
+  return result;
+}
+
+function generateQuestionSet() {
+  let selected = shuffleArray(questionBank).slice(0, QUESTIONS_PER_ATTEMPT);
+
+  const previousIds = readPreviousSet();
+
+  // Prevent the exact same set from appearing twice in a row.
+  const currentIds = selected.map(question => question.id);
+
+  const sameSet =
+    previousIds.length === QUESTIONS_PER_ATTEMPT &&
+    currentIds.every(id => previousIds.includes(id));
+
+  if (sameSet) {
+    const unused = questionBank.filter(
+      question => !previousIds.includes(question.id)
+    );
+
+    const replacement = shuffleArray(unused)[0];
+    const replaceIndex = Math.floor(Math.random() * selected.length);
+
+    selected[replaceIndex] = replacement;
+  }
+
+  // Randomise the order of questions.
+  selected = shuffleArray(selected);
+
+  // Randomise the answer options for every question.
+  selected = selected.map(question => ({
+    ...question,
+    displayOptions: shuffleArray(question.options)
+  }));
+
+  try {
+    localStorage.setItem(
+      LAST_SET_KEY,
+      JSON.stringify(selected.map(question => question.id))
+    );
+  } catch (error) {
+    // Continue without saving the previous question set.
+  }
+
+  return selected;
+}
+
+
+/* =====================================================
+   START AND DISPLAY ASSESSMENT
+===================================================== */
+
+function startAssessment() {
+  currentQuestions = generateQuestionSet();
+  answers = {};
+  submitted = false;
+  currentScore = 0;
+  currentPercentage = 0;
+
+  introPanel.classList.add("hidden");
+  resultPanel.classList.add("hidden");
+  reviewPanel.classList.add("hidden");
+  quizPanel.classList.remove("hidden");
+
+  statusMessage.textContent = "";
+  renderQuestions();
+  updateProgress();
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[character]);
+}
+
+function renderQuestions() {
+  questionsContainer.innerHTML = currentQuestions.map((question,index) => {
+
+    const optionsHTML = question.displayOptions.map((option,optionIndex) => `
+      <label class="option" data-option-label>
+        <input
+          type="radio"
+          name="question${question.id}"
+          value="${optionIndex}"
+          data-question-id="${question.id}"
+        >
+        <span>
+          <strong>${String.fromCharCode(65 + optionIndex)}.</strong>
+          ${escapeHTML(option)}
+        </span>
+      </label>
+    `).join("");
+
+    return `
+      <article class="question-card" id="question-${question.id}">
+        <div class="question-meta">
+          <span class="question-number">
+            QUESTION ${index + 1} OF ${QUESTIONS_PER_ATTEMPT}
+          </span>
+          <span class="topic-tag">${escapeHTML(question.topic)}</span>
+        </div>
+
+        <div class="question-text">
+          ${escapeHTML(question.question)}
+        </div>
+
+        <div class="options">
+          ${optionsHTML}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+
+/* =====================================================
+   ANSWER SELECTION AND PROGRESS
+===================================================== */
+
+questionsContainer.addEventListener("change", function(event) {
+  if (submitted) return;
+
+  const input = event.target;
+
+  if (!input.matches('input[type="radio"]')) return;
+
+  const questionId = Number(input.dataset.questionId);
+  const question = currentQuestions.find(q => q.id === questionId);
+
+  if (!question) return;
+
+  answers[questionId] = question.displayOptions[Number(input.value)];
+
+  const card = document.getElementById(`question-${questionId}`);
+
+  card.querySelectorAll(".option").forEach(option => {
+    option.classList.remove("selected");
+  });
+
+  input.closest(".option").classList.add("selected");
+
+  updateProgress();
+});
+
+function updateProgress() {
+  const count = Object.keys(answers).length;
+  const percentage = (count / QUESTIONS_PER_ATTEMPT) * 100;
+
+  answeredCount.textContent =
+    `${count} of ${QUESTIONS_PER_ATTEMPT} answered`;
+
+  progressBar.style.width = percentage + "%";
+}
+
+
+/* =====================================================
+   SUBMIT AND MARK
+===================================================== */
+
+function submitAssessment() {
+  if (submitted) return;
+
+  const unanswered = currentQuestions.filter(
+    question => !answers[question.id]
+  );
+
+  if (unanswered.length > 0) {
+    statusMessage.textContent =
+      `Please answer all questions. You still have ${unanswered.length} unanswered question(s).`;
+
+    const firstUnanswered = document.getElementById(
+      `question-${unanswered[0].id}`
+    );
+
+    firstUnanswered.scrollIntoView({
+      behavior:"smooth",
+      block:"center"
+    });
+
+    return;
+  }
+
+  submitted = true;
+  statusMessage.textContent = "";
+
+  currentScore = 0;
+
+  currentQuestions.forEach(question => {
+    if (answers[question.id] === question.correct) {
+      currentScore++;
+    }
+  });
+
+  currentPercentage = Math.round(
+    (currentScore / QUESTIONS_PER_ATTEMPT) * 100
+  );
+
+  const previousBest = readBestScore();
+  saveBestScore(currentPercentage);
+
+  displayResults(currentPercentage > previousBest);
+  showAnswerFeedback();
+
+  quizPanel.classList.add("hidden");
+  resultPanel.classList.remove("hidden");
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+
+/* =====================================================
+   RESULTS
+===================================================== */
+
+function displayResults(newBest) {
+  const wrong = QUESTIONS_PER_ATTEMPT - currentScore;
+  const best = readBestScore();
+
+  document.getElementById("scoreDisplay").textContent =
+    `${currentScore}/${QUESTIONS_PER_ATTEMPT}`;
+
+  document.getElementById("correctCount").textContent = currentScore;
+  document.getElementById("wrongCount").textContent = wrong;
+  document.getElementById("bestScore").textContent = best + "%";
+
+  document.getElementById("resultIntro").textContent =
+    `You have completed your Constitutional Law assessment. Your score is ${currentPercentage}%.`;
+
+  const passStatus = document.getElementById("passStatus");
+
+  if (currentPercentage >= PASS_MARK) {
+    passStatus.innerHTML =
+      `<span class="result-label pass">PASS — WELL DONE</span>`;
+  } else {
+    passStatus.innerHTML =
+      `<span class="result-label fail">NOT YET PASSED — KEEP STUDYING</span>`;
+  }
+
+  let message = "";
+
+  if (currentPercentage === 100) {
+    message = "Excellent performance! You answered every question correctly. Keep strengthening your understanding of constitutional principles and case law.";
+  } else if (currentPercentage >= 80) {
+    message = "Very good performance. You have demonstrated a strong understanding of Constitutional Law. Review the explanations to strengthen your knowledge further.";
+  } else if (currentPercentage >= PASS_MARK) {
+    message = "You have passed the assessment. However, there is still room for improvement. Pay attention to the explanations and revisit topics where you made mistakes.";
+  } else {
+    message = "You have not reached the pass mark yet. Do not be discouraged. Revisit the learning modules, study the relevant cases and try again.";
+  }
+
+  if (newBest) {
+    message += " You have also achieved a new personal best!";
+  }
+
+  document.getElementById("resultMessage").textContent = message;
+}
+
+function showAnswerFeedback() {
+  currentQuestions.forEach(question => {
+    const card = document.getElementById(`question-${question.id}`);
+    const selectedAnswer = answers[question.id];
+    const isCorrect = selectedAnswer === question.correct;
+
+    card.querySelectorAll(".option").forEach(option => {
+      const input = option.querySelector("input");
+      const optionText = question.displayOptions[Number(input.value)];
+
+      input.disabled = true;
+
+      if (optionText === question.correct) {
+        option.classList.add("correct");
+      } else if (optionText === selectedAnswer) {
+        option.classList.add("incorrect");
+      }
+    });
+
+    const feedback = document.createElement("div");
+
+    feedback.className = `feedback ${isCorrect ? "good" : "bad"}`;
+
+    feedback.innerHTML = `
+      <strong>${isCorrect ? "Correct answer." : "Incorrect answer."}</strong>
+      <br>
+      <strong>Correct answer:</strong> ${escapeHTML(question.correct)}
+      <br><br>
+      <strong>Explanation:</strong> ${escapeHTML(question.explanation)}
+    `;
+
+    card.appendChild(feedback);
+  });
+}
+
+
+/* =====================================================
+   ANSWER REVIEW
+===================================================== */
+
+function showReview() {
+  reviewPanel.classList.remove("hidden");
+  resultPanel.classList.add("hidden");
+
+  const reviewContainer = document.getElementById("reviewContainer");
+
+  reviewContainer.innerHTML = currentQuestions.map((question,index) => {
+    const selected = answers[question.id];
+    const correct = selected === question.correct;
+
+    return `
+      <article class="question-card">
+        <div class="question-meta">
+          <span class="question-number">QUESTION ${index + 1}</span>
+          <span class="topic-tag">${escapeHTML(question.topic)}</span>
+        </div>
+
+        <div class="question-text">${escapeHTML(question.question)}</div>
+
+        <div class="feedback ${correct ? "good" : "bad"}">
+          <strong>${correct ? "Your answer was correct." : "Your answer was incorrect."}</strong>
+          <br><br>
+          <strong>Your answer:</strong> ${escapeHTML(selected)}
+          <br>
+          <strong>Correct answer:</strong> ${escapeHTML(question.correct)}
+          <br><br>
+          <strong>Explanation:</strong> ${escapeHTML(question.explanation)}
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+function returnToResults() {
+  reviewPanel.classList.add("hidden");
+  resultPanel.classList.remove("hidden");
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function exitAssessment() {
+  const confirmed = confirm(
+    "Are you sure you want to exit? Your current answers will not be marked."
+  );
+
+  if (!confirmed) return;
+
+  quizPanel.classList.add("hidden");
+  introPanel.classList.remove("hidden");
+
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function goHome() {
+  window.location.href = "constitutional-law-home.html";
+}
+
+
+/* =====================================================
+   EVENT LISTENERS
+===================================================== */
+
+document.getElementById("startButton").addEventListener(
+  "click", startAssessment
+);
+
+document.getElementById("submitButton").addEventListener(
+  "click", submitAssessment
+);
+
+document.getElementById("cancelButton").addEventListener(
+  "click", exitAssessment
+);
+
+document.getElementById("retakeButton").addEventListener(
+  "click", startAssessment
+);
+
+document.getElementById("reviewRetakeButton").addEventListener(
+  "click", startAssessment
+);
+
+document.getElementById("reviewButton").addEventListener(
+  "click", showReview
+);
+
+document.getElementById("backToResultsButton").addEventListener(
+  "click", returnToResults
+);
+
+document.getElementById("homeButton").addEventListener(
+  "click", goHome
+);
+
+
+/* =====================================================
+   DISPLAY PREVIOUS BEST SCORE
+===================================================== */
+
+function initialiseAssessment() {
+  const best = readBestScore();
+
+  const previousBest = document.getElementById("previousBest");
+
+  if (best > 0) {
+    previousBest.textContent =
+      `Your best previous score on this device is ${best}%.`;
+  } else {
+    previousBest.textContent =
+      "You have not completed this assessment on this device yet. This is your opportunity to set your first score.";
+  }
+}
+
+initialiseAssessment();
+
+</script>
+
+</body>
+</html>

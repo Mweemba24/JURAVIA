@@ -1,0 +1,618 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+
+<title>Constitutional Law | LAWBRIDGE Zambia</title>
+
+<style>
+:root {
+  --navy:#101b35;
+  --navy2:#192b4c;
+  --gold:#d6ad55;
+  --paper:#f4f6fa;
+  --white:#ffffff;
+  --ink:#202b3c;
+  --muted:#68758a;
+  --border:#e2e7ef;
+  --green:#23845b;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  font-family:Arial, sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.brand {
+  font-size:20px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.brand span {
+  color:var(--gold);
+}
+
+nav {
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+nav a:hover {
+  color:var(--gold);
+}
+
+.hero {
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  padding:65px 7%;
+}
+
+.hero-content {
+  max-width:850px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.hero h1 {
+  font-size:clamp(30px,5vw,46px);
+  margin:12px 0;
+  line-height:1.2;
+}
+
+.hero p {
+  color:#dce3ef;
+  max-width:680px;
+  font-size:16px;
+}
+
+.hero-buttons {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+.btn {
+  display:inline-block;
+  padding:12px 20px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+  transition:.2s;
+}
+
+.btn-gold {
+  background:var(--gold);
+  color:var(--navy);
+}
+
+.btn-outline {
+  border:1px solid #ffffff80;
+  color:white;
+}
+
+.btn:hover {
+  transform:translateY(-2px);
+}
+
+.container {
+  width:86%;
+  max-width:1150px;
+  margin:auto;
+}
+
+.course-info {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin-top:-25px;
+  position:relative;
+}
+
+.info-card {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 20px #101b3510;
+  border:1px solid var(--border);
+}
+
+.info-card strong {
+  display:block;
+  color:var(--navy);
+  font-size:21px;
+}
+
+.info-card span {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.section {
+  padding:55px 0 10px;
+}
+
+.section-heading {
+  margin-bottom:22px;
+}
+
+.section-heading h2 {
+  color:var(--navy);
+  font-size:26px;
+  margin-bottom:5px;
+}
+
+.section-heading p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.progress-card {
+  background:white;
+  padding:24px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  margin-top:25px;
+}
+
+.progress-top {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:12px;
+}
+
+.progress-top strong {
+  color:var(--navy);
+}
+
+.progress-bar {
+  width:100%;
+  height:11px;
+  background:#e9edf3;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-fill {
+  height:100%;
+  width:0%;
+  background:var(--green);
+  border-radius:20px;
+  transition:width .3s;
+}
+
+.progress-note {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:10px;
+}
+
+.modules {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.module-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:24px;
+  transition:.2s;
+  display:flex;
+  flex-direction:column;
+}
+
+.module-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 8px 25px #101b3512;
+  border-color:var(--gold);
+}
+
+.module-number {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.module-card h3 {
+  color:var(--navy);
+  font-size:19px;
+  margin:8px 0;
+}
+
+.module-card p {
+  color:var(--muted);
+  font-size:14px;
+  flex-grow:1;
+}
+
+.module-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:20px;
+  padding-top:15px;
+  border-top:1px solid var(--border);
+  gap:10px;
+}
+
+.module-status {
+  font-size:12px;
+  color:var(--muted);
+}
+
+.module-link {
+  color:var(--navy);
+  font-weight:bold;
+  font-size:13px;
+  text-decoration:none;
+}
+
+.module-link:hover {
+  color:#a47b2c;
+}
+
+.assessment {
+  background:var(--navy);
+  color:white;
+  padding:30px;
+  border-radius:12px;
+  margin:25px 0 55px;
+}
+
+.assessment h2 {
+  color:var(--gold);
+  margin-bottom:8px;
+}
+
+.assessment p {
+  color:#dce3ef;
+  font-size:14px;
+  max-width:700px;
+}
+
+.assessment .btn {
+  margin-top:20px;
+}
+
+.about-course {
+  background:white;
+  border:1px solid var(--border);
+  padding:25px;
+  border-radius:10px;
+  margin-top:20px;
+}
+
+.about-course h3 {
+  color:var(--navy);
+  margin-bottom:10px;
+}
+
+.about-course p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+footer {
+  background:var(--navy);
+  color:#dce3ef;
+  padding:28px 7%;
+  text-align:center;
+  font-size:13px;
+}
+
+footer span {
+  color:var(--gold);
+}
+
+@media(max-width:700px) {
+  header {
+    padding:16px 5%;
+  }
+
+  nav {
+    gap:12px;
+  }
+
+  .hero {
+    padding:48px 6%;
+  }
+
+  .container {
+    width:90%;
+  }
+
+  .course-info {
+    grid-template-columns:1fr;
+    margin-top:20px;
+  }
+
+  .modules {
+    grid-template-columns:1fr;
+  }
+
+  .section {
+    padding-top:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">LAWBRIDGE <span>ZAMBIA</span></div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#modules">Modules</a>
+    <a href="#assessment">Assessment</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">First Year • Law Programme</div>
+
+    <h1>Constitutional Law</h1>
+
+    <p>
+      Understand the foundations of constitutional government,
+      constitutionalism, the rule of law, separation of powers,
+      democracy and the supremacy of the Constitution.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#modules" class="btn btn-gold">Explore Modules</a>
+      <a href="index.html" class="btn btn-outline">Back to Study Centre</a>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <section class="course-info">
+    <div class="info-card">
+      <strong>6</strong>
+      <span>Learning Modules</span>
+    </div>
+
+    <div class="info-card">
+      <strong>First Year</strong>
+      <span>Academic Level</span>
+    </div>
+
+    <div class="info-card">
+      <strong>Self-Paced</strong>
+      <span>Learning Approach</span>
+    </div>
+  </section>
+
+  <section class="progress-card">
+    <div class="progress-top">
+      <strong>Your Learning Progress</strong>
+      <strong id="progressText">0% Complete</strong>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <p class="progress-note" id="progressNote">
+      Complete the modules to track your learning progress.
+    </p>
+  </section>
+
+  <section class="section" id="modules">
+    <div class="section-heading">
+      <h2>Course Modules</h2>
+      <p>
+        Work through the modules in order to develop a strong
+        understanding of Constitutional Law.
+      </p>
+    </div>
+
+    <div class="modules" id="moduleList">
+
+      <article class="module-card">
+        <div class="module-number">Module 01</div>
+        <h3>Introduction to Constitutional Law</h3>
+        <p>
+          Explore the meaning, nature, scope, characteristics
+          and functions of Constitutional Law and constitutions.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="1">Not started</span>
+          <a href="constitutional-law-module-1.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-number">Module 02</div>
+        <h3>Classification and Sources of Constitutions</h3>
+        <p>
+          Examine different types of constitutions and the
+          sources from which constitutional law develops.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="2">Not started</span>
+          <a href="constitutional-law-module-2.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-number">Module 03</div>
+        <h3>Constitutionalism</h3>
+        <p>
+          Understand constitutional limits on government,
+          accountability, protection of rights and constitutional government.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="3">Not started</span>
+          <a href="constitutional-law-module-3.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-number">Module 04</div>
+        <h3>The Rule of Law</h3>
+        <p>
+          Study the meaning, principles and importance of the
+          rule of law, including equality before the law.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="4">Not started</span>
+          <a href="constitutional-law-module-4.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-number">Module 05</div>
+        <h3>Separation of Powers</h3>
+        <p>
+          Examine the roles of the Executive, Legislature and
+          Judiciary, including checks and balances.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="5">Not started</span>
+          <a href="constitutional-law-module-5.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+      <article class="module-card">
+        <div class="module-number">Module 06</div>
+        <h3>Democracy and Constitutional Supremacy</h3>
+        <p>
+          Explore democratic government, popular sovereignty,
+          constitutional authority and the supremacy of the Constitution.
+        </p>
+        <div class="module-bottom">
+          <span class="module-status" data-module="6">Not started</span>
+          <a href="constitutional-law-module-6.html" class="module-link">Open Module →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="assessment">
+    <div class="assessment">
+      <h2>Final Course Assessment</h2>
+
+      <p>
+        Test your understanding of the six modules through a
+        comprehensive assessment. The assessment will include
+        questions, automatic marking, explanations and performance feedback.
+      </p>
+
+      <a href="constitutional-law-assessment.html" class="btn btn-gold">
+        Open Assessment →
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>About This Course</h2>
+      <p>Building a foundation for the study of constitutional government.</p>
+    </div>
+
+    <div class="about-course">
+      <h3>Learning Approach</h3>
+
+      <p>
+        This course introduces students to the fundamental principles
+        of Constitutional Law, using accessible explanations, practical
+        examples and relevant Zambian constitutional context.
+        It is a proposed introductory learning structure and should
+        be checked against the applicable university course outline.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    © 2026 <span>LAWBRIDGE ZAMBIA</span>.
+    Learn the Law. Understand Justice.
+  </p>
+</footer>
+
+<script>
+const completedModules = JSON.parse(
+  localStorage.getItem("lawbridge_constitutional_done") || "[]"
+);
+
+function updateProgress() {
+  const totalModules = 6;
+  const completed = completedModules.length;
+  const percentage = Math.round((completed / totalModules) * 100);
+
+  document.getElementById("progressText").textContent =
+    percentage + "% Complete";
+
+  document.getElementById("progressFill").style.width =
+    percentage + "%";
+
+  document.getElementById("progressNote").textContent =
+    completed + " of " + totalModules + " modules completed.";
+
+  document.querySelectorAll(".module-status").forEach(status => {
+    const moduleNumber = Number(status.dataset.module);
+
+    if (completedModules.includes(moduleNumber)) {
+      status.textContent = "Completed ✓";
+      status.style.color = "#23845b";
+      status.style.fontWeight = "bold";
+    }
+  });
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>
