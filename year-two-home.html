@@ -1,0 +1,383 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JURAVIA Year Two Study Centre — structured legal learning and research for LLB students.">
+    <meta name="theme-color" content="#101b35">
+    <title>Year Two Study Centre | JURAVIA</title>
+
+    <style>
+        :root {
+            --navy: #101b35;
+            --navy2: #172747;
+            --blue: #174d70;
+            --gold: #d6ad63;
+            --light: #f4f6fa;
+            --white: #ffffff;
+            --text: #263247;
+            --muted: #68758a;
+            --border: #e3e8ef;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--navy);
+            color: var(--white);
+            padding: 20px 7%;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .nav {
+            max-width: 1150px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            color: var(--white);
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #e5eaf2;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .hero {
+            background: linear-gradient(120deg, var(--navy), var(--navy2), var(--blue));
+            color: var(--white);
+            padding: 75px 7% 80px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 49px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: auto;
+            color: #e0e7f0;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 55px 25px 75px;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--blue);
+            font-weight: bold;
+            text-decoration: none;
+            margin-bottom: 30px;
+        }
+
+        .section-heading {
+            margin-bottom: 30px;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 23px;
+        }
+
+        .course-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 27px 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 265px;
+            box-shadow: 0 5px 18px rgba(16, 27, 53, 0.045);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .course-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(16, 27, 53, 0.09);
+        }
+
+        .symbol {
+            font-size: 30px;
+            margin-bottom: 13px;
+        }
+
+        .course-card h3 {
+            color: var(--navy);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .course-card p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .coming-soon {
+            display: inline-block;
+            align-self: flex-start;
+            background: #f3f0e9;
+            color: #80602b;
+            border: 1px solid #e8ddc7;
+            border-radius: 4px;
+            padding: 6px 10px;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .notice {
+            margin-top: 35px;
+            padding: 20px 22px;
+            background: #fff;
+            border-left: 4px solid var(--gold);
+            border-radius: 5px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer {
+            background: var(--navy);
+            color: #d9e0eb;
+            text-align: center;
+            padding: 28px 20px;
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: var(--gold);
+        }
+
+        @media (max-width: 850px) {
+            .course-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 560px) {
+            header {
+                padding: 17px 6%;
+            }
+
+            .nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero {
+                padding: 55px 6%;
+            }
+
+            .container {
+                padding: 38px 18px 55px;
+            }
+
+            .course-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="nav">
+        <a href="index.html" class="brand">JURA<span>VIA</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#study-centre">Study Centre</a>
+            <a href="index.html#about">About</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">LLB ACADEMIC PROGRAMME</div>
+        <h1>Year Two Study Centre</h1>
+        <p>
+            Develop a deeper understanding of the law through structured
+            lessons, legal principles, relevant case law and academic
+            assessments across six core subjects.
+        </p>
+    </div>
+</section>
+
+<main class="container">
+
+    <a href="index.html#year-two" class="back-link">
+        ← Back to JURAVIA Study Centre
+    </a>
+
+    <section>
+        <div class="section-heading">
+            <h2>Second Year Subjects</h2>
+            <p>
+                Select a subject to explore its learning materials.
+                Course content is being developed and will be introduced
+                progressively.
+            </p>
+        </div>
+
+        <div class="course-grid">
+
+            <article class="course-card">
+                <div class="symbol">🔍</div>
+                <h3>Law of Evidence</h3>
+                <p>
+                    Study admissibility, relevance, burdens and standards
+                    of proof, witnesses and the evaluation of evidence
+                    in judicial proceedings.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+            <article class="course-card">
+                <div class="symbol">⚖️</div>
+                <h3>Law of Tort</h3>
+                <p>
+                    Explore civil wrongs, negligence, duty of care,
+                    liability, defences and remedies available under
+                    the law of tort.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+            <article class="course-card">
+                <div class="symbol">👨‍👩‍👧</div>
+                <h3>Family Law</h3>
+                <p>
+                    Examine marriage, divorce, matrimonial rights,
+                    children's welfare, custody and the legal regulation
+                    of family relationships.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+            <article class="course-card">
+                <div class="symbol">🏡</div>
+                <h3>Land Law</h3>
+                <p>
+                    Understand land ownership, tenure systems,
+                    interests in land, property rights and the
+                    legal framework governing land.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+            <article class="course-card">
+                <div class="symbol">📝</div>
+                <h3>Contract Law</h3>
+                <p>
+                    Study contractual formation, offer and acceptance,
+                    consideration, contractual terms, breach and
+                    available remedies.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+            <article class="course-card">
+                <div class="symbol">🏛️</div>
+                <h3>Administrative Law</h3>
+                <p>
+                    Explore public authorities, administrative powers,
+                    discretion, legality, accountability and judicial
+                    review of administrative decisions.
+                </p>
+                <span class="coming-soon">CONTENT COMING SOON</span>
+            </article>
+
+        </div>
+    </section>
+
+    <div class="notice">
+        <strong>Academic development:</strong>
+        JURAVIA is committed to providing structured and accessible
+        legal education. Each subject will be developed with detailed
+        explanations, relevant Zambian legislation, verified case
+        authorities and assessments.
+    </div>
+
+</main>
+
+<footer>
+    <strong>JURAVIA</strong><br>
+    Learn the Law. Understand Justice.<br>
+    <span>© 2026 JURAVIA. All rights reserved.</span>
+</footer>
+
+</body>
+</html>
